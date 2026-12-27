@@ -11,6 +11,8 @@ This repository holds the attribution rules, the frozen protocols, the sealed pr
 and the analysis code of all six studies. Applications: AnythingLLM 1.21.0, Chat UI (revision cac5329), Flowise 3.1.4.
 All records are synthetic.
 
+The version that accompanies the paper is tagged `v1.0`.
+
 ## Quick start
 
 ```bash
