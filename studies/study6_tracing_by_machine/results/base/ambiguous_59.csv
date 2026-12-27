@@ -1,0 +1,5 @@
+method,ambiguous_calls,correct,wrong,no_decision,forced_ranking_correct,forced_ranking_wrong,threshold_ranking_correct,threshold_ranking_wrong,correct_where_forced_ranking_wrong,wrong_where_forced_ranking_correct,correct_where_threshold_ranking_undecided,both_wrong_with_forced,strict_correct_links_not_reproduced,strict_correct_links_contradicted
+tw_role_res,59,5,8,46,37,22,4,1,1,6,4,2,336,49
+tw_role_res+threshold,59,0,0,59,37,22,4,1,0,0,0,0,372,3
+ct_role_res,59,9,16,34,37,22,4,1,2,9,9,7,311,55
+ct_role_res+threshold,59,1,0,58,37,22,4,1,0,0,1,0,362,17

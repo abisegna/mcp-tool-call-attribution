@@ -1,0 +1,85 @@
+claim,value,formula,file,row_or_filter
+"TraceWeaver adaptation, native: correct links",34,count(outcome = correct) over 469 scored calls,results/methods.csv,"scope=all, method=tw_role_res"
+"TraceWeaver adaptation, native: wrong links",77,count(outcome = wrong) over 469,results/methods.csv,"scope=all, method=tw_role_res"
+"TraceWeaver adaptation, native: coverage %",23.7,(correct + wrong) / 469,results/methods.csv,"scope=all, method=tw_role_res"
+"TraceWeaver adaptation, native: conditional risk % (denominator)",69.4 (111),wrong / (correct + wrong),results/methods.csv,"scope=all, method=tw_role_res"
+"TraceWeaver adaptation, Study 1 threshold: correct links",0,count(outcome = correct) over 469 scored calls,results/methods.csv,"scope=all, method=tw_role_res+threshold"
+"TraceWeaver adaptation, Study 1 threshold: wrong links",0,count(outcome = wrong) over 469,results/methods.csv,"scope=all, method=tw_role_res+threshold"
+"TraceWeaver adaptation, Study 1 threshold: coverage %",0.0,(correct + wrong) / 469,results/methods.csv,"scope=all, method=tw_role_res+threshold"
+"TraceWeaver adaptation, Study 1 threshold: conditional risk % (denominator)",NA (0),wrong / (correct + wrong),results/methods.csv,"scope=all, method=tw_role_res+threshold"
+"CrossTrace adaptation, native: correct links",65,count(outcome = correct) over 469 scored calls,results/methods.csv,"scope=all, method=ct_role_res"
+"CrossTrace adaptation, native: wrong links",112,count(outcome = wrong) over 469,results/methods.csv,"scope=all, method=ct_role_res"
+"CrossTrace adaptation, native: coverage %",37.7,(correct + wrong) / 469,results/methods.csv,"scope=all, method=ct_role_res"
+"CrossTrace adaptation, native: conditional risk % (denominator)",63.3 (177),wrong / (correct + wrong),results/methods.csv,"scope=all, method=ct_role_res"
+"CrossTrace adaptation, Study 1 threshold: correct links",19,count(outcome = correct) over 469 scored calls,results/methods.csv,"scope=all, method=ct_role_res+threshold"
+"CrossTrace adaptation, Study 1 threshold: wrong links",20,count(outcome = wrong) over 469,results/methods.csv,"scope=all, method=ct_role_res+threshold"
+"CrossTrace adaptation, Study 1 threshold: coverage %",8.3,(correct + wrong) / 469,results/methods.csv,"scope=all, method=ct_role_res+threshold"
+"CrossTrace adaptation, Study 1 threshold: conditional risk % (denominator)",51.3 (39),wrong / (correct + wrong),results/methods.csv,"scope=all, method=ct_role_res+threshold"
+strict consensus: correct links,374,count(outcome = correct) over 469 scored calls,results/methods.csv,"scope=all, method=strict"
+strict consensus: wrong links,0,count(outcome = wrong) over 469,results/methods.csv,"scope=all, method=strict"
+strict consensus: coverage %,79.7,(correct + wrong) / 469,results/methods.csv,"scope=all, method=strict"
+strict consensus: conditional risk % (denominator),0.0 (374),wrong / (correct + wrong),results/methods.csv,"scope=all, method=strict"
+sequential consensus: correct links,252,count(outcome = correct) over 469 scored calls,results/methods.csv,"scope=all, method=sequential"
+sequential consensus: wrong links,0,count(outcome = wrong) over 469,results/methods.csv,"scope=all, method=sequential"
+sequential consensus: coverage %,53.7,(correct + wrong) / 469,results/methods.csv,"scope=all, method=sequential"
+sequential consensus: conditional risk % (denominator),0.0 (252),wrong / (correct + wrong),results/methods.csv,"scope=all, method=sequential"
+echo consensus: correct links,386,count(outcome = correct) over 469 scored calls,results/methods.csv,"scope=all, method=echo"
+echo consensus: wrong links,0,count(outcome = wrong) over 469,results/methods.csv,"scope=all, method=echo"
+echo consensus: coverage %,82.3,(correct + wrong) / 469,results/methods.csv,"scope=all, method=echo"
+echo consensus: conditional risk % (denominator),0.0 (386),wrong / (correct + wrong),results/methods.csv,"scope=all, method=echo"
+"ranking on strict histories, Study 2 threshold: correct links",378,count(outcome = correct) over 469 scored calls,results/methods.csv,"scope=all, method=rank_strict_threshold"
+"ranking on strict histories, Study 2 threshold: wrong links",1,count(outcome = wrong) over 469,results/methods.csv,"scope=all, method=rank_strict_threshold"
+"ranking on strict histories, Study 2 threshold: coverage %",80.8,(correct + wrong) / 469,results/methods.csv,"scope=all, method=rank_strict_threshold"
+"ranking on strict histories, Study 2 threshold: conditional risk % (denominator)",0.3 (379),wrong / (correct + wrong),results/methods.csv,"scope=all, method=rank_strict_threshold"
+"ranking on strict histories, forced: correct links",411,count(outcome = correct) over 469 scored calls,results/methods.csv,"scope=all, method=rank_strict_forced"
+"ranking on strict histories, forced: wrong links",22,count(outcome = wrong) over 469,results/methods.csv,"scope=all, method=rank_strict_forced"
+"ranking on strict histories, forced: coverage %",92.3,(correct + wrong) / 469,results/methods.csv,"scope=all, method=rank_strict_forced"
+"ranking on strict histories, forced: conditional risk % (denominator)",5.1 (433),wrong / (correct + wrong),results/methods.csv,"scope=all, method=rank_strict_forced"
+"strict minus TraceWeaver adaptation, native: correct (points of N)","72.5 [64.9, 79.8]","difference of rates on 469 calls; batch bootstrap, seed 14091",results/paired.csv,"scope=all, a=strict, b=tw_role_res"
+"strict minus TraceWeaver adaptation, native: coverage (points of N)","56.1 [47.8, 63.8]","difference of rates on 469 calls; batch bootstrap, seed 14091",results/paired.csv,"scope=all, a=strict, b=tw_role_res"
+"strict minus TraceWeaver adaptation, native: wrong (points of N)","-16.4 [-19.4, -13.4]","difference of rates on 469 calls; batch bootstrap, seed 14091",results/paired.csv,"scope=all, a=strict, b=tw_role_res"
+"strict minus TraceWeaver adaptation, Study 1 threshold: correct (points of N)","79.7 [72.5, 86.6]","difference of rates on 469 calls; batch bootstrap, seed 14091",results/paired.csv,"scope=all, a=strict, b=tw_role_res+threshold"
+"strict minus TraceWeaver adaptation, Study 1 threshold: coverage (points of N)","79.7 [72.5, 86.6]","difference of rates on 469 calls; batch bootstrap, seed 14091",results/paired.csv,"scope=all, a=strict, b=tw_role_res+threshold"
+"strict minus TraceWeaver adaptation, Study 1 threshold: wrong (points of N)","0.0 [0.0, 0.0]","difference of rates on 469 calls; batch bootstrap, seed 14091",results/paired.csv,"scope=all, a=strict, b=tw_role_res+threshold"
+"strict minus CrossTrace adaptation, native: correct (points of N)","65.9 [58.5, 73.0]","difference of rates on 469 calls; batch bootstrap, seed 14091",results/paired.csv,"scope=all, a=strict, b=ct_role_res"
+"strict minus CrossTrace adaptation, native: coverage (points of N)","42.0 [34.6, 49.0]","difference of rates on 469 calls; batch bootstrap, seed 14091",results/paired.csv,"scope=all, a=strict, b=ct_role_res"
+"strict minus CrossTrace adaptation, native: wrong (points of N)","-23.9 [-26.8, -21.0]","difference of rates on 469 calls; batch bootstrap, seed 14091",results/paired.csv,"scope=all, a=strict, b=ct_role_res"
+"strict minus CrossTrace adaptation, Study 1 threshold: correct (points of N)","75.7 [68.6, 82.4]","difference of rates on 469 calls; batch bootstrap, seed 14091",results/paired.csv,"scope=all, a=strict, b=ct_role_res+threshold"
+"strict minus CrossTrace adaptation, Study 1 threshold: coverage (points of N)","71.4 [64.6, 77.9]","difference of rates on 469 calls; batch bootstrap, seed 14091",results/paired.csv,"scope=all, a=strict, b=ct_role_res+threshold"
+"strict minus CrossTrace adaptation, Study 1 threshold: wrong (points of N)","-4.3 [-5.8, -2.8]","difference of rates on 469 calls; batch bootstrap, seed 14091",results/paired.csv,"scope=all, a=strict, b=ct_role_res+threshold"
+"TraceWeaver adaptation, native on the 59 calls ambiguous for strict: correct / wrong / no decision",1 / 7 / 51,counts among calls with strict = ambiguous,results/ambiguous_59.csv,method=tw_role_res
+"TraceWeaver adaptation, Study 1 threshold on the 59 calls ambiguous for strict: correct / wrong / no decision",0 / 0 / 59,counts among calls with strict = ambiguous,results/ambiguous_59.csv,method=tw_role_res+threshold
+"CrossTrace adaptation, native on the 59 calls ambiguous for strict: correct / wrong / no decision",9 / 16 / 34,counts among calls with strict = ambiguous,results/ambiguous_59.csv,method=ct_role_res
+"CrossTrace adaptation, Study 1 threshold on the 59 calls ambiguous for strict: correct / wrong / no decision",2 / 2 / 55,counts among calls with strict = ambiguous,results/ambiguous_59.csv,method=ct_role_res+threshold
+"TraceWeaver adaptation, native on the 374 strict links: confirmed / contradicted / no decision",33 / 64 / 277,counts among calls with strict = correct,results/paired_matrix.csv,"consensus=strict, consensus_outcome=correct, method=tw_role_res"
+"TraceWeaver adaptation, Study 1 threshold on the 374 strict links: confirmed / contradicted / no decision",0 / 0 / 374,counts among calls with strict = correct,results/paired_matrix.csv,"consensus=strict, consensus_outcome=correct, method=tw_role_res+threshold"
+"CrossTrace adaptation, native on the 374 strict links: confirmed / contradicted / no decision",54 / 87 / 233,counts among calls with strict = correct,results/paired_matrix.csv,"consensus=strict, consensus_outcome=correct, method=ct_role_res"
+"CrossTrace adaptation, Study 1 threshold on the 374 strict links: confirmed / contradicted / no decision",17 / 17 / 340,counts among calls with strict = correct,results/paired_matrix.csv,"consensus=strict, consensus_outcome=correct, method=ct_role_res+threshold"
+sequential consensus: requests with a correct link / receiving another request's call / correct and no observed wrong link,117 / 0 / 117,counts over 180 requests,results/request_totals.csv,"scope=all, method=sequential"
+strict consensus: requests with a correct link / receiving another request's call / correct and no observed wrong link,161 / 0 / 161,counts over 180 requests,results/request_totals.csv,"scope=all, method=strict"
+echo consensus: requests with a correct link / receiving another request's call / correct and no observed wrong link,165 / 0 / 165,counts over 180 requests,results/request_totals.csv,"scope=all, method=echo"
+"ranking on strict histories, Study 2 threshold: requests with a correct link / receiving another request's call / correct and no observed wrong link",163 / 1 / 161,counts over 180 requests,results/request_totals.csv,"scope=all, method=rank_strict_threshold"
+"ranking on strict histories, forced: requests with a correct link / receiving another request's call / correct and no observed wrong link",166 / 17 / 151,counts over 180 requests,results/request_totals.csv,"scope=all, method=rank_strict_forced"
+"TraceWeaver adaptation, native: requests with a correct link / receiving another request's call / correct and no observed wrong link",34 / 77 / 29,counts over 180 requests,results/request_totals.csv,"scope=all, method=tw_role_res"
+"TraceWeaver adaptation, Study 1 threshold: requests with a correct link / receiving another request's call / correct and no observed wrong link",0 / 0 / 0,counts over 180 requests,results/request_totals.csv,"scope=all, method=tw_role_res+threshold"
+"CrossTrace adaptation, native: requests with a correct link / receiving another request's call / correct and no observed wrong link",65 / 112 / 36,counts over 180 requests,results/request_totals.csv,"scope=all, method=ct_role_res"
+"CrossTrace adaptation, Study 1 threshold: requests with a correct link / receiving another request's call / correct and no observed wrong link",19 / 20 / 17,counts over 180 requests,results/request_totals.csv,"scope=all, method=ct_role_res+threshold"
+ingress spans (client requests),180,see quantity,results/structural_limits.csv,ingress spans (client requests)
+MCP spans observed,476,see quantity,results/structural_limits.csv,MCP spans observed
+MCP spans with a parseable result (usable by *_res variants),472,see quantity,results/structural_limits.csv,MCP spans with a parseable result (usable by *_res variants)
+scored calls N,469,see quantity,results/structural_limits.csv,scored calls N
+structural ceiling of decisions: one call per request,180,see quantity,results/structural_limits.csv,structural ceiling of decisions: one call per request
+ceiling coverage = requests / N (%),38.4,see quantity,results/structural_limits.csv,ceiling coverage = requests / N (%)
+requests with at least one scored call (cardinality ceiling of correct links),180,see quantity,results/structural_limits.csv,requests with at least one scored call (cardinality ceiling of correct links)
+cardinality ceiling of correct/N (%),38.4,see quantity,results/structural_limits.csv,cardinality ceiling of correct/N (%)
+model exchanges classified model_first (request does not end with a tool message),180,see quantity,results/structural_limits.csv,model exchanges classified model_first (request does not end with a tool message)
+model exchanges classified model_final (request ends with a tool message),420,see quantity,results/structural_limits.csv,model exchanges classified model_final (request ends with a tool message)
+tw_role_res: decisions among all 476 calls,113,see quantity,results/structural_limits.csv,tw_role_res: decisions among all 476 calls
+tw_role_res+threshold: decisions among all 476 calls,0,see quantity,results/structural_limits.csv,tw_role_res+threshold: decisions among all 476 calls
+ct_role_res: decisions among all 476 calls,180,see quantity,results/structural_limits.csv,ct_role_res: decisions among all 476 calls
+ct_role_res+threshold: decisions among all 476 calls,41,see quantity,results/structural_limits.csv,ct_role_res+threshold: decisions among all 476 calls
+strict: decisions among the 7 calls without corroborated reference,3,see quantity,results/structural_limits.csv,strict: decisions among the 7 calls without corroborated reference
+tw_role_res: decisions among the 7 calls without corroborated reference,2,see quantity,results/structural_limits.csv,tw_role_res: decisions among the 7 calls without corroborated reference
+tw_role_res+threshold: decisions among the 7 calls without corroborated reference,0,see quantity,results/structural_limits.csv,tw_role_res+threshold: decisions among the 7 calls without corroborated reference
+ct_role_res: decisions among the 7 calls without corroborated reference,3,see quantity,results/structural_limits.csv,ct_role_res: decisions among the 7 calls without corroborated reference
+ct_role_res+threshold: decisions among the 7 calls without corroborated reference,2,see quantity,results/structural_limits.csv,ct_role_res+threshold: decisions among the 7 calls without corroborated reference

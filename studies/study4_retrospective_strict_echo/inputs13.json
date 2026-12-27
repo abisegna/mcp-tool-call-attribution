@@ -1,0 +1,22 @@
+{
+ "reused_inputs_sha256": {
+  "phase12/packages/JISA_phase12_private.zip": "f40c75dee2c85354d539e0c054534186673e9134d3a9990e5ad61ee2f6287203",
+  "phase12/FROZEN12.json": "9fda257645c897751cd9a84a786b36d175f41fcd7e44dcbb118ef05a898a06b8",
+  "phase12/pred_B/predictions.csv": "21e7b27d335745b8c8a2eb4e06d003aa9eca13b2a46851f9a702e38f0f989ce0",
+  "phase12/pred_B/HASHES_predictions.sha256": "c2fc4aef974a39757bf202e1cdc38ac71c43417fca371689ccf10503bdcb0be2",
+  "phase12/private/reference_B.csv": "329b475e2f60e88ecebae51cdc796de708bbd714fc61c7a61585473d259c761f",
+  "phase12/results/12B_calls.csv": "9e6ee32006f3c7101cd7268dc2749cec26639b64e7a8c6add118e5405ebfa7fa",
+  "phase12/results/12B_tasks.csv": "2d9c36a481f271e86d074825b4ce54f35890bf0741d8e0fe9ec06378aced31e4",
+  "phase12/manifest12B.csv": "9799fe5bf2d4155c5a161a6473525cbafb22f5e7cc1260e4c82ca34bde4a48cc",
+  "phase12/calibration/threshold.json": "b8f035489b5ed04bf04e1ba9c85de1e92c8f38022ad6537af5920aa5d0ffabe3",
+  "phase11/lib/rules.py": "e5d7dde0b30844bc7a71b56ad46ba5ea5b152ba37f588284b30f57d069b72aff",
+  "phase11/pred/predictions.csv": "05cca01214e8d8073da10f8921c7e220623409f7e4b3823ad20cb435b7a02353"
+ },
+ "study4_traces": {
+  "batches": 60,
+  "files": 180,
+  "sha256_of_file_hashes": "a4947ee4fdb5a021b9bbe4e99c7829761356fdea75c1e26d8b74382120f27a73"
+ },
+ "threshold_s2": "0.6436477831884986",
+ "phase12_pred_B_hash_file_ok": true
+}

@@ -1,0 +1,28 @@
+scope,method,pooling,requests,with_a_correct_link,receiving_another_request_call,with_own_call_sent_elsewhere,correct_link_and_no_observed_wrong,all_scored_calls_correct
+all,strict,n/a,180,161,0,0,161,132
+all,tw_role_res,application (Phase 15),180,34,77,72,29,0
+all,tw_role_res,application x machine (Phase 15.1),180,44,62,62,43,0
+all,tw_role_res+threshold,application (Phase 15),180,0,0,0,0,0
+all,tw_role_res+threshold,application x machine (Phase 15.1),180,2,3,3,2,0
+all,ct_role_res,application (Phase 15),180,65,112,97,36,0
+all,ct_role_res,application x machine (Phase 15.1),180,74,79,71,54,0
+all,ct_role_res+threshold,application (Phase 15),180,19,20,19,17,0
+all,ct_role_res+threshold,application x machine (Phase 15.1),180,15,18,18,15,0
+reference_complete,strict,n/a,173,158,0,0,158,129
+reference_complete,tw_role_res,application (Phase 15),173,34,73,72,29,0
+reference_complete,tw_role_res,application x machine (Phase 15.1),173,44,58,62,43,0
+reference_complete,tw_role_res+threshold,application (Phase 15),173,0,0,0,0,0
+reference_complete,tw_role_res+threshold,application x machine (Phase 15.1),173,2,3,3,2,0
+reference_complete,ct_role_res,application (Phase 15),173,63,108,92,35,0
+reference_complete,ct_role_res,application x machine (Phase 15.1),173,73,74,67,54,0
+reference_complete,ct_role_res+threshold,application (Phase 15),173,19,19,18,17,0
+reference_complete,ct_role_res+threshold,application x machine (Phase 15.1),173,14,16,16,14,0
+reference_incomplete,strict,n/a,7,3,0,0,3,3
+reference_incomplete,tw_role_res,application (Phase 15),7,0,4,0,0,0
+reference_incomplete,tw_role_res,application x machine (Phase 15.1),7,0,4,0,0,0
+reference_incomplete,tw_role_res+threshold,application (Phase 15),7,0,0,0,0,0
+reference_incomplete,tw_role_res+threshold,application x machine (Phase 15.1),7,0,0,0,0,0
+reference_incomplete,ct_role_res,application (Phase 15),7,2,4,5,1,0
+reference_incomplete,ct_role_res,application x machine (Phase 15.1),7,1,5,4,0,0
+reference_incomplete,ct_role_res+threshold,application (Phase 15),7,0,1,1,0,0
+reference_incomplete,ct_role_res+threshold,application x machine (Phase 15.1),7,1,2,2,1,0

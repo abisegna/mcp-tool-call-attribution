@@ -1,0 +1,98 @@
+{
+ "frozen14": {
+  "frozen_utc": "2026-12-27T12:05:57Z",
+  "local_commit_before_freeze": "c21abfe792af1d8b0d8112314858ba62d8947019",
+  "files": 24,
+  "manifest_file": "FROZEN14_manifest.txt",
+  "manifest_sha256": "56f6b9878bc4c7ba1a9f250ddbaebac05b0ec8941041ca590ae81473e7045f49",
+  "batch_manifest_sha256": "265e3e059e5b194c8c03894dfec8cb647193f9cdce0b8ebe9b93cbf23e727054",
+  "public_preregistration": false
+ },
+ "verified_prefixes": {
+  "phase12": "c91f1031025a45e8",
+  "phase13": "cc2006e7ba59d75b"
+ },
+ "rule_code_sha256": {
+  "rules.py": "e5d7dde0b30844bc7a71b56ad46ba5ea5b152ba37f588284b30f57d069b72aff",
+  "rules13.py": "d30980e01c6cbc35e34c535c1996d5426bac5597e23c32eda16a38e8539ad652",
+  "brute13.py": "c771d49564527e5d4aa3e121732e641ebd9ff1d9200e3c81c1e01f37bcca1b45"
+ },
+ "rule_code_identical_to": {
+  "rules.py": "phase11/lib/rules.py",
+  "rules13.py": "phase13/lib/rules13.py",
+  "brute13.py": "phase13/lib/brute13.py"
+ },
+ "threshold_s2": "0.6436477831884986",
+ "model": "Qwen2.5-3B-Instruct Q4_K_M, llama.cpp (Phase 11 build), 4 slots, temperature 0.2, CPU",
+ "mitmproxy": "12.3.2",
+ "tool_delay_ms": 2000,
+ "machines": {
+  "P14-V06-A": {
+   "host_pseudonym": "5bce98f73f3e",
+   "cpus": "4",
+   "boot": "2026-12-27 11:50:30",
+   "images": [
+    "mintplexlabs/anythingllm   1.21.0    sha256:7e2815041a52827b60144367091d8d1277548e8ecfb5accd88b1b81f70f26f86   7e2815041a52   2 weeks ago   5.1GB"
+   ]
+  },
+  "P14-V06-B": {
+   "host_pseudonym": "5bce98f73f3e",
+   "cpus": "4",
+   "boot": "2026-12-27 12:04:27",
+   "images": [
+    "mintplexlabs/anythingllm   1.21.0    sha256:7e2815041a52827b60144367091d8d1277548e8ecfb5accd88b1b81f70f26f86   7e2815041a52   2 weeks ago   5.1GB"
+   ]
+  },
+  "P14-V07-A": {
+   "host_pseudonym": "5bce98f73f3e",
+   "cpus": "4",
+   "boot": "2026-12-27 11:50:31",
+   "images": [
+    "mongo                 7             sha256:2e7d41a1f44c2298ee549ab9be485f1e09fc80864b39d55b2a738d7bd8651208   2e7d41a1f44c   11 days ago    1.2GB",
+    "huggingface/chat-ui   sha-cac5329   sha256:2c662732eb3fe1e04d7b301ef8e2d4a21f2cb7391c235453ba5f1c977fb0c432   2c662732eb3f   7 months ago   1.25GB"
+   ]
+  },
+  "P14-V07-B": {
+   "host_pseudonym": "5bce98f73f3e",
+   "cpus": "4",
+   "boot": "2026-12-27 12:04:28",
+   "images": [
+    "mongo                 7             sha256:2e7d41a1f44c2298ee549ab9be485f1e09fc80864b39d55b2a738d7bd8651208   2e7d41a1f44c   11 days ago    1.2GB",
+    "huggingface/chat-ui   sha-cac5329   sha256:2c662732eb3fe1e04d7b301ef8e2d4a21f2cb7391c235453ba5f1c977fb0c432   2c662732eb3f   7 months ago   1.25GB"
+   ]
+  },
+  "P14-V08-A": {
+   "host_pseudonym": "5bce98f73f3e",
+   "cpus": "4",
+   "boot": "2026-12-27 11:50:32",
+   "images": [
+    "flowiseai/flowise   3.1.4     sha256:3922767afb52a5777759fd8b28a3c9eee864daea96018a791f2429eae2a76571   3922767afb52   5 months ago   9.29GB"
+   ]
+  },
+  "P14-V08-B": {
+   "host_pseudonym": "5bce98f73f3e",
+   "cpus": "4",
+   "boot": "2026-12-27 12:04:30",
+   "images": [
+    "flowiseai/flowise   3.1.4     sha256:3922767afb52a5777759fd8b28a3c9eee864daea96018a791f2429eae2a76571   3922767afb52   5 months ago   9.29GB"
+   ]
+  }
+ },
+ "predictions": {
+  "hashes": [
+   "66e28386d2b8ea7effa6388c043b370be77ce1000f48d67a8be01b8177ba1375  predictions.csv",
+   "6c08c85792bd802a933b5253badf8c9403efe544393776e254318ae1f5097c53  group_diagnostics_blind.csv",
+   "939b9b8ed848c3f96c310e5438a3df7e9d503d53a9a182c1a5d7b78ebe14b419  turns_blind.csv",
+   "be8bd16b8d0aa51023b26202461242959e37b86fa0d9568917cfec58e791241b  private_map.json"
+  ],
+  "sealed_utc": "2026-12-27T13:02:15Z"
+ },
+ "worker_archives": {
+  "P14-V06-A": "96de7045392a55abff03903a14ee569a794ef82cf49063b68c277d55b80c0d6e",
+  "P14-V06-B": "cad58de02c59f1a6150bd1781c737fc1011e49aded179b244f0b8fce4a3da9ed",
+  "P14-V07-A": "a98ecec390e4e12e46bdd099d4f96b57fd19a29e802b849c077bf99a9299a3ff",
+  "P14-V07-B": "d901e1e92bd49f000af1c78205c52cc8c87adcba1fdeb7d84538f9d5fc6cc6b8",
+  "P14-V08-A": "0508cbcc480cc7313b2c36d49984daf93da99fc3b68b67b4673144c3ab774995",
+  "P14-V08-B": "efee3913b2c139c37b3eb16c14ca5d977a8e5cc4fdf733512a0f3bb0210d98b7"
+ }
+}

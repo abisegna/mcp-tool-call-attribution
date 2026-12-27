@@ -1,0 +1,5 @@
+variant,cohort,assigned,slot_unique,task_unique_slot_not_unique,of_which_correct,share_pct
+all,all_468,289,289,0,0,0.0
+all,cohort_279,141,141,0,0,0.0
+echo,all_468,377,377,0,0,0.0
+echo,cohort_279,229,229,0,0,0.0

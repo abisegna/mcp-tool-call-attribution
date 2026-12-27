@@ -1,0 +1,81 @@
+scope,method,pooling,N,correct,wrong,no_assignment,threshold_abstention,conflict,missing,failure,no_decision_total,correct_pct,wrong_pct,coverage_pct,risk_pct,risk_denominator,cross_batch_links,cross_machine_links,decisions_with_list_at_limit,decisions_with_infinite_margin
+all,tw_role_res,application (Phase 15),469,34,77,354,0,0,4,0,358,7.2,16.4,23.7,69.4,111,20,20,111,0
+all,tw_role_res,application x machine (Phase 15.1),469,44,62,359,0,0,4,0,363,9.4,13.2,22.6,58.5,106,0,0,106,1
+all,tw_role_res+threshold,application (Phase 15),469,0,0,354,111,0,4,0,469,0.0,0.0,0.0,NA,0,0,0,0,0
+all,tw_role_res+threshold,application x machine (Phase 15.1),469,2,3,359,101,0,4,0,464,0.4,0.6,1.1,60.0,5,0,0,5,1
+all,ct_role_res,application (Phase 15),469,65,112,288,0,0,4,0,292,13.9,23.9,37.7,63.3,177,18,18,127,0
+all,ct_role_res,application x machine (Phase 15.1),469,74,79,312,0,0,4,0,316,15.8,16.8,32.6,51.6,153,0,0,98,0
+all,ct_role_res+threshold,application (Phase 15),469,19,20,288,138,0,4,0,430,4.1,4.3,8.3,51.3,39,5,5,24,0
+all,ct_role_res+threshold,application x machine (Phase 15.1),469,15,18,312,120,0,4,0,436,3.2,3.8,7.0,54.5,33,0,0,16,0
+app=V06,tw_role_res,application (Phase 15),153,15,25,113,0,0,0,0,113,9.8,16.3,26.1,62.5,40,8,8,40,0
+app=V06,tw_role_res,application x machine (Phase 15.1),153,21,18,114,0,0,0,0,114,13.7,11.8,25.5,46.2,39,0,0,39,1
+app=V06,tw_role_res+threshold,application (Phase 15),153,0,0,113,40,0,0,0,153,0.0,0.0,0.0,NA,0,0,0,0,0
+app=V06,tw_role_res+threshold,application x machine (Phase 15.1),153,1,0,114,38,0,0,0,152,0.7,0.0,0.7,0.0,1,0,0,1,1
+app=V06,ct_role_res,application (Phase 15),153,24,36,93,0,0,0,0,93,15.7,23.5,39.2,60.0,60,4,4,40,0
+app=V06,ct_role_res,application x machine (Phase 15.1),153,32,28,93,0,0,0,0,93,20.9,18.3,39.2,46.7,60,0,0,39,0
+app=V06,ct_role_res+threshold,application (Phase 15),153,5,7,93,48,0,0,0,141,3.3,4.6,7.8,58.3,12,2,2,7,0
+app=V06,ct_role_res+threshold,application x machine (Phase 15.1),153,9,2,93,49,0,0,0,142,5.9,1.3,7.2,18.2,11,0,0,5,0
+app=V07,tw_role_res,application (Phase 15),154,9,21,120,0,0,4,0,124,5.8,13.6,19.5,70.0,30,7,7,30,0
+app=V07,tw_role_res,application x machine (Phase 15.1),154,15,22,113,0,0,4,0,117,9.7,14.3,24.0,59.5,37,0,0,37,0
+app=V07,tw_role_res+threshold,application (Phase 15),154,0,0,120,30,0,4,0,154,0.0,0.0,0.0,NA,0,0,0,0,0
+app=V07,tw_role_res+threshold,application x machine (Phase 15.1),154,0,1,113,36,0,4,0,153,0.0,0.6,0.6,100.0,1,0,0,1,0
+app=V07,ct_role_res,application (Phase 15),154,17,40,93,0,0,4,0,97,11.0,26.0,37.0,70.2,57,8,8,45,0
+app=V07,ct_role_res,application x machine (Phase 15.1),154,8,25,117,0,0,4,0,121,5.2,16.2,21.4,75.8,33,0,0,23,0
+app=V07,ct_role_res+threshold,application (Phase 15),154,7,9,93,41,0,4,0,138,4.5,5.8,10.4,56.2,16,2,2,9,0
+app=V07,ct_role_res+threshold,application x machine (Phase 15.1),154,2,10,117,21,0,4,0,142,1.3,6.5,7.8,83.3,12,0,0,7,0
+app=V08,tw_role_res,application (Phase 15),162,10,31,121,0,0,0,0,121,6.2,19.1,25.3,75.6,41,5,5,41,0
+app=V08,tw_role_res,application x machine (Phase 15.1),162,8,22,132,0,0,0,0,132,4.9,13.6,18.5,73.3,30,0,0,30,0
+app=V08,tw_role_res+threshold,application (Phase 15),162,0,0,121,41,0,0,0,162,0.0,0.0,0.0,NA,0,0,0,0,0
+app=V08,tw_role_res+threshold,application x machine (Phase 15.1),162,1,2,132,27,0,0,0,159,0.6,1.2,1.9,66.7,3,0,0,3,0
+app=V08,ct_role_res,application (Phase 15),162,24,36,102,0,0,0,0,102,14.8,22.2,37.0,60.0,60,6,6,42,0
+app=V08,ct_role_res,application x machine (Phase 15.1),162,34,26,102,0,0,0,0,102,21.0,16.0,37.0,43.3,60,0,0,36,0
+app=V08,ct_role_res+threshold,application (Phase 15),162,7,4,102,49,0,0,0,151,4.3,2.5,6.8,36.4,11,1,1,8,0
+app=V08,ct_role_res+threshold,application x machine (Phase 15.1),162,4,6,102,50,0,0,0,152,2.5,3.7,6.2,60.0,10,0,0,4,0
+pool=V06+val|m1,tw_role_res,application (Phase 15),91,11,13,67,0,0,0,0,67,12.1,14.3,26.4,54.2,24,4,4,24,0
+pool=V06+val|m1,tw_role_res,application x machine (Phase 15.1),91,13,10,68,0,0,0,0,68,14.3,11.0,25.3,43.5,23,0,0,23,0
+pool=V06+val|m1,tw_role_res+threshold,application (Phase 15),91,0,0,67,24,0,0,0,91,0.0,0.0,0.0,NA,0,0,0,0,0
+pool=V06+val|m1,tw_role_res+threshold,application x machine (Phase 15.1),91,0,0,68,23,0,0,0,91,0.0,0.0,0.0,NA,0,0,0,0,0
+pool=V06+val|m1,ct_role_res,application (Phase 15),91,14,22,55,0,0,0,0,55,15.4,24.2,39.6,61.1,36,2,2,24,0
+pool=V06+val|m1,ct_role_res,application x machine (Phase 15.1),91,18,18,55,0,0,0,0,55,19.8,19.8,39.6,50.0,36,0,0,24,0
+pool=V06+val|m1,ct_role_res+threshold,application (Phase 15),91,3,4,55,29,0,0,0,84,3.3,4.4,7.7,57.1,7,1,1,4,0
+pool=V06+val|m1,ct_role_res+threshold,application x machine (Phase 15.1),91,9,2,55,25,0,0,0,80,9.9,2.2,12.1,18.2,11,0,0,5,0
+pool=V06+val|m2,tw_role_res,application (Phase 15),62,4,12,46,0,0,0,0,46,6.5,19.4,25.8,75.0,16,4,4,16,0
+pool=V06+val|m2,tw_role_res,application x machine (Phase 15.1),62,8,8,46,0,0,0,0,46,12.9,12.9,25.8,50.0,16,0,0,16,1
+pool=V06+val|m2,tw_role_res+threshold,application (Phase 15),62,0,0,46,16,0,0,0,62,0.0,0.0,0.0,NA,0,0,0,0,0
+pool=V06+val|m2,tw_role_res+threshold,application x machine (Phase 15.1),62,1,0,46,15,0,0,0,61,1.6,0.0,1.6,0.0,1,0,0,1,1
+pool=V06+val|m2,ct_role_res,application (Phase 15),62,10,14,38,0,0,0,0,38,16.1,22.6,38.7,58.3,24,2,2,16,0
+pool=V06+val|m2,ct_role_res,application x machine (Phase 15.1),62,14,10,38,0,0,0,0,38,22.6,16.1,38.7,41.7,24,0,0,15,0
+pool=V06+val|m2,ct_role_res+threshold,application (Phase 15),62,2,3,38,19,0,0,0,57,3.2,4.8,8.1,60.0,5,1,1,3,0
+pool=V06+val|m2,ct_role_res+threshold,application x machine (Phase 15.1),62,0,0,38,24,0,0,0,62,0.0,0.0,0.0,NA,0,0,0,0,0
+pool=V07+val|m1,tw_role_res,application (Phase 15),91,4,12,71,0,0,4,0,75,4.4,13.2,17.6,75.0,16,2,2,16,0
+pool=V07+val|m1,tw_role_res,application x machine (Phase 15.1),91,5,14,68,0,0,4,0,72,5.5,15.4,20.9,73.7,19,0,0,19,0
+pool=V07+val|m1,tw_role_res+threshold,application (Phase 15),91,0,0,71,16,0,4,0,91,0.0,0.0,0.0,NA,0,0,0,0,0
+pool=V07+val|m1,tw_role_res+threshold,application x machine (Phase 15.1),91,0,0,68,19,0,4,0,91,0.0,0.0,0.0,NA,0,0,0,0,0
+pool=V07+val|m1,ct_role_res,application (Phase 15),91,10,24,53,0,0,4,0,57,11.0,26.4,37.4,70.6,34,4,4,24,0
+pool=V07+val|m1,ct_role_res,application x machine (Phase 15.1),91,8,25,54,0,0,4,0,58,8.8,27.5,36.3,75.8,33,0,0,23,0
+pool=V07+val|m1,ct_role_res+threshold,application (Phase 15),91,4,6,53,24,0,4,0,81,4.4,6.6,11.0,60.0,10,1,1,4,0
+pool=V07+val|m1,ct_role_res+threshold,application x machine (Phase 15.1),91,2,10,54,21,0,4,0,79,2.2,11.0,13.2,83.3,12,0,0,7,0
+pool=V07+val|m2,tw_role_res,application (Phase 15),63,5,9,49,0,0,0,0,49,7.9,14.3,22.2,64.3,14,5,5,14,0
+pool=V07+val|m2,tw_role_res,application x machine (Phase 15.1),63,10,8,45,0,0,0,0,45,15.9,12.7,28.6,44.4,18,0,0,18,0
+pool=V07+val|m2,tw_role_res+threshold,application (Phase 15),63,0,0,49,14,0,0,0,63,0.0,0.0,0.0,NA,0,0,0,0,0
+pool=V07+val|m2,tw_role_res+threshold,application x machine (Phase 15.1),63,0,1,45,17,0,0,0,62,0.0,1.6,1.6,100.0,1,0,0,1,0
+pool=V07+val|m2,ct_role_res,application (Phase 15),63,7,16,40,0,0,0,0,40,11.1,25.4,36.5,69.6,23,4,4,21,0
+pool=V07+val|m2,ct_role_res,application x machine (Phase 15.1),63,0,0,63,0,0,0,0,63,0.0,0.0,0.0,NA,0,0,0,0,0
+pool=V07+val|m2,ct_role_res+threshold,application (Phase 15),63,3,3,40,17,0,0,0,57,4.8,4.8,9.5,50.0,6,1,1,5,0
+pool=V07+val|m2,ct_role_res+threshold,application x machine (Phase 15.1),63,0,0,63,0,0,0,0,63,0.0,0.0,0.0,NA,0,0,0,0,0
+pool=V08+val|m1,tw_role_res,application (Phase 15),93,6,22,65,0,0,0,0,65,6.5,23.7,30.1,78.6,28,4,4,28,0
+pool=V08+val|m1,tw_role_res,application x machine (Phase 15.1),93,7,18,68,0,0,0,0,68,7.5,19.4,26.9,72.0,25,0,0,25,0
+pool=V08+val|m1,tw_role_res+threshold,application (Phase 15),93,0,0,65,28,0,0,0,93,0.0,0.0,0.0,NA,0,0,0,0,0
+pool=V08+val|m1,tw_role_res+threshold,application x machine (Phase 15.1),93,0,0,68,25,0,0,0,93,0.0,0.0,0.0,NA,0,0,0,0,0
+pool=V08+val|m1,ct_role_res,application (Phase 15),93,14,24,55,0,0,0,0,55,15.1,25.8,40.9,63.2,38,4,4,26,0
+pool=V08+val|m1,ct_role_res,application x machine (Phase 15.1),93,12,24,57,0,0,0,0,57,12.9,25.8,38.7,66.7,36,0,0,20,0
+pool=V08+val|m1,ct_role_res+threshold,application (Phase 15),93,4,1,55,33,0,0,0,88,4.3,1.1,5.4,20.0,5,0,0,3,0
+pool=V08+val|m1,ct_role_res+threshold,application x machine (Phase 15.1),93,0,6,57,30,0,0,0,87,0.0,6.5,6.5,100.0,6,0,0,3,0
+pool=V08+val|m2,tw_role_res,application (Phase 15),69,4,9,56,0,0,0,0,56,5.8,13.0,18.8,69.2,13,1,1,13,0
+pool=V08+val|m2,tw_role_res,application x machine (Phase 15.1),69,1,4,64,0,0,0,0,64,1.4,5.8,7.2,80.0,5,0,0,5,0
+pool=V08+val|m2,tw_role_res+threshold,application (Phase 15),69,0,0,56,13,0,0,0,69,0.0,0.0,0.0,NA,0,0,0,0,0
+pool=V08+val|m2,tw_role_res+threshold,application x machine (Phase 15.1),69,1,2,64,2,0,0,0,66,1.4,2.9,4.3,66.7,3,0,0,3,0
+pool=V08+val|m2,ct_role_res,application (Phase 15),69,10,12,47,0,0,0,0,47,14.5,17.4,31.9,54.5,22,2,2,16,0
+pool=V08+val|m2,ct_role_res,application x machine (Phase 15.1),69,22,2,45,0,0,0,0,45,31.9,2.9,34.8,8.3,24,0,0,16,0
+pool=V08+val|m2,ct_role_res+threshold,application (Phase 15),69,3,3,47,16,0,0,0,63,4.3,4.3,8.7,50.0,6,1,1,5,0
+pool=V08+val|m2,ct_role_res+threshold,application x machine (Phase 15.1),69,4,0,45,20,0,0,0,65,5.8,0.0,5.8,0.0,4,0,0,1,0

@@ -1,0 +1,8 @@
+scope,tasks,tasks_with_2_or_more_calls,expected_sequence_realised,realised_and_all_correct_old_sequential,all_calls_correct_old_sequential,tasks_with_wrong_link_old_sequential,realised_and_all_correct_mpc_all,all_calls_correct_mpc_all,tasks_with_wrong_link_mpc_all,realised_and_all_correct_mpc_echo,all_calls_correct_mpc_echo,tasks_with_wrong_link_mpc_echo,realised_and_all_correct_rank_mpc_all_calibrated,all_calls_correct_rank_mpc_all_calibrated,tasks_with_wrong_link_rank_mpc_all_calibrated,realised_and_all_correct_rank_mpc_echo_calibrated,all_calls_correct_rank_mpc_echo_calibrated,tasks_with_wrong_link_rank_mpc_echo_calibrated,realised_and_all_correct_rank_mpc_all_forced,all_calls_correct_rank_mpc_all_forced,tasks_with_wrong_link_rank_mpc_all_forced,realised_and_all_correct_rank_mpc_echo_forced,all_calls_correct_rank_mpc_echo_forced,tasks_with_wrong_link_rank_mpc_echo_forced
+all,180,180,111,55,59,0,65,96,0,87,126,0,65,96,4,87,126,4,69,106,29,93,138,35
+app=V06,60,60,48,12,14,0,12,14,0,34,44,0,12,14,0,34,44,0,12,14,8,36,46,14
+app=V07,60,60,33,26,28,0,30,49,0,30,49,0,30,49,2,30,49,2,32,51,2,32,51,2
+app=V08,60,60,30,17,17,0,23,33,0,23,33,0,23,33,2,23,33,2,25,41,19,25,41,19
+structure=one_call_per_model_turn,125,125,111,55,59,0,65,69,0,87,99,0,65,69,0,87,99,0,69,73,13,93,105,19
+structure=joint_serial_sends,30,30,0,0,0,0,0,10,0,0,10,0,0,10,2,0,10,2,0,16,14,0,16,14
+structure=joint_overlapping_sends,25,25,0,0,0,0,0,17,0,0,17,0,0,17,2,0,17,2,0,17,2,0,17,2

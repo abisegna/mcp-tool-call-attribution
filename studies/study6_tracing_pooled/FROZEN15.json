@@ -1,0 +1,8 @@
+{
+ "frozen_utc": "2026-12-27T13:26:13Z",
+ "local_commit_before_freeze": "40adf0cf1500401be0fd4b1db82082551e1736a4",
+ "files": 17,
+ "manifest_file": "FROZEN15_manifest.txt",
+ "manifest_sha256": "6805467ee1aff9c41878092ad4d3e033239c36e86a55d17f0f4d177d0c26f120",
+ "nature": "post hoc offline re-analysis; not a preregistration"
+}

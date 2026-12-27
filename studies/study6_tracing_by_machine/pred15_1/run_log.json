@@ -1,0 +1,98 @@
+[
+ {
+  "pool": "V06+val|m1",
+  "variant": "tw_role_res",
+  "events": 254,
+  "ingress": 36,
+  "seconds": 2.55,
+  "error": ""
+ },
+ {
+  "pool": "V06+val|m1",
+  "variant": "ct_role_res",
+  "events": 254,
+  "ingress": 36,
+  "seconds": 1.19,
+  "error": ""
+ },
+ {
+  "pool": "V06+val|m2",
+  "variant": "tw_role_res",
+  "events": 172,
+  "ingress": 24,
+  "seconds": 1.84,
+  "error": ""
+ },
+ {
+  "pool": "V06+val|m2",
+  "variant": "ct_role_res",
+  "events": 172,
+  "ingress": 24,
+  "seconds": 0.26,
+  "error": ""
+ },
+ {
+  "pool": "V07+val|m1",
+  "variant": "tw_role_res",
+  "events": 260,
+  "ingress": 36,
+  "seconds": 2.45,
+  "error": ""
+ },
+ {
+  "pool": "V07+val|m1",
+  "variant": "ct_role_res",
+  "events": 260,
+  "ingress": 36,
+  "seconds": 0.75,
+  "error": ""
+ },
+ {
+  "pool": "V07+val|m2",
+  "variant": "tw_role_res",
+  "events": 165,
+  "ingress": 24,
+  "seconds": 1.4,
+  "error": ""
+ },
+ {
+  "pool": "V07+val|m2",
+  "variant": "ct_role_res",
+  "events": 165,
+  "ingress": 24,
+  "seconds": 0.01,
+  "error": ""
+ },
+ {
+  "pool": "V08+val|m1",
+  "variant": "tw_role_res",
+  "events": 241,
+  "ingress": 36,
+  "seconds": 2.12,
+  "error": ""
+ },
+ {
+  "pool": "V08+val|m1",
+  "variant": "ct_role_res",
+  "events": 241,
+  "ingress": 36,
+  "seconds": 0.4,
+  "error": ""
+ },
+ {
+  "pool": "V08+val|m2",
+  "variant": "tw_role_res",
+  "events": 164,
+  "ingress": 24,
+  "seconds": 1.47,
+  "error": ""
+ },
+ {
+  "pool": "V08+val|m2",
+  "variant": "ct_role_res",
+  "events": 164,
+  "ingress": 24,
+  "seconds": 0.37,
+  "error": ""
+ }
+]

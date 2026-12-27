@@ -1,0 +1,90 @@
+# Who Asked for That? Attributing AI Agent Tool Calls to User Requests from HTTP Traffic
+
+Replication materials for the paper by Andrea Bisegna, Tahir Ahmad and Silvio Ranise.
+
+Several users ask the same AI agent for the same record, and the service logs every read under the agent's account.
+The paper asks which user request triggered each Model Context Protocol (MCP) tool call, using only HTTP traffic
+captured at the client side and at the backend side of the application. A call is attributed only when every
+admissible reconstruction of the traffic names the same request (*consensus*); otherwise the method abstains.
+
+This repository holds the attribution rules, the frozen protocols, the sealed predictions, the call-level scores
+and the analysis code of all six studies. Applications: AnythingLLM 1.21.0, Chat UI (revision cac5329), Flowise 3.1.4.
+All records are synthetic.
+
+## Quick start
+
+```bash
+pip install numpy
+./reproduce.sh          # recounts the tables of Studies 4-6 and the tracing appendix, compares hashes
+```
+
+Expected output: one `OK` line per study folder. See [REPRODUCE.md](REPRODUCE.md) for Studies 1-3 and for what
+needs private inputs.
+
+## Map of the experiments
+
+| Study | Question | Design | Folder | In the paper |
+|---|---|---|---|---|
+| 1 | Single calls: which rules and thresholds? | 120 batches, 360 tasks; development | [studies/study1_single_call](studies/study1_single_call) | Table 2, Section 4 |
+| 2 | Single-call rules fixed before collection; tracing adapters | 120 batches + 30 diagnostic; prospective | [studies/study2_single_call](studies/study2_single_call) | Tables 2, 6 |
+| 3 | Sequential consensus, repeated calls, five side arms (staggered arrival, imitation, faults, wording, second model) | 120 main batches, 584 calls; prospective | [studies/study3_sequential](studies/study3_sequential) | Tables 5, 7, 10, 11; Fig. 3 |
+| 4 | Dependent multi-step requests | 60 batches, 468 scored calls; prospective for the sequential rule | [studies/study4_study5_multistep_reactive](studies/study4_study5_multistep_reactive) | Table 8 |
+| 5 | A participant who reacts to another user's traffic | paired batches; prospective | same folder (`12C` files) | Section 5 |
+| - | Margin threshold for ranking, learned on Study 2 | offline | same folder, [`calibration/`](studies/study4_study5_multistep_reactive/calibration) | Sections 4-5 |
+| 4, reanalysis | Strict and echo consensus developed on Study 4 | offline, retrospective | [studies/study4_retrospective_strict_echo](studies/study4_retrospective_strict_echo) | Table 9 |
+| 6 | Strict and echo consensus on new traffic | 60 batches, 469 scored calls; prospective | [studies/study6_validation](studies/study6_validation) | Table 4, Fig. 2 |
+| 6, tracing | TraceWeaver and CrossTrace adaptations, one pool per application | offline, retrospective | [studies/study6_tracing_pooled](studies/study6_tracing_pooled) | Appendix B, Table B1, Fig. B1 |
+| 6, tracing | Same, one pool per application and machine | offline, retrospective | [studies/study6_tracing_by_machine](studies/study6_tracing_by_machine) | Appendix B, Table B1, Fig. B1 |
+
+Headline result (Study 6, 469 calls with corroborated origin): sequential consensus 252 correct, strict consensus
+374 correct, echo 386 correct, no wrong link observed; forced ranking on the strict histories 411 correct and 22 wrong.
+
+## Where things are
+
+| You want | Look at |
+|---|---|
+| The attribution rules | [`studies/study6_validation/lib/`](studies/study6_validation/lib) (`rules.py` sequential and ranking, `rules13.py` strict and echo, `brute13.py` brute-force oracle) |
+| Unit tests of the rules | `studies/study4_retrospective_strict_echo/tests/`, `studies/study6_validation/tests/` |
+| Tracing adapters and their thresholds | [`studies/study3_sequential/lib/`](studies/study3_sequential/lib) (`tw_adapter.py`, `crosstrace.py`, `tau_frozen.json`) |
+| A number quoted in the paper | `claim_map.csv` in the study folder: claim, value, formula, file, row |
+| Outcome of every call | `results/calls.csv` in the study folder (Study 1: `outputs/scores/`) |
+| What was fixed before collection | `protocol.md` and the `FROZEN*.json` manifest in the study folder |
+| What went wrong or changed | `PROBLEMS.md` and `deviations.md` in the study folder |
+| Column meanings | `DATA_DICTIONARY.md` (Study 6), `FIELDS.md` (Study 1), `field_dictionary.md` (Study 2) |
+
+Every study folder has a `README.md` with its question, counts and entry points.
+
+## Layout
+
+```
+studies/     one folder per study or analysis (table above)
+support/     shared evaluation code used by Studies 1-3
+layout.tsv   repository folder <-> working-folder id used inside the frozen scripts
+reproduce.sh one command for the recount
+```
+
+The scripts are byte-identical to the ones frozen before each collection, so the hashes in the freeze manifests
+can be checked. They refer to one another through short working-folder ids (`phase9` ... `phase15_1`);
+`layout.tsv` maps them to the folders above and `reproduce.sh` assembles that layout in `.build/`.
+"Phase N" in the documents is the same id.
+
+## What is not here
+
+- Raw HTTP captures, application records, port maps and the private id maps. They contain session material of the
+  laboratory instances; predictions and reference labels cannot be rebuilt without them.
+- Deployment and collection harness for the applications.
+- The TraceWeaver authors' code. `tw_adapter.py` expects it at commit `ee8dff3d` of
+  https://github.com/Sachin-A/TraceWeaver.
+- Model files and container images (versions are listed in each `protocol.md`).
+
+Protocols were fixed before each collection without public preregistration; the freeze manifests are published
+here for verification.
+
+## Licence and citation
+
+Code: MIT ([LICENSE](LICENSE)). Data tables and documents: CC BY 4.0 ([LICENSE-DATA](LICENSE-DATA)).
+To cite, see [CITATION.cff](CITATION.cff).
+
+---
+
+Fondazione Bruno Kessler, Center for Cybersecurity

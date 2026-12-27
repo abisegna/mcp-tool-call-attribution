@@ -1,0 +1,5 @@
+cell,batches,tasks,tasks_with_1_calls,tasks_with_2_calls,tasks_with_3_calls,tasks_unknown,mean_calls,batches_not_one_call_per_task,tool_sends,captured_calls,unmapped_sends
+F1S1,20,60,60,0,0,0,1.0,0,60,60,0
+F1S2,20,60,60,0,0,0,1.0,0,60,60,0
+F2S1,20,60,39,17,4,0,1.4167,9,85,85,0
+F2S2,20,60,44,15,1,0,1.2833,7,77,77,0

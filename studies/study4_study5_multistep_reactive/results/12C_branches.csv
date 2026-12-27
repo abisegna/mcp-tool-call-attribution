@@ -1,0 +1,10 @@
+app,treatment,branch,batches
+V06,adaptive,available,6
+V06,adaptive,event,4
+V06,control,open_loop,10
+V07,adaptive,timeout,10
+V07,control,open_loop,10
+V08,adaptive,available,6
+V08,adaptive,event,2
+V08,adaptive,timeout,2
+V08,control,open_loop,10

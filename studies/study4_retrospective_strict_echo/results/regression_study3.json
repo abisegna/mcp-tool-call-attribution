@@ -1,0 +1,37 @@
+{
+ "general_equals_historical": {
+  "True": 120
+ },
+ "groups": 120,
+ "groups_with_multi": 0,
+ "mpc_all": {
+  "calls": 584,
+  "decisions": {
+   "ambiguous": 58,
+   "assigned": 526
+  },
+  "identical_to_phase11": true
+ },
+ "mpc_echo": {
+  "calls": 584,
+  "decisions": {
+   "ambiguous": 58,
+   "assigned": 526
+  },
+  "identical_to_phase11": true
+ },
+ "rank_mpc_all": {
+  "margins_identical": true
+ },
+ "rank_mpc_echo": {
+  "margins_identical": true
+ },
+ "sequential_hist": {
+  "calls": 584,
+  "decisions": {
+   "ambiguous": 58,
+   "assigned": 526
+  },
+  "identical_to_phase11": true
+ }
+}

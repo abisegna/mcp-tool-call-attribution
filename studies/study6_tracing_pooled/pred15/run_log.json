@@ -1,0 +1,44 @@
+[
+ {
+  "pool": "V06+val",
+  "variant": "tw_role_res",
+  "events": 426,
+  "seconds": 10.91,
+  "error": ""
+ },
+ {
+  "pool": "V06+val",
+  "variant": "ct_role_res",
+  "events": 426,
+  "seconds": 0.91,
+  "error": ""
+ },
+ {
+  "pool": "V07+val",
+  "variant": "tw_role_res",
+  "events": 425,
+  "seconds": 8.55,
+  "error": ""
+ },
+ {
+  "pool": "V07+val",
+  "variant": "ct_role_res",
+  "events": 425,
+  "seconds": 2.73,
+  "error": ""
+ },
+ {
+  "pool": "V08+val",
+  "variant": "tw_role_res",
+  "events": 405,
+  "seconds": 6.37,
+  "error": ""
+ },
+ {
+  "pool": "V08+val",
+  "variant": "ct_role_res",
+  "events": 405,
+  "seconds": 1.58,
+  "error": ""
+ }
+]

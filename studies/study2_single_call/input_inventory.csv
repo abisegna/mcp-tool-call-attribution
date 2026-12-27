@@ -1,0 +1,20 @@
+path,origin,access,version,bytes,sha256_computed_today,note
+phase9/FROZEN9.json,Phase 9,read,,54566,04a29f50ca65fefcd88c474fd4ac42222604b26251c6dd3a7fccc9c0de4ad79c,declared freeze time 2026-12-25T18:14:08Z (inside file)
+phase9/manifest_planned.csv,Phase 9,read,,14271,887fcdf1bc8929b24e9fb87a6fcc805347e048bc7e86bdbdc16e660f18b26029,planned run manifest
+phase9/outputs/elementary/manifest_executed.csv,Phase 9,read,,25855,fb7bf27ac16859418682ecee68bac098bddf586e5cf6d64518f971fe4cecf704,
+phase9/protocol.md,Phase 9,read,,3893,351cc372b16a07c44a02702be47fc244deeb0e34a7b549c4ef1c6117a715c3aa,
+phase9/analysis_plan.md,Phase 9,read,,2467,efd3dda5e73d68c7fce524139ae49b95c2024f245301583b2240ab0c1888f8da,
+phase9/versions.md,Phase 9,read,,1610,b25966e1a2963d855650bc062463e83c758227f0939a326c23326cd2a27a2a14,
+phase9/PHASE9_FOR_PAPER.md,Phase 9,read,,18211,c0c07ce371e2f69000ed1c4813e6b5d0381c08b039b3fd1b982e88185e05bfa0,
+phase9/chain9.py,Phase 9,read,,8357,349c6884a8580a05eae5e1062ef8cb0ef088b291ebe14180aa318d96e411457b,
+phase9/predict9.py,Phase 9,read,,3886,7ff262c22cf906d0bb7261d22bb67fc9d6bf63b806b7ea3a95890e450f392bbb,
+phase9/score9.py,Phase 9,read,,18110,f072ba02ad9feac3e6a961b93902b6897dbb3734cabd83a108359e42abe634e0,
+phase9/run9.py,Phase 9,read,,16640,ba55c55812afaeb14f5eb5139ba097ed74b57295d01e0a5e2f373e1b74121003,
+phase9/supplement_offline_attribution/,Phase 9,read,10 files,33850,301789b62a13bcc77ae61317e4cc2dd82766ae552f86b448c7ff71474c9c774d,declared record time 2026-12-25T18:17:14Z (RECORD.txt) (digest of sorted per-file list)
+phase9/forpaper/,Phase 9 post hoc,read,11 files,45734,987e457b7c31b52b00b7b08beadf1eb605d89323c994a79abfe7583dd8b77ef0, (digest of sorted per-file list)
+phase9/outputs/pred/,Phase 9 predictions,read,5 files,150861,71118548a35d32b1125fad91a496f31895314b441140ff810380e401f039b193, (digest of sorted per-file list)
+phase9/outputs/supp_pred/,Phase 9,read,3 files,177057,152100a93d2fb9d0689a352fa5a593d77fa15b2de2a7fec4f80cc94f9c6780ef, (digest of sorted per-file list)
+phase9/outputs/private_reference.csv,Phase 9 private reference,read,,51209,81f8acfaf5f1dd57d30758148bd02900a099e167e4a764a0bc02afd8ff5269aa,
+phase9/study/units/,Phase 9 raw captures and hooks,read,3715 files,74988470,2968e68a9f8c80f732d99fca03a17d66b36b769c2ec333905b1bef3fc72b3f1a, (digest of sorted per-file list)
+phase9/outputs/packages/,Phase 9 packages,read,2 files,12318465,2aeb6307ef4c88417baaf9af413db97b4e3b63c1c1ab2e1cec249e573be7edef, (digest of sorted per-file list)
+phase10/inputs/JISA_v13.pdf,uploaded by the author 2026-12-26,read,,283747,cfdc2fc856f841a900d3198eb166b0c158a6d238578c4a1e39a02b2fe25d0ab2,

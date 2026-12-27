@@ -1,0 +1,9 @@
+method,subset,calls,correct->correct,correct->wrong,correct->no_decision,wrong->correct,wrong->wrong,wrong->no_decision,no_decision->correct,no_decision->wrong,no_decision->no_decision,wrong->wrong_same_recipient,wrong->wrong_other_recipient,new_errors,errors_removed,correct_lost,correct_gained,net_correct,net_wrong
+tw_role_res,all_469,469,17,11,6,16,34,27,11,17,330,26,8,28,43,17,27,10,-15
+tw_role_res,outside_old_cross_machine_links,449,17,11,6,13,32,12,11,17,330,26,6,28,25,17,24,7,3
+tw_role_res+threshold,all_469,469,0,0,0,0,0,0,2,3,464,0,0,3,0,0,2,2,3
+tw_role_res+threshold,outside_old_cross_machine_links,469,0,0,0,0,0,0,2,3,464,0,0,3,0,0,2,2,3
+ct_role_res,all_469,469,26,7,32,15,40,57,33,32,227,21,19,39,72,39,48,9,-33
+ct_role_res,outside_old_cross_machine_links,451,26,7,32,14,37,43,33,32,227,21,16,39,57,39,47,8,-18
+ct_role_res+threshold,all_469,469,3,4,12,1,6,13,11,8,411,6,0,12,14,16,12,-4,-2
+ct_role_res+threshold,outside_old_cross_machine_links,464,3,4,12,1,6,8,11,8,411,6,0,12,9,16,12,-4,3

@@ -1,0 +1,7 @@
+method,calls,correct,wrong,no_decision
+tw_role_res,122,2,20,100
+tw_role_res+threshold,122,0,0,122
+ct_role_res,122,15,24,83
+ct_role_res+threshold,122,5,2,115
+rank_strict_forced,122,122,0,0
+rank_strict_threshold,122,122,0,0

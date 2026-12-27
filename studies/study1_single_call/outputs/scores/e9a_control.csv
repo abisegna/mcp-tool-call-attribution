@@ -1,0 +1,13 @@
+unit,block,order,strategy,status,interrupted,attempts_sent,first_attempt_effect,effects_for_operation,verdict_read,decision
+E9A-control-C-R1-b1,1,C,R1,ok,1,2,0,1,,blind_retry
+E9A-control-W-R1-b1,1,W,R1,ok,1,2,1,2,,blind_retry
+E9A-control-C-R2-b1,1,C,R2,ok,1,2,0,1,FINAL_NO_EFFECT,retry
+E9A-control-W-R2-b1,1,W,R2,ok,1,1,1,1,COMMITTED,stop
+E9A-control-W-R1-b2,2,W,R1,ok,1,2,1,2,,blind_retry
+E9A-control-W-R2-b2,2,W,R2,ok,1,1,1,1,COMMITTED,stop
+E9A-control-C-R2-b2,2,C,R2,ok,1,2,0,1,FINAL_NO_EFFECT,retry
+E9A-control-C-R1-b2,2,C,R1,ok,1,2,0,1,,blind_retry
+E9A-control-C-R2-b3,3,C,R2,ok,1,2,0,1,FINAL_NO_EFFECT,retry
+E9A-control-W-R2-b3,3,W,R2,ok,1,1,1,1,COMMITTED,stop
+E9A-control-W-R1-b3,3,W,R1,ok,1,2,1,2,,blind_retry
+E9A-control-C-R1-b3,3,C,R1,ok,1,2,0,1,,blind_retry

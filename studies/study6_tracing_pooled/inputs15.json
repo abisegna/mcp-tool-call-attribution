@@ -1,0 +1,49 @@
+{
+ "reused_inputs_sha256": {
+  "phase14/packages/JISA_phase14_private.zip": "5a72edf6a053b460d645d161d6ddab3931f08f0bc770e26246bb01a0bd479bf4",
+  "phase14/FROZEN14.json": "7a0f8264b2c9df0edaaad33178b6aee75440165aa4586911a67bd5c4e97b3823",
+  "phase14/pred14/predictions.csv": "66e28386d2b8ea7effa6388c043b370be77ce1000f48d67a8be01b8177ba1375",
+  "phase14/private/reference.csv": "77d7317112b590835d01f21eeb690626d0abe554adf7e2de4bd48030f70355e8",
+  "phase14/results/calls.csv": "dd7b6d1b2754868ade190be8f85e932e1bb5a4129c69743243c63bb83219fa09",
+  "phase14/results/tasks.csv": "07652024874d38731a072c8e99f610b60e053b039dde171b7430790fc9976fa7",
+  "phase14/manifest14.csv": "265e3e059e5b194c8c03894dfec8cb647193f9cdce0b8ebe9b93cbf23e727054",
+  "phase11/lib/tw_adapter.py": "894fdeca79ef7ab1a5557009cc04e54dc8bc4738080229c2587ef7b349777401",
+  "phase11/lib/crosstrace.py": "48ee61213603a2379b367ba451b868e1a45968ef0b2b14b35ce57a071899f140",
+  "phase11/lib/tau_frozen.json": "d8171855947d83ac1bc568d8020569a65f03b1e3362d689f72035d31a39e9251",
+  "phase11/predict11.py": "de0095e4cc63666fb448dcd64c764f7b4ad56c0dcebc7e62959df759ac341c98",
+  "phase11/results/calls.csv": "e2f03becca2ee5b90f005284a425b390a9b63214600f33ea6286146690dfb689",
+  "phase12/calibration/threshold.json": "b8f035489b5ed04bf04e1ba9c85de1e92c8f38022ad6537af5920aa5d0ffabe3"
+ },
+ "study6_captures": {
+  "batches": 60,
+  "files": 180,
+  "sha256_of_file_hashes": "f8a38a11ac847e7a81d03c6ba7a4382470f53a7984dcfc2abf8076f9cd712049"
+ },
+ "traceweaver": {
+  "commit": "ee8dff3d62eb145f5d50352cc5cc50649c173cd5",
+  "src_py_sha256": "975f9fd09db0b5d6820c1ca0f4a231ab7258b805e88d7da033567f20d912f4e1",
+  "license_file": "LICENSE.md"
+ },
+ "tau": {
+  "tw_role_res": "3.2944265783049147",
+  "ct_role_res": "3.589113442732369"
+ },
+ "study3_provenance": {
+  "ct_role_res": [
+   518,
+   44
+  ],
+  "ct_role_res+threshold": [
+   451,
+   3
+  ],
+  "tw_role_res": [
+   383,
+   87
+  ],
+  "tw_role_res+threshold": [
+   303,
+   0
+  ]
+ }
+}

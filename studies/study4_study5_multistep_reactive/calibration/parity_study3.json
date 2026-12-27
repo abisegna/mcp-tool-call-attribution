@@ -1,0 +1,12 @@
+{
+ "N": 582,
+ "correct": 524,
+ "ambiguous": 58,
+ "forced": {
+  "correct": 570,
+  "wrong": 12
+ },
+ "forced_agrees_with_consensus_links": true,
+ "inf_reproduces_consensus": true,
+ "ranking_without_history": 0
+}

@@ -1,0 +1,8 @@
+case,changes,verdict
+baseline_effect_observed,{},CONSISTENT
+effect_evidence_hidden,"{""effect"": ""unknown""}",UNRESOLVED
+effect_evidence_restored,"{""effect"": ""observed""}",CONSISTENT
+effect_shown_absent,"{""effect"": ""none""}",UNRESOLVED
+vector63_prior_effect,"{""cancellation"": ""accepted"", ""late_effect"": ""observed""}",CONSISTENT
+vector63_effect_evidence_hidden,"{""cancellation"": ""accepted"", ""late_effect"": null, ""effect"": ""unknown""}",UNRESOLVED
+vector63_restored,"{""cancellation"": ""accepted"", ""late_effect"": ""observed""}",CONSISTENT

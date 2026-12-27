@@ -1,0 +1,40 @@
+{
+ "reused_inputs_sha256": {
+  "../phase11/FROZEN11.json": "a2de22856134e4701f49292a5b08771e714b6ab2223552b63313d0a72227732f",
+  "../phase11/lib/rules.py": "e5d7dde0b30844bc7a71b56ad46ba5ea5b152ba37f588284b30f57d069b72aff",
+  "../phase11/predict11.py": "de0095e4cc63666fb448dcd64c764f7b4ad56c0dcebc7e62959df759ac341c98",
+  "../phase11/reference11.py": "7c4b68a7f29c7ff29c31a5d84c582c52a84bd8d4c8e6662241d8c935b279ce6c",
+  "../phase11/score11.py": "cd307a165647e3351ad2945f1de9a7dc945ae78cb9ed1aa9c743fd51b1c67e3a",
+  "../phase11/pred/predictions.csv": "05cca01214e8d8073da10f8921c7e220623409f7e4b3823ad20cb435b7a02353",
+  "../phase11/reference_private.csv": "a237d5ccc34a2874848765a9f080ba760cd8fe697dfcdceff9765d1a6bbbeb88",
+  "../phase11/results/calls.csv": "e2f03becca2ee5b90f005284a425b390a9b63214600f33ea6286146690dfb689",
+  "../phase10/posthoc/S2_reference_private.csv": "e50c0ff1ac8464e3a5992ad3abf72e77b139b7f48262f89ece1c8b139ad0b597",
+  "../phase11/work/synthetic_services/fixtures/validation.json": "1c1b153ea11f8a753bd836acf24577b1cdba6ca7c35c623175f0a5c41709706c"
+ },
+ "images": [
+  "lab/agent-canvas:1.58.0 <none> 5ca117566ff0",
+  "lab/opencode:2.6.7 <none> 4d0be88a4bf3",
+  "mongo:7 sha256:2e7d41a1f44c2298ee549ab9be485f1e09fc80864b39d55b2a738d7bd8651208 732ab660a08d",
+  "mintplexlabs/anythingllm:1.21.0 sha256:7e2815041a52827b60144367091d8d1277548e8ecfb5accd88b1b81f70f26f86 79b05dddf826",
+  "flowiseai/flowise:3.1.4 sha256:3922767afb52a5777759fd8b28a3c9eee864daea96018a791f2429eae2a76571 589c13652964",
+  ""
+ ],
+ "model": "Qwen2.5-3B-Instruct Q4_K_M (M1), llama.cpp v1.2.0 build of Phase 11, 4 slots, temperature 0.2",
+ "mitmproxy": "12.3.2",
+ "predictions": {
+  "12B": "21e7b27d335745b8c8a2eb4e06d003aa9eca13b2a46851f9a702e38f0f989ce0  predictions.csv",
+  "12B_sealed_utc": "2026-12-27T00:53:53Z",
+  "12C": "11d78a4d175ccf0895cad18c24ee14cc061745c378a80fb8248338e9055485c2  predictions.csv",
+  "12C_sealed_utc": "2026-12-27T01:39:24Z"
+ },
+ "threshold_sha256": "b8f035489b5ed04bf04e1ba9c85de1e92c8f38022ad6537af5920aa5d0ffabe3",
+ "frozen12": {
+  "frozen_utc": "2026-12-26T23:41:42Z",
+  "local_commit_before_freeze": "406d355ad75fb8d0372ed56ab17a05db73d8e4db",
+  "files": 29,
+  "manifest_file": "FROZEN12_manifest.txt",
+  "manifest_sha256": "c91f1031025a45e89159728836167995728c2c6ad6fc504cfa1f7de91979c4ea",
+  "phase11_freeze_sha256": "",
+  "public_preregistration": false
+ }
+}

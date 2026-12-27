@@ -1,0 +1,42 @@
+claim,value,numerator,denominator,series,path,filter_or_command
+Threshold selected on Study 2 (s^2),0.6436477831884986,351,419,Study 2 main,calibration/threshold.json,python3 calibration/calibrate.py select
+Study 3: calibrated ranking correct links,526,526,582,Study 3 main (post hoc),results/12A_policies.csv,"sample=study3_posthoc, policy=ranking_calibrated"
+Study 3: calibrated ranking wrong links,0,0,582,Study 3 main (post hoc),results/12A_policies.csv,same row
+Study 3: extra links of calibrated ranking over consensus,2,2,2,Study 3 main (post hoc),results/12A_policies.csv,"extra_correct, extra_wrong"
+Study 3: consensus correct,524,524,582,Study 3 main,results/12A_policies.csv,policy=consensus
+Study 3: forced ranking wrong,12,12,582,Study 3 main,results/12A_policies.csv,policy=ranking_forced
+12B: sequential consensus correct links,148,148,468,"12B, 60 batches",results/12B_rules.csv,"scope=all, method=sequential"
+12B: sequential consensus wrong links,0,0,468,"12B, 60 batches",results/12B_rules.csv,"scope=all, method=sequential"
+12B: single-call rule correct links,0,0,468,"12B, 60 batches",results/12B_rules.csv,"scope=all, method=single_call"
+12B: single-call rule wrong links,0,0,468,"12B, 60 batches",results/12B_rules.csv,"scope=all, method=single_call"
+12B: calibrated ranking correct links,148,148,468,"12B, 60 batches",results/12B_rules.csv,"scope=all, method=rank_calibrated"
+12B: calibrated ranking wrong links,0,0,468,"12B, 60 batches",results/12B_rules.csv,"scope=all, method=rank_calibrated"
+12B: forced ranking correct links,158,158,468,"12B, 60 batches",results/12B_rules.csv,"scope=all, method=rank_forced"
+12B: forced ranking wrong links,18,18,468,"12B, 60 batches",results/12B_rules.csv,"scope=all, method=rank_forced"
+12B: model timing correct links,0,0,468,"12B, 60 batches",results/12B_rules.csv,"scope=all, method=model_timing"
+12B: model timing wrong links,0,0,468,"12B, 60 batches",results/12B_rules.csv,"scope=all, method=model_timing"
+12B: calls inapplicable to the sequential rule (parallel proposals),279,279,468,12B,results/12B_rules.csv,"scope=all, method=sequential"
+"12B: sequential minus single-call, correct/N (points, 95% interval)","31.6 [22.3, 41.0]",,,12B,results/12B_paired.csv,"scope=all, b=single_call"
+12B: tasks realising the expected chained sequence,111,111,180,12B tasks,results/12B_behaviour.csv,scope=all
+12B: tasks with a visible chain,125,125,180,12B tasks,results/12B_behaviour.csv,scope=all
+12B: tasks realising the sequence with every call correctly attributed (sequential),55,55,180,12B tasks,results/12B_behaviour.csv,scope=all
+12C control: sequential correct,97,97,115,"12C control, 30 batches",results/12C_summary.csv,"scope=all, method=sequential"
+12C control: sequential wrong,0,0,115,12C control,results/12C_summary.csv,"scope=all, method=sequential"
+12C control: pairs with a focal call attributed to another task (sequential),0,0,30,12C control,results/12C_summary.csv,"scope=all, method=sequential"
+12C adaptive: sequential correct,94,94,113,"12C adaptive, 30 batches",results/12C_summary.csv,"scope=all, method=sequential"
+12C adaptive: sequential wrong,0,0,113,12C adaptive,results/12C_summary.csv,"scope=all, method=sequential"
+12C adaptive: pairs with a focal call attributed to another task (sequential),0,0,30,12C adaptive,results/12C_summary.csv,"scope=all, method=sequential"
+12C control: rank_forced correct,115,115,115,"12C control, 30 batches",results/12C_summary.csv,"scope=all, method=rank_forced"
+12C control: rank_forced wrong,0,0,115,12C control,results/12C_summary.csv,"scope=all, method=rank_forced"
+12C control: pairs with a focal call attributed to another task (rank_forced),0,0,30,12C control,results/12C_summary.csv,"scope=all, method=rank_forced"
+12C adaptive: rank_forced correct,110,110,113,"12C adaptive, 30 batches",results/12C_summary.csv,"scope=all, method=rank_forced"
+12C adaptive: rank_forced wrong,0,0,113,12C adaptive,results/12C_summary.csv,"scope=all, method=rank_forced"
+12C adaptive: pairs with a focal call attributed to another task (rank_forced),0,0,30,12C adaptive,results/12C_summary.csv,"scope=all, method=rank_forced"
+12C control: rank_calibrated correct,97,97,115,"12C control, 30 batches",results/12C_summary.csv,"scope=all, method=rank_calibrated"
+12C control: rank_calibrated wrong,0,0,115,12C control,results/12C_summary.csv,"scope=all, method=rank_calibrated"
+12C control: pairs with a focal call attributed to another task (rank_calibrated),0,0,30,12C control,results/12C_summary.csv,"scope=all, method=rank_calibrated"
+12C adaptive: rank_calibrated correct,94,94,113,"12C adaptive, 30 batches",results/12C_summary.csv,"scope=all, method=rank_calibrated"
+12C adaptive: rank_calibrated wrong,0,0,113,12C adaptive,results/12C_summary.csv,"scope=all, method=rank_calibrated"
+12C adaptive: pairs with a focal call attributed to another task (rank_calibrated),0,0,30,12C adaptive,results/12C_summary.csv,"scope=all, method=rank_calibrated"
+"12C: adaptive minus control, consensus correct/N (points, 95% interval)","-1.2 [-6.5, 3.6]",,,"12C, 30 pairs",results/12C_summary.csv,"scope=all, method=sequential"
+12C: pairs evaluable in both arms,27,27,30,12C,results/12C_summary.csv,scope=all

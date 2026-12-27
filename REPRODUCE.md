@@ -1,0 +1,40 @@
+# Reproducing the results
+
+Requirements: Python 3.10 or later with `numpy`. No network, model, container or GPU.
+
+## One command
+
+```bash
+./reproduce.sh
+```
+
+It copies the tree into `.build/` under the working-folder ids of `layout.tsv`, runs each study's own
+`reproduce.sh` and compares the regenerated `results.sha256` with the committed one.
+
+| Folder | What is recomputed from the published data |
+|---|---|
+| studies/study4_study5_multistep_reactive | tables of Studies 4 and 5 and of the threshold analysis, from call-level tables |
+| studies/study4_retrospective_strict_echo | Table 9 counts, intervals and claim map |
+| studies/study6_validation | Table 4, Fig. 2 data, task-level counts, intervals |
+| studies/study6_tracing_pooled | Appendix B, one pool per application |
+| studies/study6_tracing_by_machine | Appendix B, one pool per application and machine; comparison of the two poolings |
+
+## Studies 1 to 3
+
+Their published tables are in `outputs/scores/` (Study 1) and `results/` (Studies 2 and 3). Studies 1 and 2 ship a
+`reproduce_tables.py` that rebuilds the aggregated tables from the elementary ones and compares them byte by byte.
+Run them after `./reproduce.sh`, inside the assembled layout (Study 1 also needs `pyyaml`, `cryptography` and `mitmproxy`):
+
+```bash
+cd .build
+python3 phase9/reproduce_tables.py
+(cd phase10 && python3 reproduce_tables.py)      # prints: tables checked: 30 different: 0
+```
+
+Study 3 tables were produced by `score11.py` from the sealed predictions and the private reference; they are
+published as they are and cannot be rebuilt from this repository alone.
+
+## What needs private inputs
+
+Rebuilding predictions (`predict*.py`), reference labels and the tracing decisions needs the raw captures and
+private maps, which are not published. The sealed predictions and their hashes are in each study's `pred*` folder.

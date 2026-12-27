@@ -1,0 +1,9 @@
+app,group,batches,planned_tasks,started_tasks,tasks_with_ok_status,tasks_without_call,tasks_with_several_calls,server_received_calls,proxy_captured_calls,app_tool_send_events,strong_reference_calls,weak,conflict,none,batches_violating_one_call_per_task,evaluable_fraction
+V06,diag,10,30,30,30,0,0,30,30,30,30,0,0,0,0,1.0
+V06,main,40,120,120,120,0,49,177,176,177,176,0,0,0,21,1.0
+V07,diag,10,30,30,30,2,0,30,30,30,28,0,0,2,0,0.9333
+V07,main,40,120,120,120,15,0,125,105,125,104,1,0,0,5,0.9905
+V08,diag,10,30,30,30,0,0,30,30,30,30,0,0,0,0,1.0
+V08,main,40,120,120,120,4,0,121,116,121,116,0,0,0,2,1.0
+all,main,120,360,360,360,19,49,423,397,423,396,1,0,0,28,0.9975
+all,diag,30,90,90,90,2,0,90,90,90,88,0,0,2,0,0.9778

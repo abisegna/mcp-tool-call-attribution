@@ -1,0 +1,16 @@
+sample,policy,threshold,N,correct,wrong,not_assigned,coverage_pct,correct_pct,wrong_pct,risk_pct,extra_correct,extra_wrong,extra_risk_pct,common_links_agree,batches_deciding,batches_with_wrong,upper95_wrong_batch_pct,correct_minus_consensus_pts,c_lo,c_hi,wrong_minus_consensus_pts,w_lo,w_hi
+study2_calibration,consensus,,419,349,0,70,83.3,83.3,0.0,0.0,0,0,NA,True,107,0,2.8,,,,,,
+study2_calibration,ranking_calibrated,0.6436477831884986,419,351,0,68,83.8,83.8,0.0,0.0,2,0,0.0,True,107,0,2.8,0.48,0.0,1.45,0.0,0.0,0.0
+study2_calibration,ranking_forced,,419,395,24,0,100.0,94.3,5.73,5.73,46,24,34.3,True,120,11,NA,10.98,7.73,14.32,5.73,2.98,8.49
+study3_posthoc,consensus,,582,524,0,58,90.0,90.0,0.0,0.0,0,0,NA,True,113,0,2.6,,,,,,
+study3_posthoc,ranking_calibrated,0.6436477831884986,582,526,0,56,90.4,90.4,0.0,0.0,2,0,0.0,True,113,0,2.6,0.34,0.0,1.03,0.0,0.0,0.0
+study3_posthoc,ranking_forced,,582,570,12,0,100.0,97.9,2.06,2.06,46,12,20.7,True,120,6,NA,7.9,5.76,10.1,2.06,0.7,3.45
+study3_posthoc_V06,consensus,,206,186,0,20,90.3,90.3,0.0,0.0,0,0,NA,True,40,0,7.2,,,,,,
+study3_posthoc_V06,ranking_calibrated,0.6436477831884986,206,188,0,18,91.3,91.3,0.0,0.0,2,0,0.0,True,40,0,7.2,0.97,0.0,2.9,0.0,0.0,0.0
+study3_posthoc_V06,ranking_forced,,206,202,4,0,100.0,98.1,1.94,1.94,16,4,20.0,True,40,2,NA,7.77,4.04,11.27,1.94,0.0,4.06
+study3_posthoc_V07,consensus,,184,184,0,0,100.0,100.0,0.0,0.0,0,0,NA,True,40,0,7.2,,,,,,
+study3_posthoc_V07,ranking_calibrated,0.6436477831884986,184,184,0,0,100.0,100.0,0.0,0.0,0,0,NA,True,40,0,7.2,0.0,0.0,0.0,0.0,0.0,0.0
+study3_posthoc_V07,ranking_forced,,184,184,0,0,100.0,100.0,0.0,0.0,0,0,NA,True,40,0,7.2,0.0,0.0,0.0,0.0,0.0,0.0
+study3_posthoc_V08,consensus,,192,154,0,38,80.2,80.2,0.0,0.0,0,0,NA,True,33,0,8.7,,,,,,
+study3_posthoc_V08,ranking_calibrated,0.6436477831884986,192,154,0,38,80.2,80.2,0.0,0.0,0,0,NA,True,33,0,8.7,0.0,0.0,0.0,0.0,0.0,0.0
+study3_posthoc_V08,ranking_forced,,192,184,8,0,100.0,95.8,4.17,4.17,30,8,21.1,True,40,4,NA,15.62,10.42,20.83,4.17,1.04,7.29

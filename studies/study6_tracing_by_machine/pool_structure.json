@@ -1,0 +1,62 @@
+{
+ "V06+val|m1": {
+  "batches": 12,
+  "ingress": 36,
+  "model_first": 36,
+  "model_final": 91,
+  "mcp": 91,
+  "mcp_without_result": 0,
+  "overlapping_batch_pairs": 0,
+  "events": 254
+ },
+ "V06+val|m2": {
+  "batches": 8,
+  "ingress": 24,
+  "model_first": 24,
+  "model_final": 62,
+  "mcp": 62,
+  "mcp_without_result": 0,
+  "overlapping_batch_pairs": 0,
+  "events": 172
+ },
+ "V07+val|m1": {
+  "batches": 12,
+  "ingress": 36,
+  "model_first": 36,
+  "model_final": 90,
+  "mcp": 98,
+  "mcp_without_result": 4,
+  "overlapping_batch_pairs": 0,
+  "events": 260
+ },
+ "V07+val|m2": {
+  "batches": 8,
+  "ingress": 24,
+  "model_first": 24,
+  "model_final": 54,
+  "mcp": 63,
+  "mcp_without_result": 0,
+  "overlapping_batch_pairs": 0,
+  "events": 165
+ },
+ "V08+val|m1": {
+  "batches": 12,
+  "ingress": 36,
+  "model_first": 36,
+  "model_final": 76,
+  "mcp": 93,
+  "mcp_without_result": 0,
+  "overlapping_batch_pairs": 0,
+  "events": 241
+ },
+ "V08+val|m2": {
+  "batches": 8,
+  "ingress": 24,
+  "model_first": 24,
+  "model_final": 47,
+  "mcp": 69,
+  "mcp_without_result": 0,
+  "overlapping_batch_pairs": 0,
+  "events": 164
+ }
+}

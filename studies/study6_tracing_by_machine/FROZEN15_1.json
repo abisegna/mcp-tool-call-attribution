@@ -1,0 +1,8 @@
+{
+ "frozen_utc": "2026-12-27T13:40:44Z",
+ "local_commit_before_freeze": "9710495e5f08edc7434365c17d6107fb14d95776",
+ "files": 20,
+ "manifest_file": "FROZEN15_1_manifest.txt",
+ "manifest_sha256": "bb6a9d3989b829cdf730d5ab0d04b50405eeff5fe24fbd832b282a6173c841b6",
+ "nature": "local post hoc freeze of a sensitivity analysis; Phase 15 outcomes were known"
+}

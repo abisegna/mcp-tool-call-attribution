@@ -1,0 +1,12 @@
+# Destinazioni NON osservate dalle viste C/B (phase2_design/protocol, voci "Perimetro"). Non contano come falsi negativi.
+V01: [{destination: "sqlite di Grafana", reason: "embedded, non HTTP"}]
+V02: [{destination: "MariaDB 3306", reason: "protocollo non HTTP"}]
+V03: [{destination: "Valkey 6379", reason: "RESP"}, {destination: "sqlite", reason: "embedded"}]
+V04: [{destination: "PostgreSQL 5432", reason: "protocollo non HTTP"}]
+V05: [{destination: "file JSONL del flow", reason: "filesystem"}]
+V06: [{destination: "archivi interni", reason: "filesystem"}]
+V07: [{destination: "database interno", reason: "non HTTP o embedded"}]
+V08: [{destination: "database interno", reason: "non HTTP o embedded"}]
+V09: [{destination: "MySQL, Redis/kvrocks, NATS", reason: "protocollo non HTTP"}, {destination: "Elasticsearch, MinIO", reason: "HTTP interno allo stack, fuori dalle viste C/B"}]
+V10: [{destination: "archivi interni e processi del container", reason: "filesystem/loopback interno"}]
+V11: [{destination: "archivi interni", reason: "filesystem"}]

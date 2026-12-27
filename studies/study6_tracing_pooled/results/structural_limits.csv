@@ -1,0 +1,20 @@
+quantity,value
+ingress spans (client requests),180
+MCP spans observed,476
+MCP spans with a parseable result (usable by *_res variants),472
+scored calls N,469
+structural ceiling of decisions: one call per request,180
+ceiling coverage = requests / N (%),38.4
+requests with at least one scored call (cardinality ceiling of correct links),180
+cardinality ceiling of correct/N (%),38.4
+model exchanges classified model_first (request does not end with a tool message),180
+model exchanges classified model_final (request ends with a tool message),420
+tw_role_res: decisions among all 476 calls,113
+tw_role_res+threshold: decisions among all 476 calls,0
+ct_role_res: decisions among all 476 calls,180
+ct_role_res+threshold: decisions among all 476 calls,41
+strict: decisions among the 7 calls without corroborated reference,3
+tw_role_res: decisions among the 7 calls without corroborated reference,2
+tw_role_res+threshold: decisions among the 7 calls without corroborated reference,0
+ct_role_res: decisions among the 7 calls without corroborated reference,3
+ct_role_res+threshold: decisions among the 7 calls without corroborated reference,2

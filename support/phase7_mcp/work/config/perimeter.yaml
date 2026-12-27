@@ -1,0 +1,27 @@
+# Regole di perimetro di R_full (ground_truth_definition.md par.2) e del gateway R3 (robustness_conditions.md par.4).
+# BOZZA NON CONGELATA: la classificazione per ruolo e una scelta scientifica da approvare prima del freeze.
+# Regole generiche (ruoli e laboratorio), nessuna voce per le 11 app. Ordine di applicazione: vedi ground_truth/perimeter.py.
+version: perimeter-draft-1
+# DECISIONE DELL'AUTORE (23-12-2026): laboratorio fuori da G e A; precisione e recall in due strati separati
+# (applicazione, laboratorio) con numeratore e denominatore dello stesso strato.
+recall_lab_model_mcp: false    # nessuna voce di laboratorio nello strato applicativo
+recall_lab_http_services: true   # nel riferimento, ma solo nello strato laboratorio
+unclassified: exclude          # exclude | include (include = C|B per le righe senza ruolo, es. tutto l'SBOM)
+non_http_ports: [25, 53, 587, 1025, 3306, 5432, 5672, 6379, 27017]
+roles:                         # ruolo -> vista e identita (canoniche, dopo normalization.yaml)
+  server_software:             # server web e framework server: visibili da C
+    view: C
+    names: [nginx, apache-httpd, caddy, tomcat, jetty, uvicorn, gunicorn, express, django, flask, fastapi, laravel, rails, php]
+  http_client:                 # librerie client HTTP: visibili da B
+    view: B
+    names: [httpx, httpx2, requests, urllib3, aiohttp, undici, axios, node-fetch, got, openai-python, openai-node, guzzlehttp,
+            okhttp, curl, mcp, fastmcp]
+  model_server:
+    view: B
+    names: [llama.cpp, ollama]
+# librerie JS servite: gli stem di normalization.yaml:asset_libs (salvo http_client) e le righe js_library/asset/inventario JS -> C
+server_aliases:                # nome configurato del server MCP di laboratorio -> serverInfo (sorgente synthetic_services)
+  lab-catalog: lab-catalog-mcp
+  lab-orders: lab-orders-mcp
+gateway:
+  identities: [nginx]          # auto-dichiarazione del gateway: fuori da R e osservazioni nella lettura primaria

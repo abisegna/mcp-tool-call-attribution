@@ -1,0 +1,17 @@
+analysis,profile,conversation,app,full_correct,window_args_correct,calls_with_reference,batches,difference,boot_2.5,boot_97.5
+PRIMARY,P1,shared,pooled,62,0,90,30,0.6889,0.6,0.7778
+PRIMARY,P1,shared,V06,18,0,30,10,0.6,0.4667,0.6667
+PRIMARY,P1,shared,V07,30,0,30,10,1.0,1.0,1.0
+PRIMARY,P1,shared,V08,14,0,30,10,0.4667,0.2,0.7333
+secondary,P1,separate,pooled,60,0,90,30,0.6667,0.6,0.7333
+secondary,P1,separate,V06,22,0,30,10,0.7333,0.6667,0.8667
+secondary,P1,separate,V07,30,0,30,10,1.0,1.0,1.0
+secondary,P1,separate,V08,8,0,30,10,0.2667,0.0667,0.4667
+secondary,P2,shared,pooled,88,0,90,30,0.9778,0.9333,1.0
+secondary,P2,shared,V06,28,0,30,10,0.9333,0.8,1.0
+secondary,P2,shared,V07,30,0,30,10,1.0,1.0,1.0
+secondary,P2,shared,V08,30,0,30,10,1.0,1.0,1.0
+secondary,P2,separate,pooled,84,0,90,30,0.9333,0.8889,0.9778
+secondary,P2,separate,V06,24,0,30,10,0.8,0.6667,0.9333
+secondary,P2,separate,V07,30,0,30,10,1.0,1.0,1.0
+secondary,P2,separate,V08,30,0,30,10,1.0,1.0,1.0

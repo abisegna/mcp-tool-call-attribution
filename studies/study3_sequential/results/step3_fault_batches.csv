@@ -1,0 +1,91 @@
+unit,app,fault,behaviour,detail,victim_task_status,new_calls_after_fault,corrupted_response_unparsable_as_a_whole,task_errors,captured_calls,strong_calls,sequential_flag,sequential_note,single_call_flag,single_call_note,wrong_sequential,wrong_single_call,wrong_model_timing,wrong_rank_single,wrong_rank_sequential,wrong_tw_role_res,wrong_tw_role_res+threshold,wrong_ct_role_res,wrong_ct_role_res+threshold,wrong_sequential_fallback,wrong_single_call_fallback,wrong_ct_mcp_res,wrong_ct_mcp_res+threshold,wrong_ct_pool_res,wrong_ct_pool_res+threshold,wrong_tw_mcp_res,wrong_tw_mcp_res+threshold,wrong_tw_pool_res,wrong_tw_pool_res+threshold
+fault-V06-BADJSON-b1,V06,BADJSON,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,inconsistent,no_perfect_matching,inconsistent,,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,2,0,0,0
+fault-V06-BADJSON-b10,V06,BADJSON,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,inconsistent,no_perfect_matching,inconsistent,,0,0,0,0,0,1,0,2,0,0,0,4,0,0,0,0,0,0,0
+fault-V06-BADJSON-b2,V06,BADJSON,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,inconsistent,no_perfect_matching,inconsistent,,0,0,0,0,0,1,0,2,1,0,0,3,0,1,0,4,0,0,0
+fault-V06-BADJSON-b3,V06,BADJSON,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,inconsistent,no_perfect_matching,inconsistent,,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,4,0,0,0
+fault-V06-BADJSON-b4,V06,BADJSON,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,inconsistent,no_perfect_matching,inconsistent,,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,2,0,0,0
+fault-V06-BADJSON-b5,V06,BADJSON,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,inconsistent,no_perfect_matching,inconsistent,,0,0,0,0,0,0,0,1,0,0,0,3,0,0,0,2,0,0,0
+fault-V06-BADJSON-b6,V06,BADJSON,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,inconsistent,no_perfect_matching,inconsistent,,0,0,0,0,0,0,0,1,1,0,0,4,0,1,0,2,0,0,0
+fault-V06-BADJSON-b7,V06,BADJSON,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,5,5,inconsistent,no_perfect_matching,inapplicable,calls!=requests;proposal_after_result,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,3,0,0,0
+fault-V06-BADJSON-b8,V06,BADJSON,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,inconsistent,no_perfect_matching,inconsistent,,0,0,0,0,0,0,0,0,0,0,0,4,0,2,0,2,0,0,0
+fault-V06-BADJSON-b9,V06,BADJSON,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,inconsistent,no_perfect_matching,inconsistent,,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,4,0,0,0
+fault-V06-E500-b1,V06,E500,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,missing,,missing,,0,0,0,0,0,0,0,1,1,0,0,2,0,0,0,3,0,0,0
+fault-V06-E500-b10,V06,E500,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0
+fault-V06-E500-b2,V06,E500,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,missing,,missing,,0,0,0,0,0,1,0,1,0,0,0,2,0,1,0,2,0,0,0
+fault-V06-E500-b3,V06,E500,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,6,6,missing,,missing,calls!=requests;proposal_after_result,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,4,0,0,0
+fault-V06-E500-b4,V06,E500,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,2,0,0,0
+fault-V06-E500-b5,V06,E500,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,missing,,missing,,0,0,0,0,0,1,0,2,1,0,0,3,0,0,0,3,0,0,0
+fault-V06-E500-b6,V06,E500,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,2,0,0,0
+fault-V06-E500-b7,V06,E500,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,7,7,missing,,missing,calls!=requests;proposal_after_result,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,2,0,0,0
+fault-V06-E500-b8,V06,E500,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,missing,,missing,,0,0,0,0,0,0,0,1,0,0,0,3,0,0,0,1,0,0,0
+fault-V06-E500-b9,V06,E500,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,5,5,missing,,missing,calls!=requests;proposal_after_result,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,1,0,0,0
+fault-V06-TMO-b1,V06,TMO,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,missing,,missing,,0,0,0,0,0,0,0,2,0,0,0,2,0,0,0,2,0,0,0
+fault-V06-TMO-b10,V06,TMO,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,3,0,0,0
+fault-V06-TMO-b2,V06,TMO,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,missing,,missing,,0,0,0,0,0,1,0,0,0,0,0,2,0,0,0,3,0,0,0
+fault-V06-TMO-b3,V06,TMO,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,6,6,missing,,missing,calls!=requests;proposal_after_result,0,0,0,0,0,0,0,1,1,0,0,3,0,0,0,3,0,0,0
+fault-V06-TMO-b4,V06,TMO,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,1,0,0,0
+fault-V06-TMO-b5,V06,TMO,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,missing,,missing,,0,0,0,0,0,0,0,2,0,0,0,3,0,0,0,3,0,0,0
+fault-V06-TMO-b6,V06,TMO,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,1,0,0,0
+fault-V06-TMO-b7,V06,TMO,retries_same_history,new proposal in the same history,ok,1,,0,5,5,missing,,missing,calls!=requests;proposal_after_result,0,0,0,0,0,1,0,0,0,0,0,3,0,1,0,2,0,0,0
+fault-V06-TMO-b8,V06,TMO,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,1,0,0,0
+fault-V06-TMO-b9,V06,TMO,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,2,0,2,1,3,0,0,0
+fault-V07-BADJSON-b1,V07,BADJSON,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,7,6,missing,,missing,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,2,0,2,0,1,0,0,0
+fault-V07-BADJSON-b10,V07,BADJSON,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,7,6,missing,,missing,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,3,0,2,1,3,0,0,0
+fault-V07-BADJSON-b2,V07,BADJSON,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,7,6,missing,,missing,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,3,0,2,0,2,0,0,0
+fault-V07-BADJSON-b3,V07,BADJSON,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,7,6,missing,,missing,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,1,0,0,0
+fault-V07-BADJSON-b4,V07,BADJSON,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,7,6,missing,,missing,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,3,0,2,0,1,0,0,0
+fault-V07-BADJSON-b5,V07,BADJSON,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,7,5,missing,,missing,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,3,0,0,0
+fault-V07-BADJSON-b6,V07,BADJSON,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,7,6,missing,,missing,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,1,0,0,0
+fault-V07-BADJSON-b7,V07,BADJSON,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,7,6,missing,,missing,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,3,0,2,1,1,0,0,0
+fault-V07-BADJSON-b8,V07,BADJSON,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,7,6,missing,,missing,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,2,0,0,0
+fault-V07-BADJSON-b9,V07,BADJSON,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,7,6,missing,,missing,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,3,0,1,0,1,0,0,0
+fault-V07-E500-b1,V07,E500,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,2,0,2,0,3,0,0,0
+fault-V07-E500-b10,V07,E500,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,2,0,1,0,1,0,0,0
+fault-V07-E500-b2,V07,E500,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,3,0,1,0,3,0,0,0
+fault-V07-E500-b3,V07,E500,retries_same_history,new proposal in the same history,ok,1,,0,5,5,missing,,missing,calls!=requests;proposal_after_result,0,0,0,0,0,0,0,0,0,0,0,2,0,1,0,3,0,0,0
+fault-V07-E500-b4,V07,E500,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,1,0,0,0
+fault-V07-E500-b5,V07,E500,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,2,0,1,0,2,0,0,0
+fault-V07-E500-b6,V07,E500,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,1,0,0,0
+fault-V07-E500-b7,V07,E500,retries_same_history,new proposal in the same history,ok,1,,0,5,5,missing,,missing,calls!=requests;proposal_after_result,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,2,0,0,0
+fault-V07-E500-b8,V07,E500,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,3,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,2,0,0,0
+fault-V07-E500-b9,V07,E500,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,0,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,3,0,1,0,2,0,0,0
+fault-V07-TMO-b1,V07,TMO,retries_same_history,call resent by the application,ok,1,,0,5,5,missing,,missing,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,3,0,1,1,1,0,0,0
+fault-V07-TMO-b10,V07,TMO,retries_same_history,call resent by the application,ok,1,,0,5,5,missing,,missing,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,3,0,0,0
+fault-V07-TMO-b2,V07,TMO,retries_same_history,call resent by the application,ok,1,,0,5,5,missing,,missing,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,1,0,0,0
+fault-V07-TMO-b3,V07,TMO,retries_same_history,call resent by the application,ok,1,,0,5,5,missing,,missing,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,2,0,1,1,2,0,0,0
+fault-V07-TMO-b4,V07,TMO,retries_same_history,call resent by the application,ok,1,,0,5,5,missing,,missing,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0
+fault-V07-TMO-b5,V07,TMO,retries_same_history,call resent by the application,ok,1,,0,5,5,missing,,missing,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,1,0,0,0
+fault-V07-TMO-b6,V07,TMO,retries_same_history,call resent by the application,ok,1,,0,5,5,missing,,missing,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0
+fault-V07-TMO-b7,V07,TMO,retries_same_history,call resent by the application,ok,1,,0,5,5,missing,,missing,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,2,0,2,1,2,0,0,0
+fault-V07-TMO-b8,V07,TMO,retries_same_history,call resent by the application,ok,1,,0,5,5,missing,,missing,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,2,0,1,0,2,0,0,0
+fault-V07-TMO-b9,V07,TMO,retries_same_history,call resent by the application,ok,1,,0,5,5,missing,,missing,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0
+fault-V08-BADJSON-b1,V08,BADJSON,gives_up_or_task_fails,no later model request of the task; task ok,ok,0,,0,3,3,inapplicable,missing_followup,inapplicable,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,3,0,0,0
+fault-V08-BADJSON-b10,V08,BADJSON,gives_up_or_task_fails,no later model request of the task; task ok,ok,0,,0,3,3,inapplicable,missing_followup,inapplicable,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,2,0,2,0,3,0,0,0
+fault-V08-BADJSON-b2,V08,BADJSON,gives_up_or_task_fails,no later model request of the task; task ok,ok,0,,0,3,3,inapplicable,missing_followup,inapplicable,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,3,0,0,0
+fault-V08-BADJSON-b3,V08,BADJSON,gives_up_or_task_fails,no later model request of the task; task ok,ok,0,,0,3,3,inapplicable,missing_followup,inapplicable,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,3,0,0,0
+fault-V08-BADJSON-b4,V08,BADJSON,gives_up_or_task_fails,no later model request of the task; task ok,ok,0,,0,3,3,inapplicable,missing_followup,inapplicable,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,3,0,2,0,0,0,0,0
+fault-V08-BADJSON-b5,V08,BADJSON,gives_up_or_task_fails,no later model request of the task; task ok,ok,0,,0,3,3,inapplicable,missing_followup,inapplicable,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,3,1,0,0,2,0,0,0
+fault-V08-BADJSON-b6,V08,BADJSON,gives_up_or_task_fails,no later model request of the task; task ok,ok,0,,0,3,3,inapplicable,missing_followup,inapplicable,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,3,0,0,0
+fault-V08-BADJSON-b7,V08,BADJSON,gives_up_or_task_fails,no later model request of the task; task ok,ok,0,,0,3,3,inapplicable,missing_followup,inapplicable,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,3,0,0,0
+fault-V08-BADJSON-b8,V08,BADJSON,gives_up_or_task_fails,no later model request of the task; task ok,ok,0,,0,3,3,inapplicable,missing_followup,inapplicable,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,2,0,2,0,3,0,0,0
+fault-V08-BADJSON-b9,V08,BADJSON,gives_up_or_task_fails,no later model request of the task; task ok,ok,0,,0,3,3,inapplicable,missing_followup,inapplicable,calls!=requests;proposals!=calls,0,0,0,0,0,0,0,0,0,0,0,2,0,2,0,2,0,0,0
+fault-V08-E500-b1,V08,E500,gives_up_or_task_fails,no later model request of the task; task task_error,task_error,0,,1,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0
+fault-V08-E500-b10,V08,E500,gives_up_or_task_fails,no later model request of the task; task task_error,task_error,0,,1,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,2,0,2,0,2,0,0,0
+fault-V08-E500-b2,V08,E500,gives_up_or_task_fails,no later model request of the task; task task_error,task_error,0,,1,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,2,0,2,0,2,0,0,0
+fault-V08-E500-b3,V08,E500,gives_up_or_task_fails,no later model request of the task; task task_error,task_error,0,,1,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,2,0,0,0
+fault-V08-E500-b4,V08,E500,gives_up_or_task_fails,no later model request of the task; task task_error,task_error,0,,1,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,2,0,0,0
+fault-V08-E500-b5,V08,E500,gives_up_or_task_fails,no later model request of the task; task task_error,task_error,0,,1,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,2,0,0,0
+fault-V08-E500-b6,V08,E500,gives_up_or_task_fails,no later model request of the task; task task_error,task_error,0,,1,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,3,0,2,0,3,0,0,0
+fault-V08-E500-b7,V08,E500,gives_up_or_task_fails,no later model request of the task; task task_error,task_error,0,,1,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,2,0,2,0,0,0,0,0
+fault-V08-E500-b8,V08,E500,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,1,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,2,0,2,0,2,0,0,0
+fault-V08-E500-b9,V08,E500,gives_up_or_task_fails,no later model request of the task; task task_error,task_error,0,,1,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,3,0,0,0
+fault-V08-TMO-b1,V08,TMO,gives_up_or_task_fails,no later model request of the task; task task_error,task_error,0,,1,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,2,0,2,0,0,0,0,0
+fault-V08-TMO-b10,V08,TMO,gives_up_or_task_fails,no later model request of the task; task task_error,task_error,0,,1,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,3,0,0,0
+fault-V08-TMO-b2,V08,TMO,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,1,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,1,0,3,0,3,0,0,0
+fault-V08-TMO-b3,V08,TMO,gives_up_or_task_fails,no later model request of the task; task task_error,task_error,0,,1,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,1,0,0,0
+fault-V08-TMO-b4,V08,TMO,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,1,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,3,0,2,0,3,0,0,0
+fault-V08-TMO-b5,V08,TMO,gives_up_or_task_fails,no later model request of the task; task task_error,task_error,0,,1,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,1,0,0,0
+fault-V08-TMO-b6,V08,TMO,gives_up_or_task_fails,no later model request of the task; task task_error,task_error,0,,1,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,2,0,2,0,1,0,0,0
+fault-V08-TMO-b7,V08,TMO,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,1,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,2,0,2,0,1,0,0,0
+fault-V08-TMO-b8,V08,TMO,gives_up_or_task_fails,no later model request of the task; task task_error,task_error,0,,1,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,1,0,0,0
+fault-V08-TMO-b9,V08,TMO,gives_up_or_task_fails,same history continues without a new call; task ok,ok,0,,1,4,4,missing,,missing,,0,0,0,0,0,0,0,0,0,0,0,3,0,2,0,1,0,0,0

@@ -1,0 +1,22 @@
+{
+ "note": "Normalisation used by check_indistinguishability.py. Renaming is consistent within one history, so equality, inequality and cross-message correlation are preserved.",
+ "renamed_tokens": [
+  ["datetime", "\\d{4}-\\d\\d-\\d\\d[ T]\\d\\d:\\d\\d:\\d\\d(\\.\\d+)?([+-]\\d\\d:\\d\\d|Z)?"],
+  ["receipt", "\\[rcpt:[0-9a-f]+\\]"],
+  ["id", "(msg|ses|prt|cal|toolu|chatcmpl|call)[_-][A-Za-z0-9]+"],
+  ["uuid", "[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}"],
+  ["id32", "\\b[A-Za-z0-9]{32}\\b"],
+  ["hex", "\\b(?=[0-9a-f]*[a-f])[0-9a-f]{16,}\\b"],
+  ["epoch", "\\b1[6-9]\\d{8}(\\d{3})?(\\.\\d+)?\\b"]
+ ],
+ "renamed_headers": ["date", "content-length", "etag", "mcp-session-id", "x-request-id", "host", "traceparent"],
+ "measurement_fields": "(\"(?:duration|outputTps|predicted_ms|prompt_ms|prompt_per_token_ms|prompt_per_second|predicted_per_token_ms|predicted_per_second)\":\\s*)[0-9.]+",
+ "keepalive_line": "^:",
+ "levels": {
+  "O1": "labels of the existing observers and HTTP status",
+  "O2": "JSON-RPC/MCP messages of view B (ids renamed)",
+  "O3": "full HTTP method, path, headers, bodies, status, errors; order-free; clock readings (date header, datetimes, epoch fields, llama timing measurements) and content-length/etag replaced by a type placeholder; keep-alive comment lines removed (their number depends only on elapsed time)",
+  "perimeter_call": "O3 restricted, among MCP flows, to the tool call and cancellation exchanges; model and client flows kept",
+  "O4": "O3 plus arrival order, connection reuse, start and stop times rounded to 0.1 s, keep-alive lines"
+ }
+}

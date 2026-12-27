@@ -1,0 +1,40 @@
+1c1,2
+< """Phase 15, step 2: tracing predictions from the frozen event materialisation only. predict15.py OUT_DIR
+---
+> """Phase 15.1: copy of phase15/predict15.py with ONE change - the pool key is application + arm + machine (partition.json) instead of
+> application + arm. Same frozen events (phase15/events/events.json), adapters, projection and thresholds. predict15_1.py OUT_DIR
+8,9c9,10
+< H = pathlib.Path(__file__).resolve().parent; X = H.parent; sys.path.insert(0, str(X / "phase11/lib"))
+< FIELDS = ["batch", "app", "call_flow", "method", "decision", "task_flow", "task_batch", "margin", "n_candidates", "note"]
+---
+> H = pathlib.Path(__file__).resolve().parent; X = H.parent; P15 = X / "phase15"; sys.path.insert(0, str(X / "phase11/lib"))
+> FIELDS = ["batch", "app", "pool", "call_flow", "method", "decision", "task_flow", "task_batch", "margin", "n_candidates", "note"]
+13,17c14,19
+<     for line in (H / "events_HASHES.sha256").read_text().splitlines():
+<         h, n = line.split(); assert hashlib.sha256((H / n).read_bytes()).hexdigest() == h, n
+<     ev_all = json.loads((H / "events/events.json").read_text()); tau = json.loads((X / "phase11/lib/tau_frozen.json").read_text()); raw = {"tw": {}, "ct": {}}
+<     for pool in sorted({b["app"] for b in ev_all}):
+<         e = [x for b in ev_all if b["app"] == pool for x in b["events"]]; batch_of = {x["id"]: b["batch"] for b in ev_all if b["app"] == pool for x in b["events"]}
+---
+>     for line in (P15 / "events_HASHES.sha256").read_text().splitlines():
+>         h, n = line.split(); assert hashlib.sha256((P15 / n).read_bytes()).hexdigest() == h, n
+>     part = json.loads((H / "partition.json").read_text())          # blind batch name -> pool id (application+arm|machine); the only change
+>     ev_all = json.loads((P15 / "events/events.json").read_text()); tau = json.loads((X / "phase11/lib/tau_frozen.json").read_text()); raw = {"tw": {}, "ct": {}}
+>     for pool in sorted(set(part.values())):
+>         e = [x for b in ev_all if part[b["batch"]] == pool for x in b["events"]]; batch_of = {x["id"]: b["batch"] for b in ev_all if part[b["batch"]] == pool for x in b["events"]}
+22c24
+<             log.append({"pool": pool, "variant": v, "events": len(e), "seconds": round(time.time() - t, 2), "error": raw[tool][f"{pool}|{v}"].get("error", "")}); print(log[-1], file=sys.stderr, flush=True)
+---
+>             log.append({"pool": pool, "variant": v, "events": len(e), "ingress": sum(x["kind"] == "ingress" for x in e), "seconds": round(time.time() - t, 2), "error": raw[tool][f"{pool}|{v}"].get("error", "")}); print(log[-1], file=sys.stderr, flush=True)
+24c26
+<     key = json.loads((H / "events_private/key.json").read_text()); rows = []            # ---- projection (as predict11.py), after the adapters returned
+---
+>     key = json.loads((P15 / "events_private/key.json").read_text()); rows = []            # ---- projection (as predict11.py), after the adapters returned
+29c31
+<             if e["kind"] == "mcp": calls.setdefault(b["app"], []).append((e["id"], b["batch"], e["result"]))
+---
+>             if e["kind"] == "mcp": calls.setdefault(part[b["batch"]], []).append((e["id"], b["batch"], e["result"]))
+37c39
+<                 row = {"batch": batch, "app": pool.split("+")[0], "call_flow": key[cid]["flow"], "method": v, "decision": "", "task_flow": "", "task_batch": "", "margin": "", "n_candidates": "", "note": ""}
+---
+>                 row = {"batch": batch, "app": pool.split("+")[0], "pool": pool, "call_flow": key[cid]["flow"], "method": v, "decision": "", "task_flow": "", "task_batch": "", "margin": "", "n_candidates": "", "note": ""}

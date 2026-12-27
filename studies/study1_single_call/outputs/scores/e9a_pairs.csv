@@ -1,0 +1,11 @@
+app,block,signal,effect_C,effect_W,same_observer_labels,content_call_perimeter_equal,content_call_perimeter_first_differences,timed_trace_equal,timed_trace_first_differences,both_members_correct_A0,both_members_correct_A1,both_members_correct_A2,both_members_correct_A3
+V06,1,notification,0,1,1,1,,0,response_body;t_start;t_stop,0,0,1,1
+V06,2,notification,0,1,1,1,,0,response_body;t_start;t_stop,0,0,1,1
+V06,3,notification,0,1,1,1,,0,response_body;t_start;t_stop,0,0,1,1
+V06,4,notification,0,1,1,1,,0,response_body;t_start;t_stop,0,0,1,1
+V06,5,notification,0,1,1,1,,0,response_body;t_start;t_stop,0,0,1,1
+V09,1,disconnect,0,1,1,1,,0,t_start;t_stop,0,0,1,1
+V09,2,disconnect,0,1,1,1,,0,t_start;t_stop,0,0,1,1
+V09,3,disconnect,0,1,1,1,,0,t_start;t_stop,0,0,1,1
+V09,4,disconnect,0,1,1,1,,0,t_start;t_stop,0,0,1,1
+V09,5,disconnect,0,1,1,1,,0,t_start;t_stop,0,0,1,1

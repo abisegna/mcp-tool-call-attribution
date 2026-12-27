@@ -1,0 +1,9 @@
+{
+ "frozen_utc": "2026-12-27T11:07:35Z",
+ "local_commit_before_freeze": "5b7290bcc36a37b0ba1c9c5191af783f9b2c375c",
+ "files": 14,
+ "manifest_file": "FROZEN13_manifest.txt",
+ "manifest_sha256": "cc2006e7ba59d75bd95b7a641aea8358d236d757a6df2d674291adeb01c4dd57",
+ "nature": "retrospective post hoc analysis; aggregates of Phase 12 and label-free decision counts were known",
+ "public_preregistration": false
+}

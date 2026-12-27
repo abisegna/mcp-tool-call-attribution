@@ -1,0 +1,15 @@
+{'test': 'crash_before_commit', 'service_died': 1, 'result_delivered': 0, 'first_attempt_state_after_restart': 'FINAL_NO_EFFECT', 'closed_by': 'recovery', 'first_attempt_effects': 0, 'writes_without_committed_record': 0, 'committed_without_effect': 0, 'negative_followed_by_write': 0}
+{'test': 'crash_after_commit_before_delivery', 'service_died': 1, 'result_delivered': 0, 'first_attempt_state_after_restart': 'COMMITTED', 'closed_by': 'commit', 'first_attempt_effects': 1, 'writes_without_committed_record': 0, 'committed_without_effect': 0, 'negative_followed_by_write': 0}
+{'test': 'kill_while_pending', 'service_died': 1, 'result_delivered': 0, 'first_attempt_state_after_restart': 'FINAL_NO_EFFECT', 'closed_by': 'recovery', 'first_attempt_effects': 0, 'writes_without_committed_record': 0, 'committed_without_effect': 0, 'negative_followed_by_write': 0}
+{'test': 'control_no_crash', 'service_died': 0, 'result_delivered': 1, 'first_attempt_state_after_restart': 'COMMITTED', 'closed_by': 'commit', 'first_attempt_effects': 1, 'writes_without_committed_record': 0, 'committed_without_effect': 0, 'negative_followed_by_write': 0}
+{'test': 'valid', 'deadline_s': '', 'verdict': 'COMMITTED', 'notes': 'valid'}
+{'test': 'receipt_missing', 'deadline_s': '', 'verdict': 'UNKNOWN', 'notes': 'missing'}
+{'test': 'other_operation', 'deadline_s': '', 'verdict': 'UNKNOWN', 'notes': 'other_operation'}
+{'test': 'old_attempt_of_same_operation', 'deadline_s': '', 'verdict': 'UNKNOWN', 'notes': 'other_attempt'}
+{'test': 'other_request', 'deadline_s': '', 'verdict': 'UNKNOWN', 'notes': 'other_request'}
+{'test': 'content_altered', 'deadline_s': '', 'verdict': 'UNKNOWN', 'notes': 'bad_signature'}
+{'test': 'two_incompatible_outcomes', 'deadline_s': '', 'verdict': 'UNKNOWN', 'notes': 'valid;valid;conflict'}
+{'test': 'same_record_redelivered', 'deadline_s': '', 'verdict': 'COMMITTED', 'notes': 'valid;valid;harmless_duplicate'}
+{'test': 'unverifiable_key', 'deadline_s': '', 'verdict': 'UNKNOWN', 'notes': 'bad_signature'}
+{'test': 'delivered_at_10s', 'deadline_s': 30, 'verdict': 'COMMITTED', 'notes': 'valid'}
+{'test': 'delivered_at_45s', 'deadline_s': 30, 'verdict': 'UNKNOWN', 'notes': ''}

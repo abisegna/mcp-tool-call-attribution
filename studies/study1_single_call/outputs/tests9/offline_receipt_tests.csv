@@ -1,0 +1,12 @@
+test,deadline_s,verdict,notes
+valid,,COMMITTED,valid
+receipt_missing,,UNKNOWN,missing
+other_operation,,UNKNOWN,other_operation
+old_attempt_of_same_operation,,UNKNOWN,other_attempt
+other_request,,UNKNOWN,other_request
+content_altered,,UNKNOWN,bad_signature
+two_incompatible_outcomes,,UNKNOWN,valid;valid;conflict
+same_record_redelivered,,COMMITTED,valid;valid;harmless_duplicate
+unverifiable_key,,UNKNOWN,bad_signature
+delivered_at_10s,30,COMMITTED,valid
+delivered_at_45s,30,UNKNOWN,

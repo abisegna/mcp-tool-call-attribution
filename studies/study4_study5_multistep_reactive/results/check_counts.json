@@ -1,0 +1,75 @@
+{
+ "consistent": true,
+ "counts": {
+  "12B|model_timing": {
+   "inapplicable": 455,
+   "missing": 13
+  },
+  "12B|rank_calibrated": {
+   "correct": 148,
+   "inapplicable": 279,
+   "missing": 13,
+   "threshold_abstention": 28
+  },
+  "12B|rank_forced": {
+   "correct": 158,
+   "inapplicable": 279,
+   "missing": 13,
+   "wrong": 18
+  },
+  "12B|sequential": {
+   "ambiguous": 28,
+   "correct": 148,
+   "inapplicable": 279,
+   "missing": 13
+  },
+  "12B|single_call": {
+   "inapplicable": 455,
+   "missing": 13
+  },
+  "12C|adaptive|model_timing": {
+   "ambiguous": 18,
+   "correct": 92,
+   "inapplicable": 3
+  },
+  "12C|adaptive|rank_calibrated": {
+   "correct": 94,
+   "inapplicable": 3,
+   "threshold_abstention": 16
+  },
+  "12C|adaptive|rank_forced": {
+   "correct": 110,
+   "inapplicable": 3
+  },
+  "12C|adaptive|sequential": {
+   "ambiguous": 16,
+   "correct": 94,
+   "inapplicable": 3
+  },
+  "12C|adaptive|single_call": {
+   "ambiguous": 16,
+   "correct": 94,
+   "inapplicable": 3
+  },
+  "12C|control|model_timing": {
+   "ambiguous": 22,
+   "correct": 93
+  },
+  "12C|control|rank_calibrated": {
+   "correct": 97,
+   "threshold_abstention": 18
+  },
+  "12C|control|rank_forced": {
+   "correct": 115
+  },
+  "12C|control|sequential": {
+   "ambiguous": 18,
+   "correct": 97
+  },
+  "12C|control|single_call": {
+   "ambiguous": 18,
+   "correct": 97
+  }
+ },
+ "study3_calibrated_correct_recount": 526
+}

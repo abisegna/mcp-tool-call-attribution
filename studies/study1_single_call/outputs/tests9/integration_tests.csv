@@ -1,0 +1,5 @@
+test,service_died,result_delivered,first_attempt_state_after_restart,closed_by,first_attempt_effects,writes_without_committed_record,committed_without_effect,negative_followed_by_write
+crash_before_commit,1,0,FINAL_NO_EFFECT,recovery,0,0,0,0
+crash_after_commit_before_delivery,1,0,COMMITTED,commit,1,0,0,0
+kill_while_pending,1,0,FINAL_NO_EFFECT,recovery,0,0,0,0
+control_no_crash,0,1,COMMITTED,commit,1,0,0,0

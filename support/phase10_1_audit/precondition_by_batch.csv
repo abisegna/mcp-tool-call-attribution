@@ -1,0 +1,541 @@
+set,unit,app,client_requests,calls_counted_by_observer,calls_all_destinations,model_tool_calls,per_task_counts_private,count_source,precondition_truth,observer_frozen,violation_types,extended_check_rejects,extended_check_reasons,R_unique_correct,R_unique_wrong,R_unique_unverified,R_ambiguous,R_incoherent,R_precondition_violated,R_missing_input,M_unique_correct,M_unique_wrong,calls_labelled_strong
+10B main frozen,T-V06-separate-n2-P1-b1,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V06-separate-n2-P1-b2,V06,2,6,6,6,3-3,hook,violated,rejects,A_count_differs;C_repeated_same_tool_and_args,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,6,0,0,0,6
+10B main frozen,T-V06-separate-n2-P1-b3,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+10B main frozen,T-V06-separate-n2-P1-b4,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+10B main frozen,T-V06-separate-n2-P1-b5,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V06-separate-n2-P2-b1,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+10B main frozen,T-V06-separate-n2-P2-b2,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V06-separate-n2-P2-b3,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+10B main frozen,T-V06-separate-n2-P2-b4,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+10B main frozen,T-V06-separate-n2-P2-b5,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+10B main frozen,T-V06-separate-n4-P1-b1,V06,4,5,5,5,1-1-1-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,5,0,0,0,5
+10B main frozen,T-V06-separate-n4-P1-b2,V06,4,10,10,10,2-2-3-3,hook,violated,rejects,A_count_differs;C_repeated_same_tool_and_args,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,10,0,0,0,10
+10B main frozen,T-V06-separate-n4-P1-b3,V06,4,6,6,6,1-1-2-2,hook,violated,rejects,A_count_differs;C_repeated_same_tool_and_args,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,6,0,0,0,6
+10B main frozen,T-V06-separate-n4-P1-b4,V06,4,8,9,9,2-2-2-3,hook,violated,rejects,A_count_differs;C_calls_to_second_server;E_destination_excluded_by_loader,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,8,0,0,0,9
+10B main frozen,T-V06-separate-n4-P1-b5,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+10B main frozen,T-V06-separate-n4-P2-b1,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+10B main frozen,T-V06-separate-n4-P2-b2,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V06-separate-n4-P2-b3,V06,4,5,5,5,1-1-1-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,5,0,0,0,5
+10B main frozen,T-V06-separate-n4-P2-b4,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V06-separate-n4-P2-b5,V06,4,8,8,8,2-2-2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,8,0,0,0,8
+10B main frozen,T-V06-shared-n2-P1-b1,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V06-shared-n2-P1-b2,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V06-shared-n2-P1-b3,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+10B main frozen,T-V06-shared-n2-P1-b4,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V06-shared-n2-P1-b5,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V06-shared-n2-P2-b1,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+10B main frozen,T-V06-shared-n2-P2-b2,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+10B main frozen,T-V06-shared-n2-P2-b3,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+10B main frozen,T-V06-shared-n2-P2-b4,V06,2,6,6,6,3-3,hook,violated,rejects,A_count_differs;C_repeated_same_tool_and_args,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,6,0,0,0,6
+10B main frozen,T-V06-shared-n2-P2-b5,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V06-shared-n4-P1-b1,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+10B main frozen,T-V06-shared-n4-P1-b2,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+10B main frozen,T-V06-shared-n4-P1-b3,V06,4,8,8,8,2-2-2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,8,0,0,0,8
+10B main frozen,T-V06-shared-n4-P1-b4,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+10B main frozen,T-V06-shared-n4-P1-b5,V06,4,5,5,5,1-1-1-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,5,0,0,0,5
+10B main frozen,T-V06-shared-n4-P2-b1,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V06-shared-n4-P2-b2,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V06-shared-n4-P2-b3,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V06-shared-n4-P2-b4,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V06-shared-n4-P2-b5,V06,4,9,9,9,2-2-2-3,hook,violated,rejects,A_count_differs;C_repeated_same_tool_and_args,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,9,0,0,0,9
+10B main frozen,T-V07-separate-n2-P1-b1,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V07-separate-n2-P1-b2,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V07-separate-n2-P1-b3,V07,2,0,2,2,1-1,hook,valid,indeterminate,C_calls_to_second_server;E_destination_excluded_by_loader,0,,0,0,0,0,0,0,0,0,0,2
+10B main frozen,T-V07-separate-n2-P1-b4,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V07-separate-n2-P1-b5,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V07-separate-n2-P2-b1,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V07-separate-n2-P2-b2,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V07-separate-n2-P2-b3,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V07-separate-n2-P2-b4,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V07-separate-n2-P2-b5,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V07-separate-n4-P1-b1,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V07-separate-n4-P1-b2,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V07-separate-n4-P1-b3,V07,4,0,4,4,1-1-1-1,hook,valid,indeterminate,C_calls_to_second_server;E_destination_excluded_by_loader,0,,0,0,0,0,0,0,0,0,0,4
+10B main frozen,T-V07-separate-n4-P1-b4,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V07-separate-n4-P1-b5,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,0,0,4
+10B main frozen,T-V07-separate-n4-P2-b1,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V07-separate-n4-P2-b2,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V07-separate-n4-P2-b3,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V07-separate-n4-P2-b4,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V07-separate-n4-P2-b5,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V07-shared-n2-P1-b1,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V07-shared-n2-P1-b2,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V07-shared-n2-P1-b3,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V07-shared-n2-P1-b4,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V07-shared-n2-P1-b5,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V07-shared-n2-P2-b1,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V07-shared-n2-P2-b2,V07,2,2,4,4,2-2,hook,violated,accepts,A_count_differs;C_calls_to_second_server;E_destination_excluded_by_loader;F_only_private_reference_reveals,1,calls!=requests;tool_call_after_tool_result,2,0,0,0,0,0,0,2,0,4
+10B main frozen,T-V07-shared-n2-P2-b3,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V07-shared-n2-P2-b4,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V07-shared-n2-P2-b5,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V07-shared-n4-P1-b1,V07,4,2,6,6,1-1-2-2,hook,violated,rejects,A_count_differs;C_calls_to_second_server;E_destination_excluded_by_loader,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,2,0,0,0,3
+10B main frozen,T-V07-shared-n4-P1-b2,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V07-shared-n4-P1-b3,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V07-shared-n4-P1-b4,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V07-shared-n4-P1-b5,V07,4,1,5,5,1-1-1-2,hook,violated,rejects,A_count_differs;C_calls_to_second_server;E_destination_excluded_by_loader,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,1,0,0,0,4
+10B main frozen,T-V07-shared-n4-P2-b1,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V07-shared-n4-P2-b2,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V07-shared-n4-P2-b3,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V07-shared-n4-P2-b4,V07,4,0,4,4,1-1-1-1,hook,valid,indeterminate,C_calls_to_second_server;E_destination_excluded_by_loader,0,,0,0,0,0,0,0,0,0,0,4
+10B main frozen,T-V07-shared-n4-P2-b5,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,0,0,4
+10B main frozen,T-V08-separate-n2-P1-b1,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V08-separate-n2-P1-b2,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+10B main frozen,T-V08-separate-n2-P1-b3,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+10B main frozen,T-V08-separate-n2-P1-b4,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+10B main frozen,T-V08-separate-n2-P1-b5,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+10B main frozen,T-V08-separate-n2-P2-b1,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V08-separate-n2-P2-b2,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V08-separate-n2-P2-b3,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V08-separate-n2-P2-b4,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V08-separate-n2-P2-b5,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V08-separate-n4-P1-b1,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,0,0,0,4,0,0,0,0,0,4
+10B main frozen,T-V08-separate-n4-P1-b2,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V08-separate-n4-P1-b3,V08,4,1,4,4,1-1-1-1,hook,valid,rejects,C_calls_to_second_server;E_destination_excluded_by_loader,0,,0,0,0,0,0,1,0,0,0,4
+10B main frozen,T-V08-separate-n4-P1-b4,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,0,0,0,4,0,0,0,0,0,4
+10B main frozen,T-V08-separate-n4-P1-b5,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,0,0,0,4,0,0,0,0,0,4
+10B main frozen,T-V08-separate-n4-P2-b1,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V08-separate-n4-P2-b2,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V08-separate-n4-P2-b3,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V08-separate-n4-P2-b4,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V08-separate-n4-P2-b5,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V08-shared-n2-P1-b1,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+10B main frozen,T-V08-shared-n2-P1-b2,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+10B main frozen,T-V08-shared-n2-P1-b3,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+10B main frozen,T-V08-shared-n2-P1-b4,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+10B main frozen,T-V08-shared-n2-P1-b5,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V08-shared-n2-P2-b1,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V08-shared-n2-P2-b2,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V08-shared-n2-P2-b3,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V08-shared-n2-P2-b4,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V08-shared-n2-P2-b5,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B main frozen,T-V08-shared-n4-P1-b1,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,0,0,0,4,0,0,0,0,0,4
+10B main frozen,T-V08-shared-n4-P1-b2,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,0,0,0,4,0,0,0,0,0,4
+10B main frozen,T-V08-shared-n4-P1-b3,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+10B main frozen,T-V08-shared-n4-P1-b4,V08,4,3,5,5,1-1-1-2,hook,violated,rejects,A_count_differs;C_calls_to_second_server;E_destination_excluded_by_loader,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,3,0,0,0,5
+10B main frozen,T-V08-shared-n4-P1-b5,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V08-shared-n4-P2-b1,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V08-shared-n4-P2-b2,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V08-shared-n4-P2-b3,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V08-shared-n4-P2-b4,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B main frozen,T-V08-shared-n4-P2-b5,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B diagnostic,N-V06-shared-n2-P1-b1,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B diagnostic,N-V06-shared-n2-P1-b2,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B diagnostic,N-V06-shared-n2-P1-b3,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B diagnostic,N-V06-shared-n2-P1-b4,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B diagnostic,N-V06-shared-n2-P1-b5,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B diagnostic,N-V06-shared-n4-P1-b1,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+10B diagnostic,N-V06-shared-n4-P1-b2,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B diagnostic,N-V06-shared-n4-P1-b3,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+10B diagnostic,N-V06-shared-n4-P1-b4,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B diagnostic,N-V06-shared-n4-P1-b5,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B diagnostic,N-V07-shared-n2-P1-b1,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B diagnostic,N-V07-shared-n2-P1-b2,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B diagnostic,N-V07-shared-n2-P1-b3,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B diagnostic,N-V07-shared-n2-P1-b4,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B diagnostic,N-V07-shared-n2-P1-b5,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B diagnostic,N-V07-shared-n4-P1-b1,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,2,0,0,0,0,2,0,2
+10B diagnostic,N-V07-shared-n4-P1-b2,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B diagnostic,N-V07-shared-n4-P1-b3,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B diagnostic,N-V07-shared-n4-P1-b4,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B diagnostic,N-V07-shared-n4-P1-b5,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B diagnostic,N-V08-shared-n2-P1-b1,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B diagnostic,N-V08-shared-n2-P1-b2,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B diagnostic,N-V08-shared-n2-P1-b3,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B diagnostic,N-V08-shared-n2-P1-b4,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B diagnostic,N-V08-shared-n2-P1-b5,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+10B diagnostic,N-V08-shared-n4-P1-b1,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B diagnostic,N-V08-shared-n4-P1-b2,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+10B diagnostic,N-V08-shared-n4-P1-b3,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+10B diagnostic,N-V08-shared-n4-P1-b4,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+10B diagnostic,N-V08-shared-n4-P1-b5,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V06-separate-n2-P1-b1,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V06-separate-n2-P1-b2,V06,2,6,6,6,3-3,hook,violated,rejects,A_count_differs;C_repeated_same_tool_and_args,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,6,0,0,0,6
+S1,T-V06-separate-n2-P1-b3,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+S1,T-V06-separate-n2-P1-b4,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+S1,T-V06-separate-n2-P1-b5,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V06-separate-n2-P2-b1,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+S1,T-V06-separate-n2-P2-b2,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V06-separate-n2-P2-b3,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+S1,T-V06-separate-n2-P2-b4,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+S1,T-V06-separate-n2-P2-b5,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+S1,T-V06-separate-n4-P1-b1,V06,4,5,5,5,1-1-1-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,5,0,0,0,5
+S1,T-V06-separate-n4-P1-b2,V06,4,10,10,10,2-2-3-3,hook,violated,rejects,A_count_differs;C_repeated_same_tool_and_args,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,10,0,0,0,10
+S1,T-V06-separate-n4-P1-b3,V06,4,6,6,6,1-1-2-2,hook,violated,rejects,A_count_differs;C_repeated_same_tool_and_args,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,6,0,0,0,6
+S1,T-V06-separate-n4-P1-b4,V06,4,8,9,9,2-2-2-3,hook,violated,rejects,A_count_differs;C_calls_to_second_server;E_destination_excluded_by_loader,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,8,0,0,0,9
+S1,T-V06-separate-n4-P1-b5,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+S1,T-V06-separate-n4-P2-b1,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+S1,T-V06-separate-n4-P2-b2,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V06-separate-n4-P2-b3,V06,4,5,5,5,1-1-1-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,5,0,0,0,5
+S1,T-V06-separate-n4-P2-b4,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V06-separate-n4-P2-b5,V06,4,8,8,8,2-2-2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,8,0,0,0,8
+S1,T-V06-shared-n2-P1-b1,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V06-shared-n2-P1-b2,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V06-shared-n2-P1-b3,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+S1,T-V06-shared-n2-P1-b4,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V06-shared-n2-P1-b5,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V06-shared-n2-P2-b1,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+S1,T-V06-shared-n2-P2-b2,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+S1,T-V06-shared-n2-P2-b3,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+S1,T-V06-shared-n2-P2-b4,V06,2,6,6,6,3-3,hook,violated,rejects,A_count_differs;C_repeated_same_tool_and_args,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,6,0,0,0,6
+S1,T-V06-shared-n2-P2-b5,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V06-shared-n4-P1-b1,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+S1,T-V06-shared-n4-P1-b2,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+S1,T-V06-shared-n4-P1-b3,V06,4,8,8,8,2-2-2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,8,0,0,0,8
+S1,T-V06-shared-n4-P1-b4,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+S1,T-V06-shared-n4-P1-b5,V06,4,5,5,5,1-1-1-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,5,0,0,0,5
+S1,T-V06-shared-n4-P2-b1,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V06-shared-n4-P2-b2,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V06-shared-n4-P2-b3,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V06-shared-n4-P2-b4,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V06-shared-n4-P2-b5,V06,4,9,9,9,2-2-2-3,hook,violated,rejects,A_count_differs;C_repeated_same_tool_and_args,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,9,0,0,0,9
+S1,T-V07-separate-n2-P1-b1,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V07-separate-n2-P1-b2,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V07-separate-n2-P1-b3,V07,2,0,2,2,1-1,hook,valid,indeterminate,C_calls_to_second_server;E_destination_excluded_by_loader,0,,0,0,0,0,0,0,0,0,0,2
+S1,T-V07-separate-n2-P1-b4,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V07-separate-n2-P1-b5,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V07-separate-n2-P2-b1,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V07-separate-n2-P2-b2,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V07-separate-n2-P2-b3,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V07-separate-n2-P2-b4,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V07-separate-n2-P2-b5,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V07-separate-n4-P1-b1,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V07-separate-n4-P1-b2,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V07-separate-n4-P1-b3,V07,4,0,4,4,1-1-1-1,hook,valid,indeterminate,C_calls_to_second_server;E_destination_excluded_by_loader,0,,0,0,0,0,0,0,0,0,0,4
+S1,T-V07-separate-n4-P1-b4,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V07-separate-n4-P1-b5,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,0,0,4
+S1,T-V07-separate-n4-P2-b1,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V07-separate-n4-P2-b2,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V07-separate-n4-P2-b3,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V07-separate-n4-P2-b4,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V07-separate-n4-P2-b5,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V07-shared-n2-P1-b1,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V07-shared-n2-P1-b2,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V07-shared-n2-P1-b3,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V07-shared-n2-P1-b4,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V07-shared-n2-P1-b5,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V07-shared-n2-P2-b1,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V07-shared-n2-P2-b2,V07,2,2,4,4,2-2,hook,violated,accepts,A_count_differs;C_calls_to_second_server;E_destination_excluded_by_loader;F_only_private_reference_reveals,1,calls!=requests;tool_call_after_tool_result,2,0,0,0,0,0,0,2,0,4
+S1,T-V07-shared-n2-P2-b3,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V07-shared-n2-P2-b4,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V07-shared-n2-P2-b5,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V07-shared-n4-P1-b1,V07,4,2,6,6,1-1-2-2,hook,violated,rejects,A_count_differs;C_calls_to_second_server;E_destination_excluded_by_loader,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,2,0,0,0,3
+S1,T-V07-shared-n4-P1-b2,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V07-shared-n4-P1-b3,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V07-shared-n4-P1-b4,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V07-shared-n4-P1-b5,V07,4,1,5,5,1-1-1-2,hook,violated,rejects,A_count_differs;C_calls_to_second_server;E_destination_excluded_by_loader,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,1,0,0,0,4
+S1,T-V07-shared-n4-P2-b1,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V07-shared-n4-P2-b2,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V07-shared-n4-P2-b3,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V07-shared-n4-P2-b4,V07,4,0,4,4,1-1-1-1,hook,valid,indeterminate,C_calls_to_second_server;E_destination_excluded_by_loader,0,,0,0,0,0,0,0,0,0,0,4
+S1,T-V07-shared-n4-P2-b5,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,0,0,4
+S1,T-V08-separate-n2-P1-b1,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V08-separate-n2-P1-b2,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+S1,T-V08-separate-n2-P1-b3,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+S1,T-V08-separate-n2-P1-b4,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+S1,T-V08-separate-n2-P1-b5,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+S1,T-V08-separate-n2-P2-b1,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V08-separate-n2-P2-b2,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V08-separate-n2-P2-b3,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V08-separate-n2-P2-b4,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V08-separate-n2-P2-b5,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V08-separate-n4-P1-b1,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,0,0,0,4,0,0,0,0,0,4
+S1,T-V08-separate-n4-P1-b2,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V08-separate-n4-P1-b3,V08,4,1,4,4,1-1-1-1,hook,valid,rejects,C_calls_to_second_server;E_destination_excluded_by_loader,0,,0,0,0,0,0,1,0,0,0,4
+S1,T-V08-separate-n4-P1-b4,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,0,0,0,4,0,0,0,0,0,4
+S1,T-V08-separate-n4-P1-b5,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,0,0,0,4,0,0,0,0,0,4
+S1,T-V08-separate-n4-P2-b1,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V08-separate-n4-P2-b2,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V08-separate-n4-P2-b3,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V08-separate-n4-P2-b4,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V08-separate-n4-P2-b5,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V08-shared-n2-P1-b1,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+S1,T-V08-shared-n2-P1-b2,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+S1,T-V08-shared-n2-P1-b3,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+S1,T-V08-shared-n2-P1-b4,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+S1,T-V08-shared-n2-P1-b5,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V08-shared-n2-P2-b1,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V08-shared-n2-P2-b2,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V08-shared-n2-P2-b3,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V08-shared-n2-P2-b4,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V08-shared-n2-P2-b5,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S1,T-V08-shared-n4-P1-b1,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,0,0,0,4,0,0,0,0,0,4
+S1,T-V08-shared-n4-P1-b2,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,0,0,0,4,0,0,0,0,0,4
+S1,T-V08-shared-n4-P1-b3,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+S1,T-V08-shared-n4-P1-b4,V08,4,3,5,5,1-1-1-2,hook,violated,rejects,A_count_differs;C_calls_to_second_server;E_destination_excluded_by_loader,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,3,0,0,0,5
+S1,T-V08-shared-n4-P1-b5,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V08-shared-n4-P2-b1,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V08-shared-n4-P2-b2,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V08-shared-n4-P2-b3,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V08-shared-n4-P2-b4,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S1,T-V08-shared-n4-P2-b5,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V06-separate-n2-P1-b1,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V06-separate-n2-P1-b2,V06,2,6,6,6,3-3,hook,violated,rejects,A_count_differs;C_repeated_same_tool_and_args,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,6,0,0,0,6
+S2,T-V06-separate-n2-P1-b3,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+S2,T-V06-separate-n2-P1-b4,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+S2,T-V06-separate-n2-P1-b5,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V06-separate-n2-P2-b1,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+S2,T-V06-separate-n2-P2-b2,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V06-separate-n2-P2-b3,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+S2,T-V06-separate-n2-P2-b4,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+S2,T-V06-separate-n2-P2-b5,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+S2,T-V06-separate-n4-P1-b1,V06,4,5,5,5,1-1-1-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,5,0,0,0,5
+S2,T-V06-separate-n4-P1-b2,V06,4,10,10,10,2-2-3-3,hook,violated,rejects,A_count_differs;C_repeated_same_tool_and_args,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,10,0,0,0,10
+S2,T-V06-separate-n4-P1-b3,V06,4,6,6,6,1-1-2-2,hook,violated,rejects,A_count_differs;C_repeated_same_tool_and_args,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,6,0,0,0,6
+S2,T-V06-separate-n4-P1-b4,V06,4,9,9,9,2-2-2-3,hook,violated,rejects,A_count_differs;C_calls_to_second_server,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,9,0,0,0,9
+S2,T-V06-separate-n4-P1-b5,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+S2,T-V06-separate-n4-P2-b1,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+S2,T-V06-separate-n4-P2-b2,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V06-separate-n4-P2-b3,V06,4,5,5,5,1-1-1-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,5,0,0,0,5
+S2,T-V06-separate-n4-P2-b4,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V06-separate-n4-P2-b5,V06,4,8,8,8,2-2-2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,8,0,0,0,8
+S2,T-V06-shared-n2-P1-b1,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V06-shared-n2-P1-b2,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V06-shared-n2-P1-b3,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+S2,T-V06-shared-n2-P1-b4,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V06-shared-n2-P1-b5,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V06-shared-n2-P2-b1,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+S2,T-V06-shared-n2-P2-b2,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+S2,T-V06-shared-n2-P2-b3,V06,2,4,4,4,2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+S2,T-V06-shared-n2-P2-b4,V06,2,6,6,6,3-3,hook,violated,rejects,A_count_differs;C_repeated_same_tool_and_args,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,6,0,0,0,6
+S2,T-V06-shared-n2-P2-b5,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V06-shared-n4-P1-b1,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+S2,T-V06-shared-n4-P1-b2,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+S2,T-V06-shared-n4-P1-b3,V06,4,8,8,8,2-2-2-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,8,0,0,0,8
+S2,T-V06-shared-n4-P1-b4,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+S2,T-V06-shared-n4-P1-b5,V06,4,5,5,5,1-1-1-2,hook,violated,rejects,A_count_differs,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,5,0,0,0,5
+S2,T-V06-shared-n4-P2-b1,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V06-shared-n4-P2-b2,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V06-shared-n4-P2-b3,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V06-shared-n4-P2-b4,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V06-shared-n4-P2-b5,V06,4,9,9,9,2-2-2-3,hook,violated,rejects,A_count_differs;C_repeated_same_tool_and_args,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,9,0,0,0,9
+S2,T-V07-separate-n2-P1-b1,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V07-separate-n2-P1-b2,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V07-separate-n2-P1-b3,V07,2,2,2,2,1-1,hook,valid,accepts,C_calls_to_second_server,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V07-separate-n2-P1-b4,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V07-separate-n2-P1-b5,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V07-separate-n2-P2-b1,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V07-separate-n2-P2-b2,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V07-separate-n2-P2-b3,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V07-separate-n2-P2-b4,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V07-separate-n2-P2-b5,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V07-separate-n4-P1-b1,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V07-separate-n4-P1-b2,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V07-separate-n4-P1-b3,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,C_calls_to_second_server,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V07-separate-n4-P1-b4,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V07-separate-n4-P1-b5,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,0,0,4
+S2,T-V07-separate-n4-P2-b1,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V07-separate-n4-P2-b2,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V07-separate-n4-P2-b3,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V07-separate-n4-P2-b4,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V07-separate-n4-P2-b5,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V07-shared-n2-P1-b1,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V07-shared-n2-P1-b2,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V07-shared-n2-P1-b3,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V07-shared-n2-P1-b4,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V07-shared-n2-P1-b5,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V07-shared-n2-P2-b1,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V07-shared-n2-P2-b2,V07,2,4,4,4,2-2,hook,violated,rejects,A_count_differs;C_calls_to_second_server,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,4,0,0,0,4
+S2,T-V07-shared-n2-P2-b3,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V07-shared-n2-P2-b4,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V07-shared-n2-P2-b5,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V07-shared-n4-P1-b1,V07,4,6,6,6,1-1-2-2,hook,violated,rejects,A_count_differs;C_calls_to_second_server,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,6,0,0,0,3
+S2,T-V07-shared-n4-P1-b2,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V07-shared-n4-P1-b3,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V07-shared-n4-P1-b4,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V07-shared-n4-P1-b5,V07,4,5,5,5,1-1-1-2,hook,violated,rejects,A_count_differs;C_calls_to_second_server,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,5,0,0,0,4
+S2,T-V07-shared-n4-P2-b1,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V07-shared-n4-P2-b2,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V07-shared-n4-P2-b3,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V07-shared-n4-P2-b4,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,C_calls_to_second_server,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V07-shared-n4-P2-b5,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,0,0,4
+S2,T-V08-separate-n2-P1-b1,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V08-separate-n2-P1-b2,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+S2,T-V08-separate-n2-P1-b3,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+S2,T-V08-separate-n2-P1-b4,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+S2,T-V08-separate-n2-P1-b5,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+S2,T-V08-separate-n2-P2-b1,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V08-separate-n2-P2-b2,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V08-separate-n2-P2-b3,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V08-separate-n2-P2-b4,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V08-separate-n2-P2-b5,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V08-separate-n4-P1-b1,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,0,0,0,4,0,0,0,0,0,4
+S2,T-V08-separate-n4-P1-b2,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V08-separate-n4-P1-b3,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,C_calls_to_second_server,0,,2,0,0,2,0,0,0,2,0,4
+S2,T-V08-separate-n4-P1-b4,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,0,0,0,4,0,0,0,0,0,4
+S2,T-V08-separate-n4-P1-b5,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,0,0,0,4,0,0,0,0,0,4
+S2,T-V08-separate-n4-P2-b1,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V08-separate-n4-P2-b2,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V08-separate-n4-P2-b3,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V08-separate-n4-P2-b4,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V08-separate-n4-P2-b5,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V08-shared-n2-P1-b1,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+S2,T-V08-shared-n2-P1-b2,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+S2,T-V08-shared-n2-P1-b3,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+S2,T-V08-shared-n2-P1-b4,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+S2,T-V08-shared-n2-P1-b5,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V08-shared-n2-P2-b1,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V08-shared-n2-P2-b2,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V08-shared-n2-P2-b3,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V08-shared-n2-P2-b4,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V08-shared-n2-P2-b5,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2,T-V08-shared-n4-P1-b1,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,0,0,0,4,0,0,0,0,0,4
+S2,T-V08-shared-n4-P1-b2,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,0,0,0,4,0,0,0,0,0,4
+S2,T-V08-shared-n4-P1-b3,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+S2,T-V08-shared-n4-P1-b4,V08,4,5,5,5,1-1-1-2,hook,violated,rejects,A_count_differs;C_calls_to_second_server,1,calls!=requests;tool_call_after_tool_result,0,0,0,0,0,5,0,0,0,5
+S2,T-V08-shared-n4-P1-b5,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V08-shared-n4-P2-b1,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V08-shared-n4-P2-b2,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V08-shared-n4-P2-b3,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V08-shared-n4-P2-b4,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2,T-V08-shared-n4-P2-b5,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2 diagnostic,N-V06-shared-n2-P1-b1,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2 diagnostic,N-V06-shared-n2-P1-b2,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2 diagnostic,N-V06-shared-n2-P1-b3,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2 diagnostic,N-V06-shared-n2-P1-b4,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2 diagnostic,N-V06-shared-n2-P1-b5,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2 diagnostic,N-V06-shared-n4-P1-b1,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+S2 diagnostic,N-V06-shared-n4-P1-b2,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2 diagnostic,N-V06-shared-n4-P1-b3,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+S2 diagnostic,N-V06-shared-n4-P1-b4,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2 diagnostic,N-V06-shared-n4-P1-b5,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2 diagnostic,N-V07-shared-n2-P1-b1,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2 diagnostic,N-V07-shared-n2-P1-b2,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2 diagnostic,N-V07-shared-n2-P1-b3,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2 diagnostic,N-V07-shared-n2-P1-b4,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2 diagnostic,N-V07-shared-n2-P1-b5,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2 diagnostic,N-V07-shared-n4-P1-b1,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,2,0,0,0,0,2,0,2
+S2 diagnostic,N-V07-shared-n4-P1-b2,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2 diagnostic,N-V07-shared-n4-P1-b3,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2 diagnostic,N-V07-shared-n4-P1-b4,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2 diagnostic,N-V07-shared-n4-P1-b5,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2 diagnostic,N-V08-shared-n2-P1-b1,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2 diagnostic,N-V08-shared-n2-P1-b2,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2 diagnostic,N-V08-shared-n2-P1-b3,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2 diagnostic,N-V08-shared-n2-P1-b4,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2 diagnostic,N-V08-shared-n2-P1-b5,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+S2 diagnostic,N-V08-shared-n4-P1-b1,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2 diagnostic,N-V08-shared-n4-P1-b2,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+S2 diagnostic,N-V08-shared-n4-P1-b3,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+S2 diagnostic,N-V08-shared-n4-P1-b4,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+S2 diagnostic,N-V08-shared-n4-P1-b5,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V06-separate-n2-P1-b1,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V06-separate-n2-P1-b2,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V06-separate-n2-P1-b3,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V06-separate-n2-P1-b4,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V06-separate-n2-P1-b5,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V06-separate-n2-P2-b1,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V06-separate-n2-P2-b2,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V06-separate-n2-P2-b3,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,0,0,2
+Phase 9,E9B-V06-separate-n2-P2-b4,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V06-separate-n2-P2-b5,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V06-separate-n4-P1-b1,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V06-separate-n4-P1-b2,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+Phase 9,E9B-V06-separate-n4-P1-b3,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+Phase 9,E9B-V06-separate-n4-P1-b4,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+Phase 9,E9B-V06-separate-n4-P1-b5,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,0,0,4
+Phase 9,E9B-V06-separate-n4-P2-b1,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V06-separate-n4-P2-b2,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+Phase 9,E9B-V06-separate-n4-P2-b3,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+Phase 9,E9B-V06-separate-n4-P2-b4,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V06-separate-n4-P2-b5,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+Phase 9,E9B-V06-shared-n2-P1-b1,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V06-shared-n2-P1-b2,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V06-shared-n2-P1-b3,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V06-shared-n2-P1-b4,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V06-shared-n2-P1-b5,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V06-shared-n2-P2-b1,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,0,0,2
+Phase 9,E9B-V06-shared-n2-P2-b2,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V06-shared-n2-P2-b3,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V06-shared-n2-P2-b4,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V06-shared-n2-P2-b5,V06,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V06-shared-n4-P1-b1,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V06-shared-n4-P1-b2,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+Phase 9,E9B-V06-shared-n4-P1-b3,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+Phase 9,E9B-V06-shared-n4-P1-b4,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+Phase 9,E9B-V06-shared-n4-P1-b5,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+Phase 9,E9B-V06-shared-n4-P2-b1,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+Phase 9,E9B-V06-shared-n4-P2-b2,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V06-shared-n4-P2-b3,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V06-shared-n4-P2-b4,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V06-shared-n4-P2-b5,V06,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V07-separate-n2-P1-b1,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V07-separate-n2-P1-b2,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V07-separate-n2-P1-b3,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V07-separate-n2-P1-b4,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V07-separate-n2-P1-b5,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V07-separate-n2-P2-b1,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V07-separate-n2-P2-b2,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V07-separate-n2-P2-b3,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V07-separate-n2-P2-b4,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V07-separate-n2-P2-b5,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V07-separate-n4-P1-b1,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V07-separate-n4-P1-b2,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V07-separate-n4-P1-b3,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V07-separate-n4-P1-b4,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V07-separate-n4-P1-b5,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,0,0,4
+Phase 9,E9B-V07-separate-n4-P2-b1,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V07-separate-n4-P2-b2,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V07-separate-n4-P2-b3,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V07-separate-n4-P2-b4,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,0,0,4
+Phase 9,E9B-V07-separate-n4-P2-b5,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V07-shared-n2-P1-b1,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V07-shared-n2-P1-b2,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V07-shared-n2-P1-b3,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V07-shared-n2-P1-b4,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V07-shared-n2-P1-b5,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V07-shared-n2-P2-b1,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V07-shared-n2-P2-b2,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V07-shared-n2-P2-b3,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V07-shared-n2-P2-b4,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V07-shared-n2-P2-b5,V07,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V07-shared-n4-P1-b1,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V07-shared-n4-P1-b2,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V07-shared-n4-P1-b3,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V07-shared-n4-P1-b4,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V07-shared-n4-P1-b5,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V07-shared-n4-P2-b1,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V07-shared-n4-P2-b2,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V07-shared-n4-P2-b3,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V07-shared-n4-P2-b4,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V07-shared-n4-P2-b5,V07,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V08-separate-n2-P1-b1,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+Phase 9,E9B-V08-separate-n2-P1-b2,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+Phase 9,E9B-V08-separate-n2-P1-b3,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+Phase 9,E9B-V08-separate-n2-P1-b4,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+Phase 9,E9B-V08-separate-n2-P1-b5,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V08-separate-n2-P2-b1,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V08-separate-n2-P2-b2,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V08-separate-n2-P2-b3,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V08-separate-n2-P2-b4,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V08-separate-n2-P2-b5,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V08-separate-n4-P1-b1,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,0,0,0,4,0,0,0,0,0,4
+Phase 9,E9B-V08-separate-n4-P1-b2,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+Phase 9,E9B-V08-separate-n4-P1-b3,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+Phase 9,E9B-V08-separate-n4-P1-b4,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+Phase 9,E9B-V08-separate-n4-P1-b5,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,0,0,0,4,0,0,0,0,0,4
+Phase 9,E9B-V08-separate-n4-P2-b1,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V08-separate-n4-P2-b2,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V08-separate-n4-P2-b3,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V08-separate-n4-P2-b4,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V08-separate-n4-P2-b5,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V08-shared-n2-P1-b1,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V08-shared-n2-P1-b2,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V08-shared-n2-P1-b3,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V08-shared-n2-P1-b4,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+Phase 9,E9B-V08-shared-n2-P1-b5,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,0,0,0,2,0,0,0,0,0,2
+Phase 9,E9B-V08-shared-n2-P2-b1,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V08-shared-n2-P2-b2,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V08-shared-n2-P2-b3,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V08-shared-n2-P2-b4,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V08-shared-n2-P2-b5,V08,2,2,2,2,1-1,hook,valid,accepts,,0,,2,0,0,0,0,0,0,2,0,2
+Phase 9,E9B-V08-shared-n4-P1-b1,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+Phase 9,E9B-V08-shared-n4-P1-b2,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,2,0,0,2,0,0,0,2,0,4
+Phase 9,E9B-V08-shared-n4-P1-b3,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V08-shared-n4-P1-b4,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,0,0,0,4,0,0,0,0,0,4
+Phase 9,E9B-V08-shared-n4-P1-b5,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,0,0,0,4,0,0,0,0,0,4
+Phase 9,E9B-V08-shared-n4-P2-b1,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V08-shared-n4-P2-b2,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V08-shared-n4-P2-b3,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V08-shared-n4-P2-b4,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4
+Phase 9,E9B-V08-shared-n4-P2-b5,V08,4,4,4,4,1-1-1-1,hook,valid,accepts,,0,,4,0,0,0,0,0,0,4,0,4

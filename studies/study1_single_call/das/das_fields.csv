@@ -1,0 +1,37 @@
+field,meaning_in_das,our_source,equivalence,A0,A1,A2,A3
+op,original operation id,JSON-RPC session+id of the tools/call (A1+ also operation id),partial,call id,call id,call id,call id
+cb_op,operation named by the callback,same HTTP exchange of the response,partial,call id if a response arrived else null,same,same,same
+task_origin,task's original operation,MCP Tasks not used,none (not applicable),null,null,null,null
+task_generation,task issuance generation,none,none (not applicable),null,null,null,null
+callback_generation,callback generation,none,none (not applicable),null,null,null,null
+resource_original,resource at invocation,no versioned resource,none (not applicable),null,null,null,null
+resource_effect,resource hit by the effect,no versioned resource,none (not applicable),null,null,null,null
+resource_generation,resource generation expected,none,none (not applicable),null,null,null,null
+observed_generation,resource generation observed,none,none (not applicable),null,null,null,null
+proof_valid,cryptographic proof valid,receipt signature,partial,null,null,null,true if receipt verifies
+clock_valid,clock evidence valid,not assessed,unknown,null,null,null,null
+source_valid,evidence source valid,not assessed,unknown,null,null,null,null
+protocol_supported,protocol supported,mcp-protocol-version header of the call,partial,true,true,true,true
+result_schema_valid,result schema valid,not assessed,unknown,null,null,null,null
+callback_fresh,callback not replayed,not assessed,unknown,null,null,null,null
+schema_requested,requested schema revision,none,none (not applicable),null,null,null,null
+schema_applied,applied schema revision,none,none (not applicable),null,null,null,null
+migration_ok,migration authorised,none,none (not applicable),null,null,null,null
+subscription_required,subscription needed,no subscription in the exchange,exact,false,false,false,false
+subscription_requested,requested scopes,none,not applicable,null,null,null,null
+subscription_honored,honoured scopes,none,not applicable,null,null,null,null
+notification_scope,event scope,none,not applicable,null,null,null,null
+usage_required,accounting needed,lab service has no accounting,exact,false,false,false,false
+budget_limit,budget limit,none,not applicable,null,null,null,null
+spent,spent,none,not applicable,null,null,null,null
+reserved,reserved,none,not applicable,null,null,null,null
+duplicate_charge,duplicate charge,none,not applicable,null,null,null,null
+cancellation,server acknowledgement of cancel,cancel_accepted of the audit response (a 202 is transport only),partial (notification not tasks/cancel),null,accepted,accepted,accepted
+late_effect,effect after cancellation,final state,partial,null,null,observed|none,observed|none
+task_state,task state,MCP Tasks not used,none (not applicable),null,null,null,null
+stream_gap,response stream interrupted,close of the tools/call response,partial,true if disconnected else false,same,same,same
+pending_obligation,obligation still open,state PENDING,partial,null,null,true|false,true|false
+retries,retries made,further attempts of the operation seen on B,exact,count,count,count,count
+max_retries,retry limit,no declared limit,unknown,null,null,null,null
+required_effect,an effect is required,the audit question is whether the requested write happened,partial,true,true,true,true
+effect,reported external effect,successful result (A0/A1); final state (A2); verified receipt (A3),partial,observed|unknown,observed|unknown,observed|none|unknown,observed|none|unknown

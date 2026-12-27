@@ -1,0 +1,110 @@
+{
+ "consistent": true,
+ "recount": {
+  "all_468|mpc_all": {
+   "ambiguous": 64,
+   "correct": 289,
+   "inapplicable": 102,
+   "missing": 13
+  },
+  "all_468|mpc_echo": {
+   "ambiguous": 78,
+   "correct": 377,
+   "missing": 13
+  },
+  "all_468|old_model_timing": {
+   "inapplicable": 455,
+   "missing": 13
+  },
+  "all_468|old_rank_calibrated": {
+   "correct": 148,
+   "inapplicable": 279,
+   "missing": 13,
+   "threshold_abstention": 28
+  },
+  "all_468|old_rank_forced": {
+   "correct": 158,
+   "inapplicable": 279,
+   "missing": 13,
+   "wrong": 18
+  },
+  "all_468|old_sequential": {
+   "ambiguous": 28,
+   "correct": 148,
+   "inapplicable": 279,
+   "missing": 13
+  },
+  "all_468|old_single_call": {
+   "inapplicable": 455,
+   "missing": 13
+  },
+  "all_468|rank_mpc_all_calibrated": {
+   "correct": 289,
+   "inapplicable": 102,
+   "missing": 13,
+   "threshold_abstention": 58,
+   "wrong": 6
+  },
+  "all_468|rank_mpc_all_forced": {
+   "correct": 310,
+   "inapplicable": 102,
+   "missing": 13,
+   "wrong": 43
+  },
+  "all_468|rank_mpc_echo_calibrated": {
+   "correct": 377,
+   "missing": 13,
+   "threshold_abstention": 72,
+   "wrong": 6
+  },
+  "all_468|rank_mpc_echo_forced": {
+   "correct": 404,
+   "missing": 13,
+   "wrong": 51
+  },
+  "cohort_279|mpc_all": {
+   "ambiguous": 36,
+   "correct": 141,
+   "inapplicable": 102
+  },
+  "cohort_279|mpc_echo": {
+   "ambiguous": 50,
+   "correct": 229
+  },
+  "cohort_279|old_model_timing": {
+   "inapplicable": 279
+  },
+  "cohort_279|old_rank_calibrated": {
+   "inapplicable": 279
+  },
+  "cohort_279|old_rank_forced": {
+   "inapplicable": 279
+  },
+  "cohort_279|old_sequential": {
+   "inapplicable": 279
+  },
+  "cohort_279|old_single_call": {
+   "inapplicable": 279
+  },
+  "cohort_279|rank_mpc_all_calibrated": {
+   "correct": 141,
+   "inapplicable": 102,
+   "threshold_abstention": 30,
+   "wrong": 6
+  },
+  "cohort_279|rank_mpc_all_forced": {
+   "correct": 152,
+   "inapplicable": 102,
+   "wrong": 25
+  },
+  "cohort_279|rank_mpc_echo_calibrated": {
+   "correct": 229,
+   "threshold_abstention": 44,
+   "wrong": 6
+  },
+  "cohort_279|rank_mpc_echo_forced": {
+   "correct": 246,
+   "wrong": 33
+  }
+ }
+}

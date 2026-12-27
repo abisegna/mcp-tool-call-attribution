@@ -1,0 +1,5 @@
+method,old_cross_machine_links_scored,now_correct,now_wrong_other_request,now_no_decision,now_no_assignment,now_threshold_abstention,now_conflict,now_missing,now_failure,old_cross_machine_links_on_unscored_calls
+tw_role_res,20,3,2,15,15,0,0,0,0,0
+tw_role_res+threshold,0,0,0,0,0,0,0,0,0,0
+ct_role_res,18,1,3,14,14,0,0,0,0,1
+ct_role_res+threshold,5,0,0,5,4,1,0,0,0,1

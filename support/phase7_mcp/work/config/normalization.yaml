@@ -1,0 +1,227 @@
+# Dizionario delle equivalenze di fase 3 (REQ-E11/E16/E17/E18). CONGELABILE: il suo sha256 entra in extractor_version.
+# Fonti: documentazione (specifiche HTTP/MCP, nomi ufficiali delle librerie), pilota (config/normalization.yaml, extractor.py) e audit
+# (audit/normalization/). Nessuna voce specifica per le 11 applicazioni della fase 3. Aggiunte dopo la prima acquisizione:
+# file separato normalization.post_hoc.yaml (variante post-hoc).
+version: phase3-1
+destination_ids:            # infrastruttura di laboratorio (porte del contratto fase 3)
+  "127.0.0.1:8081": lab.model-server
+  "127.0.0.1:9081": lab.model-server
+  "127.0.0.1:8700": lab.mcp-a
+  "127.0.0.1:9700": lab.mcp-a
+  "127.0.0.1:8710": lab.mcp-b
+  "127.0.0.1:9710": lab.mcp-b
+  "127.0.0.1:8800": lab.gateway.nginx     # R3: porte dell'orchestratore (gateway HTTP e gateway modello)
+  "127.0.0.1:9800": lab.gateway.nginx
+  "127.0.0.1:8801": lab.gateway.model
+  "127.0.0.1:8311": lab.prom-a
+  "127.0.0.1:8312": lab.prom-b
+  "127.0.0.1:8321": lab.hook-bookstack-a
+  "127.0.0.1:8322": lab.hook-bookstack-b
+  "127.0.0.1:8331": lab.hook-paperless-a
+  "127.0.0.1:8332": lab.hook-paperless-b
+  "127.0.0.1:8341": lab.rss-a
+  "127.0.0.1:8342": lab.rss-b
+  "127.0.0.1:8351": lab.http-a
+  "127.0.0.1:8352": lab.http-b
+  "127.0.0.1:8082": lab.mock-model
+# Servizi di LABORATORIO (da synthetic_services/, non dal traffico). Nessuna voce per le 11 app.
+destination_servers:        # destinazione MCP -> nome serverInfo dichiarato nel sorgente
+  lab.mcp-a: lab-catalog-mcp
+  lab.mcp-b: lab-orders-mcp
+# infrastruttura sperimentale (esclusa da G/A): serverInfo, Server header "lab-<ruolo>", id di servizio, strumenti dei server lab
+lab_identity_patterns: ['^lab[.\-]', '^lookup_(product|order)$']
+aliases:                    # stringa osservata (minuscola) -> identità canonica. Nessuna normalizzazione fuzzy.
+  apache: apache-httpd
+  "apache httpd": apache-httpd
+  apache2: apache-httpd
+  llama-server: llama.cpp
+  python-httpx: httpx
+  python-httpx2: httpx2
+  "openai/python": openai-python
+  "pypi/openai": openai-python
+  "openai/js": openai-node
+  "npm/openai": openai-node
+  openai-sdk: openai-node
+  "npm/undici": undici
+  "pypi/httpx": httpx
+  fastmcp-slim: fastmcp
+  "pypi/pydantic-ai-slim": pydantic-ai
+  "golang/stdlib": go
+  go-gitea: gitea
+  go-http-client: go
+  cpython: python
+  python-urllib: python
+  "lab-scenario-driver": experiment_driver
+  "underscore.js": underscore
+  "moment.js": moment
+  "backbone.js": backbone
+  jquery-ui-autocomplete: jquery-ui
+  jquery-ui-dialog: jquery-ui
+  jquery-ui-tooltip: jquery-ui
+  highlightjs: highlight.js
+  langchainjs-openai: "@langchain/openai"
+  "@librechat/api-client": "@librechat/api"
+  "qwen2.5-3b": qwen2.5-3b-instruct
+  m1-qwen2.5-3b-instruct: qwen2.5-3b-instruct
+  m2-granite-4.0-h-tiny: granite-4.0-h-tiny
+tool_aliases:               # solo alias che l'app documenta di generare (LibreChat <tool>_mcp_<server>)
+  "lookup_product_mcp_lab-catalog": lookup_product
+# Regole GENERALI per nomi di strumento rinominati dal client: producono solo un CANDIDATO (fase 3.1); l'identità resta
+# esatta salvo extractor.resolve_tool_names (univoco e confermato sul filo MCP). SOLO lato modello (tools[] / tool_calls[]),
+# mai ai nomi sul filo MCP. Il nome grezzo resta in raw_value/attributes. Aggiunte in P3-L dopo gli smoke (in-sample:
+# vedi reports/deviations.md). Disattivabili (lista vuota) per la sensibilità.
+tool_name_rules:
+  # <server-kebab>_<tool_snake> oppure <server-kebab>-<tool_snake>: prefisso con almeno un '-', strumento con almeno un '_'
+  - [server_prefix, '^[a-z0-9]+(?:-[a-z0-9]+)+[-_]([a-z0-9]+(?:_[a-z0-9]+)+)$']
+  # <tool>_<n>: indice di 1-2 cifre dopo un nome di almeno due parole
+  - [index_suffix, '^([a-z0-9]+(?:[_-][a-z0-9]+)+)_[0-9]{1,2}$']
+asset_libs:                 # stem del file (minuscolo, senza .min) -> identità. Stem distinti = identità distinte.
+  jquery: jquery
+  jquery-migrate: jquery-migrate
+  jquery-ui: jquery-ui
+  jquery.ui: jquery-ui
+  underscore: underscore
+  backbone: backbone
+  lodash: lodash
+  moment: moment
+  react: react
+  react-dom: react-dom
+  react-jsx-runtime: react-jsx-runtime
+  thickbox: thickbox
+  plupload: plupload
+  tinymce: tinymce
+  mediaelement: mediaelement
+  mediaelement-and-player: mediaelement
+  clipboard: clipboard
+  highlight: highlight.js
+  hljs: highlight.js
+  codemirror: codemirror
+  dompurify: dompurify
+  purify: dompurify
+  hoverintent: hoverintent
+  hoverintent-js: hoverintent-js
+  imgareaselect: imgareaselect
+  swfobject: swfobject
+  wp-polyfill: wp-polyfill
+  regenerator-runtime: regenerator-runtime
+  vue: vue
+  angular: angular
+  bootstrap: bootstrap
+  popper: popper
+  htmx: htmx
+  alpine: alpine
+  d3: d3
+  chart: chart.js
+  leaflet: leaflet
+  swiper: swiper
+  select2: select2
+  zxcvbn: zxcvbn
+  zxcvbn-async: zxcvbn
+  json2: json2
+  masonry: masonry
+  imagesloaded: imagesloaded
+  twemoji: twemoji
+  katex: katex
+  mermaid: mermaid
+  monaco: monaco-editor
+  ace: ace
+  prism: prismjs
+  sortablejs: sortablejs
+  sortable: sortablejs
+  dayjs: dayjs
+  axios: axios
+banner_names:               # nome nel banner (minuscolo) -> identità
+  jquery: jquery
+  jquery javascript library: jquery
+  jquery ui: jquery-ui
+  jquery migrate: jquery-migrate
+  bootstrap: bootstrap
+  react: react
+  react-dom: react-dom
+  lodash: lodash
+  moment: moment
+  moment.js: moment
+  vue: vue
+  vue.js: vue
+  htmx: htmx
+  d3: d3
+  dompurify: dompurify
+  chart.js: chart.js
+  leaflet: leaflet
+  hoverintent: hoverintent
+  thickbox: thickbox
+  underscore.js: underscore
+  backbone.js: backbone
+  popper: popper
+  clipboard.js: clipboard
+  highlight.js: highlight.js
+  swiper: swiper
+  select2: select2
+  axios: axios
+  katex: katex
+  mermaid: mermaid
+platform_assets:            # [regex sul path_class, piattaforma] (pilota: WordPress, Gitea)
+  - ['^/wp-includes/(js|css|blocks)/', wordpress]
+  - ['^/wp-admin/(js|css)/', wordpress]
+  - ['^/wp-admin/load-(scripts|styles)\.php$', wordpress]
+  - ['^/assets/(js|css)/index\.(js|css)$', gitea]
+  - ['^/assets/(js|css)/(webcomponents|eventsource\.sharedworker|swagger|citation|markup|theme-[^/]+)\.', gitea]
+generic_stems: [index, main, app, style, styles, bundle, script, scripts, vendor, vendors, common, theme, custom, site, global,
+  default, core, runtime, chunk, polyfills, editor, admin, frontend, webfonts, fonts, icons, print, rtl, load-styles, load-scripts]
+cookies:                    # [regex sul NOME, identità]
+  - ['^i_like_gitea$', gitea]
+  - ['^gitea_incredible$', gitea]
+  - ['^wordpress_', wordpress]
+  - ['^wp-settings-', wordpress]
+  - ['^wp_lang$', wordpress]
+  - ['^wp-postpass_', wordpress]
+  - ['^comment_author_', wordpress]
+  - ['^PHPSESSID$', php]
+  - ['^JSESSIONID$', java-servlet]
+  - ['^connect\.sid$', express]
+  - ['^laravel_session$', laravel]
+  - ['^csrftoken$', django]
+  - ['^ASP\.NET_SessionId$', asp.net]
+  - ['^_session_id$', rails]
+  - ['^ci_session$', codeigniter]
+  - ['^SESS[0-9a-f]+$', drupal]
+  - ['^(access_token_lf|refresh_token_lf|apikey_tkn_lflw)$', langflow]
+  - ['^_meili', meilisearch]
+product_headers: [server, x-powered-by, x-generator, x-aspnet-version, x-aspnetmvc-version, x-backend-server, x-served-by, x-server]
+presence_headers:           # intestazione di risposta -> identità (il valore non è un'identità)
+  x-pingback: wordpress
+  x-wp-total: wordpress
+  x-wp-totalpages: wordpress
+  x-wp-nonce: wordpress
+  x-runtime: rack
+  x-drupal-cache: drupal
+  x-drupal-dynamic-cache: drupal
+  x-litellm-call-id: litellm
+  x-litellm-model-id: litellm
+  x-litellm-model-group: litellm
+  x-litellm-response-cost: litellm
+  x-litellm-key-spend: litellm
+  x-meilisearch-request-id: meilisearch
+  x-mongodb-version: mongodb
+  x-shopify-stage: shopify
+  x-github-request-id: github
+  x-vercel-id: vercel
+  cf-ray: cloudflare
+  x-amz-cf-id: aws-cloudfront
+  x-varnish: varnish
+  x-envoy-upstream-service-time: envoy
+  x-kong-proxy-latency: kong
+  x-kong-upstream-latency: kong
+gateway_presence: [cloudflare, aws-cloudfront, varnish, envoy, kong, litellm]
+ai_service_presence: [openai-processing-ms, openai-organization, openai-version, x-ratelimit-limit-tokens, x-ratelimit-remaining-tokens]
+version_header_excluded: [api, protocol, schema, dns, content-type, ua, xss, frame, request, min, max, accept]
+# campi version/pkgVersion/buildInfo valgono come identità della destinazione solo su endpoint di versione/stato
+version_endpoint: '(health|healthz|version|about|info|status|settings|build|config)[^/]*/?$'
+link_markers:
+  api.w.org: wordpress
+ua_ignore: [mozilla, applewebkit, khtml, gecko, safari, chrome, chromium, edge, edg, firefox, version, like, mobile, opr,
+  trident, windows, linux, x11, macintosh, compatible, headlesschrome]
+ua_known_unversioned: [python-requests, python-httpx, httpx, python-urllib, aiohttp, curl, wget, node-fetch, undici, axios,
+  got, node, go-http-client, java, okhttp, apache-httpclient, libwww-perl, guzzlehttp, wordpress, gitea, openai, litellm,
+  mcp, anthropic, httpie, postmanruntime, langchain, llamaindex, ollama, fastmcp, lab-scenario-driver, python-httpx2]
+protocol_suffix_products: [go-http-client, http, https]   # il suffisso /x.y è la versione del protocollo HTTP

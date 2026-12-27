@@ -1,0 +1,17 @@
+group,condition,method,uses_tool_name,time_of_completion,N,correct,wrong
+main,all,M_noname,no,stream_end,396,218,0
+main,all,R_noname,no,result_arrival,396,226,0
+main,all,M,yes,stream_end,396,218,0
+main,all,R,yes,result_arrival,396,226,0
+main,P1_shared,M_noname,no,stream_end,90,44,0
+main,P1_shared,R_noname,no,result_arrival,90,44,0
+main,P1_shared,M,yes,stream_end,90,44,0
+main,P1_shared,R,yes,result_arrival,90,44,0
+diag,all,M_noname,no,stream_end,88,49,0
+diag,all,R_noname,no,result_arrival,88,49,0
+diag,all,M,yes,stream_end,88,80,0
+diag,all,R,yes,result_arrival,88,80,0
+diag,P1_shared,M_noname,no,stream_end,88,49,0
+diag,P1_shared,R_noname,no,result_arrival,88,49,0
+diag,P1_shared,M,yes,stream_end,88,80,0
+diag,P1_shared,R,yes,result_arrival,88,80,0

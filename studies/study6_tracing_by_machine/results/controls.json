@@ -1,0 +1,75 @@
+{
+ "decisions_on_the_7_unscored_calls": {
+  "ct_role_res": {
+   "new": 3,
+   "old": 3
+  },
+  "ct_role_res+threshold": {
+   "new": 0,
+   "old": 2
+  },
+  "tw_role_res": {
+   "new": 2,
+   "old": 2
+  },
+  "tw_role_res+threshold": {
+   "new": 0,
+   "old": 0
+  }
+ },
+ "distinct_calls_in_native_cross_batch_links": 32,
+ "native_cross_batch_links": 38,
+ "new_cross_batch_links_same_machine": {
+  "ct_role_res": 0,
+  "ct_role_res+threshold": 0,
+  "tw_role_res": 0,
+  "tw_role_res+threshold": 0
+ },
+ "new_cross_machine_links": {
+  "ct_role_res": 0,
+  "ct_role_res+threshold": 0,
+  "tw_role_res": 0,
+  "tw_role_res+threshold": 0
+ },
+ "old_cross_batch_links_all_cross_machine": true,
+ "old_cross_batch_links_on_unscored_calls": {
+  "ct_role_res": 1,
+  "ct_role_res+threshold": 1,
+  "tw_role_res": 0,
+  "tw_role_res+threshold": 0
+ },
+ "phase15_controls": {
+  "ct_role_res": [
+   65,
+   112,
+   292,
+   18
+  ],
+  "ct_role_res+threshold": [
+   19,
+   20,
+   430,
+   5
+  ],
+  "tw_role_res": [
+   34,
+   77,
+   358,
+   20
+  ],
+  "tw_role_res+threshold": [
+   0,
+   0,
+   469,
+   0
+  ]
+ },
+ "phase15_controls_reproduced": true,
+ "strict": {
+  "ambiguous": 59,
+  "correct": 374,
+  "inapplicable": 12,
+  "missing": 24
+ },
+ "technical_failures_new": 0
+}

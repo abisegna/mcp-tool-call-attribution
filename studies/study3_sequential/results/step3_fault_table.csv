@@ -1,0 +1,10 @@
+app,fault,batches,retries_same_history,restarts_new_history,gives_up_or_task_fails,fault_not_triggered,undetermined,sequential_flagged,sequential_notes,single_call_flagged,screen_reasons,N,wrong_sequential,wrong_single_call,wrong_model_timing,wrong_rank_single,wrong_rank_sequential,wrong_tw_role_res,wrong_tw_role_res+threshold,wrong_ct_role_res,wrong_ct_role_res+threshold,wrong_sequential_fallback,wrong_single_call_fallback,wrong_ct_mcp_res,wrong_ct_mcp_res+threshold,wrong_ct_pool_res,wrong_ct_pool_res+threshold,wrong_tw_mcp_res,wrong_tw_mcp_res+threshold,wrong_tw_pool_res,wrong_tw_pool_res+threshold
+V06,BADJSON,10,0,0,10,0,0,10,no_perfect_matching:10,10,calls!=requests:1 proposal_after_result:1,41,0,0,0,0,0,2,0,6,2,0,0,34,0,4,0,25,0,0,0
+V06,E500,10,0,0,10,0,0,10,,10,calls!=requests:3 proposal_after_result:3,46,0,0,0,0,0,2,0,5,2,0,0,23,0,1,0,23,0,0,0
+V06,TMO,10,1,0,9,0,0,10,,10,calls!=requests:2 proposal_after_result:2,43,0,0,0,0,0,2,0,5,1,0,0,26,0,3,1,22,0,0,0
+V07,BADJSON,10,0,0,10,0,0,10,,10,calls!=requests:10 proposals!=calls:10,59,0,0,0,0,0,0,0,0,0,0,0,27,0,12,2,16,0,0,0
+V07,E500,10,2,0,8,0,0,10,,10,calls!=requests:2 proposal_after_result:2,41,0,0,0,0,0,0,0,0,0,0,0,23,0,7,0,20,0,0,0
+V07,TMO,10,10,0,0,0,0,10,,10,calls!=requests:10 proposals!=calls:10,50,0,0,0,0,0,0,0,0,0,0,0,24,0,5,3,13,0,0,0
+V08,BADJSON,10,0,0,10,0,0,10,missing_followup:10,10,calls!=requests:10 proposals!=calls:10,30,0,0,0,0,0,0,0,0,0,0,0,19,1,13,0,25,0,0,0
+V08,E500,10,0,0,10,0,0,10,,10,,40,0,0,0,0,0,0,0,0,0,0,0,23,0,10,0,18,0,0,0
+V08,TMO,10,0,0,10,0,0,10,,10,,40,0,0,0,0,0,0,0,0,0,0,0,23,0,13,0,15,0,0,0

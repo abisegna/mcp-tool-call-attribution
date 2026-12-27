@@ -1,0 +1,59 @@
+{
+ "consistent": true,
+ "recount": {
+  "ct_role_res": {
+   "correct": 65,
+   "missing": 4,
+   "no_assignment": 288,
+   "wrong": 112
+  },
+  "ct_role_res+threshold": {
+   "correct": 19,
+   "missing": 4,
+   "no_assignment": 288,
+   "threshold_abstention": 138,
+   "wrong": 20
+  },
+  "echo": {
+   "ambiguous": 59,
+   "correct": 386,
+   "missing": 24
+  },
+  "rank_strict_forced": {
+   "correct": 411,
+   "inapplicable": 12,
+   "missing": 24,
+   "wrong": 22
+  },
+  "rank_strict_threshold": {
+   "correct": 378,
+   "inapplicable": 12,
+   "missing": 24,
+   "threshold_abstention": 54,
+   "wrong": 1
+  },
+  "sequential": {
+   "ambiguous": 34,
+   "correct": 252,
+   "inapplicable": 159,
+   "missing": 24
+  },
+  "strict": {
+   "ambiguous": 59,
+   "correct": 374,
+   "inapplicable": 12,
+   "missing": 24
+  },
+  "tw_role_res": {
+   "correct": 34,
+   "missing": 4,
+   "no_assignment": 354,
+   "wrong": 77
+  },
+  "tw_role_res+threshold": {
+   "missing": 4,
+   "no_assignment": 354,
+   "threshold_abstention": 111
+  }
+ }
+}

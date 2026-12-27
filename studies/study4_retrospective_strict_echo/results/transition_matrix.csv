@@ -1,0 +1,23 @@
+variant,old_sequential,new,calls
+all,ambiguous,ambiguous,28
+all,correct,correct,148
+all,inapplicable,ambiguous,36
+all,inapplicable,correct,141
+all,inapplicable,inapplicable,102
+all,missing,missing,13
+all,inapplicable (cohort 279) by app,ambiguous  V07,4
+all,inapplicable (cohort 279) by app,ambiguous  V08,32
+all,inapplicable (cohort 279) by app,correct  V07,67
+all,inapplicable (cohort 279) by app,correct  V08,74
+all,inapplicable (cohort 279) by app,inapplicable partial_return V06,102
+echo,ambiguous,ambiguous,28
+echo,correct,correct,148
+echo,inapplicable,ambiguous,50
+echo,inapplicable,correct,229
+echo,missing,missing,13
+echo,inapplicable (cohort 279) by app,ambiguous  V06,14
+echo,inapplicable (cohort 279) by app,ambiguous  V07,4
+echo,inapplicable (cohort 279) by app,ambiguous  V08,32
+echo,inapplicable (cohort 279) by app,correct  V06,88
+echo,inapplicable (cohort 279) by app,correct  V07,67
+echo,inapplicable (cohort 279) by app,correct  V08,74

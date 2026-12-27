@@ -1,0 +1,7 @@
+method,allowed_signals,used_fields
+H,client request window; MCP call arguments; prompt tokens,frozen window_args prediction
+L,client request start/end; MCP call request start,t0 t1 (adapter_C); t_request (raw_B)
+G,L + number of calls and of client requests,same as L
+T,G + model exchanges by destination and time; MCP call output time,raw_B t_request and last response chunk time; path ends /chat/completions
+M,T + tool-call ids; tool name and arguments; model final text; client response strings,request messages[-1] role/tool_call_id; response tool_calls and content; raw_C response body
+F,all of the frozen chain (chain9.py) including per-application answer parsing and one Chat UI rule,frozen full prediction

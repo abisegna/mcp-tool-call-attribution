@@ -1,0 +1,18 @@
+{
+ "N": 419,
+ "correct": 349,
+ "ambiguous": 70,
+ "single_call_inapplicable": {
+  "batches": 25,
+  "N": 133,
+  "correct": 113,
+  "ambiguous": 20
+ },
+ "forced": {
+  "correct": 395,
+  "wrong": 24
+ },
+ "forced_agrees_with_consensus_links": true,
+ "inf_reproduces_consensus": true,
+ "ranking_without_history": 0
+}

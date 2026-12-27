@@ -1,0 +1,32 @@
+{
+ "V06+val": {
+  "batches": 20,
+  "overlapping_batch_pairs": 12,
+  "ingress": 60,
+  "mcp": 153,
+  "mcp_without_result": 0,
+  "model_first": 60,
+  "model_final": 153,
+  "model_without_end": 0
+ },
+ "V07+val": {
+  "batches": 20,
+  "overlapping_batch_pairs": 11,
+  "ingress": 60,
+  "mcp": 161,
+  "mcp_without_result": 4,
+  "model_first": 60,
+  "model_final": 144,
+  "model_without_end": 0
+ },
+ "V08+val": {
+  "batches": 20,
+  "overlapping_batch_pairs": 13,
+  "ingress": 60,
+  "mcp": 162,
+  "mcp_without_result": 0,
+  "model_first": 60,
+  "model_final": 123,
+  "model_without_end": 0
+ }
+}

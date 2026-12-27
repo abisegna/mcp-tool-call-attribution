@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite the paper."
+title: "Who Asked for That? Attributing AI Agent Tool Calls to User Requests from HTTP Traffic - replication materials"
+type: dataset
+authors:
+  - family-names: Bisegna
+    given-names: Andrea
+    affiliation: "Center for Cybersecurity, Fondazione Bruno Kessler"
+  - family-names: Ahmad
+    given-names: Tahir
+    affiliation: "Munster Technological University"
+  - family-names: Ranise
+    given-names: Silvio
+    affiliation: "Center for Cybersecurity, Fondazione Bruno Kessler; University of Trento"
+repository-code: "https://github.com/abisegna/mcp-tool-call-attribution"
+license: MIT
