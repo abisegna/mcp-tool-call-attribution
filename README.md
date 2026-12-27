@@ -45,6 +45,7 @@ Headline result (Study 6, 469 calls with corroborated origin): sequential consen
 
 | You want | Look at |
 |---|---|
+| Seeds, versions and freeze fingerprints of every study | [CONFIGURATIONS.md](CONFIGURATIONS.md) |
 | The attribution rules | [`studies/study6_validation/lib/`](studies/study6_validation/lib) (`rules.py` sequential and ranking, `rules13.py` strict and echo, `brute13.py` brute-force oracle) |
 | Unit tests of the rules | `studies/study4_retrospective_strict_echo/tests/`, `studies/study6_validation/tests/` |
 | Tracing adapters and their thresholds | [`studies/study3_sequential/lib/`](studies/study3_sequential/lib) (`tw_adapter.py`, `crosstrace.py`, `tau_frozen.json`) |
