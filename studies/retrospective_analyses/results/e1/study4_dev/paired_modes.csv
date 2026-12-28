@@ -1,0 +1,7 @@
+dataset,a,b,N,unique_a,unique_b,difference_points,lo,hi,alternative_origins_eliminated_by_a,calls_where_a_has_more_origins_than_b,seed,resamples
+study4_dev,full,no_reply,468,289,264,5.3,2.2,8.6,39,0,17091,10000
+study4_dev,no_reply,no_grouping,468,264,157,22.9,16.5,29.1,279,31,17091,10000
+study4_dev,full,no_grouping,468,289,157,28.2,22.3,33.9,318,0,17091,10000
+study4_dev,no_grouping,window,468,157,1,33.3,30.5,36.2,442,0,17091,10000
+study4_dev,full,impl_strict,468,289,289,0.0,0.0,0.0,0,0,17091,10000
+study4_dev,full_relaxed_result,full,468,289,289,0.0,0.0,0.0,0,0,17091,10000

@@ -8,7 +8,7 @@ Requirements: Python 3.10 or later with `numpy`. No network, model, container or
 ./reproduce.sh
 ```
 
-It copies the tree into `.build/` under the working-folder ids of `layout.tsv`, runs each study's own
+It copies the tree into `.build/` under the working-folder ids of `layout.tsv`, runs the available original
 `reproduce.sh` and compares the regenerated `results.sha256` with the committed one.
 
 | Folder | What is recomputed from the published data |
@@ -18,6 +18,13 @@ It copies the tree into `.build/` under the working-folder ids of `layout.tsv`, 
 | studies/study6_validation | Table 2, Fig. 2 data, task-level counts, intervals |
 | studies/study6_tracing_pooled | Appendix B, one pool per application |
 | studies/study6_tracing_by_machine | Appendix B, one pool per application and machine; comparison of the two poolings |
+| studies/study7_heterogeneous_requests | synthetic catalogue properties, rule unit tests, three public prediction hashes and three profile tables from calls, tasks and saved window decisions |
+| studies/study8_restarts | confirmatory summary and bootstrap from batch counts, then bounds with both denominators |
+| studies/model_checks | screening totals from the check rows and consistency of descriptive Nemo aggregates |
+| studies/retrospective_analyses | graph and input-separation tests, agreement of decisions and candidate counts, per-run table from scored calls |
+| extensions | Appendix C aggregate consistency checks |
+
+For the four later folders `support/recount.py` verifies the published data files against their folder's `SHA256SUMS` before recounting. Regenerated tables are under `.build/<folder>/recounted/`. Logs are in `.build/<folder>.log`. The command prints ten OK lines on success. A hash check alone verifies file integrity. It cannot regenerate a table whose source was excluded. These include the collision observations, fault injection records, descriptive Nemo decisions and traffic perturbations. The pre-collection hashes describe the original experimental environment, including files outside this release.
 
 ## Studies 1 to 3
 
@@ -37,7 +44,7 @@ published as they are and cannot be rebuilt from this repository alone.
 ## What needs private inputs
 
 Rebuilding predictions (`predict*.py`), reference labels and the tracing decisions needs the raw captures and
-private maps, which are not published. The sealed predictions and their hashes are in each study's `pred*` folder.
+private maps, which are not published. The public prediction files for Study 7 are in `B/pred/`. Study 8 starts at batch summaries.
 
 ## Appendix C
 

@@ -1,0 +1,17 @@
+het_profile,app,requests,without_calls,expected_sequence_realised,all_calls_correct_strict,all_calls_correct_sequential,realised_and_all_correct_strict
+all,all,108,0,68,81,57,56
+all,V06,36,0,18,18,18,10
+all,V07,36,0,30,27,25,26
+all,V08,36,0,20,36,14,20
+H1,all,36,0,23,27,25,19
+H1,V06,12,0,6,8,8,4
+H1,V07,12,0,8,7,5,6
+H1,V08,12,0,9,12,12,9
+H2,all,36,0,24,30,20,20
+H2,V06,12,0,6,6,6,2
+H2,V07,12,0,12,12,12,12
+H2,V08,12,0,6,12,2,6
+H3,all,36,0,21,24,12,17
+H3,V06,12,0,6,4,4,4
+H3,V07,12,0,10,8,8,8
+H3,V08,12,0,5,12,0,5

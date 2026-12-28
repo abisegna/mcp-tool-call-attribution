@@ -1,0 +1,30 @@
+app,fault,requests,client_errors,scored_calls,correct,false_consensus,withheld_by_class
+V06,app_restart,2,2,2,0,0,out_of_model(followup_without_response) 2
+V06,app_restart,4,4,4,0,0,missing_result 4
+V06,capture_restart_B,2,0,2,0,0,out_of_model(missing_followup) 2
+V06,mcp_restart,2,0,2,0,0,missing_result 2
+V06,mcp_restart,4,0,18,0,0,missing_result 18
+V06,model_restart,2,0,2,0,0,out_of_model(missing_followup) 2
+V06,model_restart,4,0,4,0,0,out_of_model(followup_without_response) 4
+V06,none,2,0,6,6,0,
+V06,none,4,0,9,5,0,multiple 4
+V07,app_restart,2,2,2,0,0,out_of_model(followup_without_response) 2
+V07,app_restart,4,4,4,0,0,missing_result 4
+V07,capture_restart_B,2,0,2,0,0,out_of_model(missing_followup) 2
+V07,capture_restart_B,4,0,13,0,0,empty(no_perfect_matching) 13
+V07,mcp_restart,2,0,15,0,0,missing_result 15
+V07,mcp_restart,4,0,20,0,0,missing_result 20
+V07,model_restart,2,0,2,0,0,out_of_model(several_followups) 2
+V07,model_restart,4,1,4,0,0,out_of_model(several_followups) 4
+V07,none,2,0,6,6,0,
+V07,none,4,0,12,12,0,
+V08,app_restart,2,2,2,0,0,out_of_model(followup_without_response) 2
+V08,app_restart,4,4,3,0,0,missing_result 3
+V08,capture_restart_B,2,0,6,6,0,
+V08,capture_restart_B,4,4,6,0,0,out_of_model(missing_followup) 6
+V08,mcp_restart,2,2,2,0,0,missing_result 2
+V08,mcp_restart,4,3,9,0,0,out_of_model(several_followups) 9
+V08,model_restart,2,0,4,0,0,out_of_model(several_followups) 4
+V08,model_restart,4,0,11,0,0,out_of_model(several_followups) 11
+V08,none,2,0,8,8,0,
+V08,none,4,0,12,8,0,multiple 4

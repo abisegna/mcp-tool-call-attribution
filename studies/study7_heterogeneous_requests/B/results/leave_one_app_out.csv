@@ -1,0 +1,4 @@
+excluded,N,correct_sequential,correct_strict,correct_echo,strict_minus_sequential_calls,strict_minus_sequential_points,echo_minus_strict_calls,wrong_sequential,wrong_strict,wrong_echo,batches_with_gain
+V06,182,90,156,156,66,36.3,0,0,0,0,8
+V07,181,81,140,175,59,32.6,35,0,0,0,7
+V08,183,109,116,151,7,3.8,35,0,0,0,1

@@ -1,0 +1,4 @@
+method,assigned,slot_unique,task_unique_slot_not_unique,of_which_correct,residual_ambiguous
+sequential,140,140,0,0,4
+strict,206,206,0,0,4
+echo,241,241,0,0,6

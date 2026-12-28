@@ -1,0 +1,5 @@
+scope,N,correct_sequential,correct_strict,correct_echo,strict_minus_sequential_calls,strict_minus_sequential_points,echo_minus_strict_calls,wrong_sequential,wrong_strict,wrong_echo,batches_with_gain
+all,258,42,42,46,0,0.0,4,0,0,0,0
+app=V06,60,42,42,46,0,0.0,4,0,0,0,0
+app=V07,140,0,0,0,0,0.0,0,0,0,0,0
+app=V08,58,0,0,0,0,0.0,0,0,0,0,0

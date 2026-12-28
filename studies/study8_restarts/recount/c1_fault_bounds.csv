@@ -1,0 +1,7 @@
+population,basis,batches,batches_with_wrong,scored_calls,correct,wrong,upper95_batch_pct,by_app,by_fault
+all rows in the file,none,270,0,1758,440,0,1.1,V06:90 V07:90 V08:90,app_restart:60 capture_restart_B:60 mcp_restart:60 model_restart:60 none:30
+controls (fault=none),excluded from the bounds,30,0,294,248,0,9.5,V06:10 V07:10 V08:10,none:30
+fault batches,all started,240,0,1464,192,0,1.2,V06:80 V07:80 V08:80,app_restart:60 capture_restart_B:60 mcp_restart:60 model_restart:60
+fault batches with a scored call,protocol (ref_strong > 0),234,0,1464,192,0,1.3,V06:78 V07:80 V08:76,app_restart:60 capture_restart_B:54 mcp_restart:60 model_restart:60
+fault batches with a strict decision,"post hoc, conditional on a decision",27,0,235,192,0,10.5,V06:1 V08:26,capture_restart_B:10 mcp_restart:13 model_restart:4
+controls with a strict decision,description,29,0,282,248,0,9.8,V06:10 V07:9 V08:10,none:29

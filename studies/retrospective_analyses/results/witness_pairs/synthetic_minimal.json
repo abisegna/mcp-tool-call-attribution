@@ -1,0 +1,128 @@
+{
+ "semantics": "scripts/e1_synth.py",
+ "parameters": {
+  "requests": 2,
+  "proposals_per_reply": 1,
+  "turns": 1,
+  "arguments": "identical",
+  "final_answers": "identical",
+  "start": "common"
+ },
+ "observation": {
+  "requests": [
+   {
+    "r": "r0",
+    "start": 0.009,
+    "end": 5.207,
+    "answer": "ANSWER"
+   },
+   {
+    "r": "r1",
+    "start": 0.009,
+    "end": 5.223,
+    "answer": "ANSWER"
+   }
+  ],
+  "model_exchanges": [
+   {
+    "m": "m0",
+    "start": 0.03,
+    "end": 1.358,
+    "proposals": [
+     [
+      "id001",
+      "lookup_supplier",
+      {
+       "q": "X",
+       "turn": 0,
+       "j": 0
+      }
+     ]
+    ],
+    "returns": [],
+    "text": ""
+   },
+   {
+    "m": "m1",
+    "start": 0.152,
+    "end": 1.562,
+    "proposals": [
+     [
+      "id000",
+      "lookup_supplier",
+      {
+       "q": "X",
+       "turn": 0,
+       "j": 0
+      }
+     ]
+    ],
+    "returns": [],
+    "text": ""
+   },
+   {
+    "m": "m2",
+    "start": 3.74,
+    "end": 5.071,
+    "proposals": [],
+    "returns": [
+     "id001"
+    ],
+    "text": "ANSWER"
+   },
+   {
+    "m": "m3",
+    "start": 4.173,
+    "end": 5.175,
+    "proposals": [],
+    "returns": [
+     "id000"
+    ],
+    "text": "ANSWER"
+   }
+  ],
+  "tool_calls": [
+   {
+    "c": "c0",
+    "start": 1.555,
+    "result": 3.682,
+    "tool": "lookup_supplier",
+    "args": {
+     "q": "X",
+     "turn": 0,
+     "j": 0
+    }
+   },
+   {
+    "c": "c1",
+    "start": 1.72,
+    "result": 3.969,
+    "tool": "lookup_supplier",
+    "args": {
+     "q": "X",
+     "turn": 0,
+     "j": 0
+    }
+   }
+  ]
+ },
+ "execution_1_owner_of_each_call": [
+  1,
+  0
+ ],
+ "execution_2_owner_of_each_call": [
+  0,
+  1
+ ],
+ "note": "Both executions satisfy the runtime semantics and yield this observation exactly: every event has the same times and contents; only ownership differs. Removing any event leaves fewer histories than requests or an unreturned proposal, so no smaller instance exists with two requests that both call a tool.",
+ "all_admissible_owner_maps": [
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   0
+  ]
+ ]
+}

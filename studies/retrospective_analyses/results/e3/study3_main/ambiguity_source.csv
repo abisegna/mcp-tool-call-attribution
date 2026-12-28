@@ -1,0 +1,5 @@
+dataset,app,source,ambiguous_calls
+study3_main,V06,needs both,2
+study3_main,V06,resolved by V1r alone (request -> first exchange),4
+study3_main,V06,resolved by V2 alone (call -> proposal),14
+study3_main,V08,resolved by V2 alone (call -> proposal),38

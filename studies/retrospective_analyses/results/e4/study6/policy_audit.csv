@@ -1,0 +1,13 @@
+dataset,scope,policy,scenarios,violations,attributed_to_violator,false_accusations,unattributed,false_accusations_pct_of_attributed,false_accusations_pct_of_violations,violations_resolved_pct,compliant_calls,phantom_violations
+study6,all,strict,180,469,374,0,95,0.0,0.0,79.7,1097,0
+study6,V06,strict,,153,113,0,40,0.0,0.0,73.9,359,0
+study6,V07,strict,,154,130,0,24,0.0,0.0,84.4,360,0
+study6,V08,strict,,162,131,0,31,0.0,0.0,80.9,378,0
+study6,all,rank_threshold,180,469,378,1,90,0.3,0.2,80.6,1097,1
+study6,V06,rank_threshold,,153,115,0,38,0.0,0.0,75.2,359,0
+study6,V07,rank_threshold,,154,130,0,24,0.0,0.0,84.4,360,0
+study6,V08,rank_threshold,,162,133,1,28,0.7,0.6,82.1,378,1
+study6,all,rank_forced,180,469,411,22,36,5.1,4.7,87.6,1097,22
+study6,V06,rank_forced,,153,135,6,12,4.3,3.9,88.2,359,6
+study6,V07,rank_forced,,154,130,0,24,0.0,0.0,84.4,360,0
+study6,V08,rank_forced,,162,146,16,0,9.9,9.9,90.1,378,16

@@ -1,0 +1,68 @@
+{
+ "calls": 277,
+ "consistent": true,
+ "recount": {
+  "echo": {
+   "ambiguous": 6,
+   "correct": 241,
+   "missing": 26
+  },
+  "model_timing": {
+   "inapplicable": 247,
+   "missing": 26
+  },
+  "rank_echo_forced": {
+   "correct": 247,
+   "missing": 26
+  },
+  "rank_echo_threshold": {
+   "correct": 241,
+   "missing": 26,
+   "threshold_abstention": 6
+  },
+  "rank_sequential_forced": {
+   "correct": 144,
+   "inapplicable": 103,
+   "missing": 26
+  },
+  "rank_sequential_threshold": {
+   "correct": 140,
+   "inapplicable": 103,
+   "missing": 26,
+   "threshold_abstention": 4
+  },
+  "rank_strict_forced": {
+   "correct": 210,
+   "inapplicable": 37,
+   "missing": 26
+  },
+  "rank_strict_threshold": {
+   "correct": 206,
+   "inapplicable": 37,
+   "missing": 26,
+   "threshold_abstention": 4
+  },
+  "sequential": {
+   "ambiguous": 4,
+   "correct": 140,
+   "inapplicable": 103,
+   "missing": 26
+  },
+  "single_call": {
+   "inapplicable": 247,
+   "missing": 26
+  },
+  "strict": {
+   "ambiguous": 4,
+   "correct": 206,
+   "inapplicable": 37,
+   "missing": 26
+  }
+ },
+ "reference": {
+  "none": 1,
+  "strong": 273,
+  "weak": 3
+ },
+ "scored": 273
+}

@@ -1,0 +1,10 @@
+app,sequential,strict,echo,calls
+V06,ambiguous,ambiguous,ambiguous,4
+V06,correct,correct,correct,50
+V06,inapplicable,inapplicable,ambiguous,2
+V06,inapplicable,inapplicable,correct,35
+V07,correct,correct,correct,59
+V07,inapplicable,correct,correct,7
+V07,missing,missing,missing,26
+V08,correct,correct,correct,31
+V08,inapplicable,correct,correct,59

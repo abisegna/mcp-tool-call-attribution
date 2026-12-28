@@ -1,0 +1,14 @@
+histories,threshold,N,assigned,correct,wrong,coverage_pct,risk_pct,is_consensus,at_or_above_transferred_threshold
+sequential,forced,273,144,144,0,52.75,0.0,False,False
+sequential,0.003996772284153849,273,144,144,0,52.75,0.0,False,False
+sequential,0.4916789100971073,273,142,142,0,52.01,0.0,False,False
+sequential,inf,273,140,140,0,51.28,0.0,True,True
+strict,forced,273,210,210,0,76.92,0.0,False,False
+strict,0.003996772284153849,273,210,210,0,76.92,0.0,False,False
+strict,0.4916789100971073,273,208,208,0,76.19,0.0,False,False
+strict,inf,273,206,206,0,75.46,0.0,True,True
+echo,forced,273,247,247,0,90.48,0.0,False,False
+echo,0.00012520031305029988,273,247,247,0,90.48,0.0,False,False
+echo,0.003996772284153849,273,245,245,0,89.74,0.0,False,False
+echo,0.4916789100971073,273,243,243,0,89.01,0.0,False,False
+echo,inf,273,241,241,0,88.28,0.0,True,True

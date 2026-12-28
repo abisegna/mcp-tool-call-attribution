@@ -1,0 +1,16 @@
+dataset,variant,method,views,batches,calls_in_view,calls_of_unobserved_request,false_consensus_origin_unobserved,views_with_false_consensus,abstain_inconsistent,correct,false_consensus_origin_observed,abstain_inapplicable,abstain_missing,batches_with_false_consensus,abstain_threshold_abstention,abstain_ambiguous,abstain_guard_abstention
+study6,e1_history_and_calls,rank_forced,358,54,2474,926,332,132,1607,488,44,2,1,54,0,0,0
+study6,e1_history_and_calls,rank_threshold,358,54,2474,926,281,120,1607,441,5,2,1,54,137,0,0
+study6,e1_history_and_calls,sequential,358,54,2474,926,166,77,1016,236,0,920,1,41,0,135,0
+study6,e1_history_and_calls,strict,358,54,2474,926,264,112,1607,406,0,2,1,54,0,194,0
+study6,e1_history_and_calls,strict_guard,358,54,2474,926,186,80,1607,264,0,2,1,48,0,194,220
+study6,e2_history_only,rank_forced,358,54,3400,926,0,0,3394,0,0,5,1,0,0,0,0
+study6,e2_history_only,rank_threshold,358,54,3400,926,0,0,3394,0,0,5,1,0,0,0,0
+study6,e2_history_only,sequential,358,54,3400,926,0,0,2152,0,0,1247,1,0,0,0,0
+study6,e2_history_only,strict,358,54,3400,926,0,0,3394,0,0,5,1,0,0,0,0
+study6,e2_history_only,strict_guard,358,54,3400,926,0,0,3394,0,0,5,1,0,0,0,0
+study6,e3_answer_exchange_only,rank_forced,358,54,3400,926,0,0,0,0,0,3399,1,0,0,0,0
+study6,e3_answer_exchange_only,rank_threshold,358,54,3400,926,0,0,0,0,0,3399,1,0,0,0,0
+study6,e3_answer_exchange_only,sequential,358,54,3400,926,0,0,0,0,0,3399,1,0,0,0,0
+study6,e3_answer_exchange_only,strict,358,54,3400,926,0,0,0,0,0,3399,1,0,0,0,0
+study6,e3_answer_exchange_only,strict_guard,358,54,3400,926,0,0,0,0,0,3399,1,0,0,0,0

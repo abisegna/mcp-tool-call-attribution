@@ -1,0 +1,25 @@
+factor,level,executions,calls,window_unique_pct,no_grouping_unique_pct,no_reply_unique_pct,full_unique_pct
+all,all,12960,155520,5.9,22.2,80.6,82.8
+requests,2,4320,34560,13.2,34.4,89.3,90.5
+requests,3,4320,51840,5.3,21.9,81.1,83.3
+requests,4,4320,69120,2.8,16.3,75.8,78.7
+proposals_per_reply,1,4320,25920,5.7,24.5,88.8,92.7
+proposals_per_reply,2,4320,51840,6.0,22.7,83.8,85.9
+proposals_per_reply,3,4320,77760,5.9,21.1,75.6,77.5
+turns,1,4320,25920,9.6,45.3,77.9,80.3
+turns,2,4320,51840,5.9,21.7,79.9,82.2
+turns,3,4320,77760,4.7,14.8,81.9,84.1
+arguments,distinct,6480,77760,5.8,25.0,94.7,97.5
+arguments,identical,6480,77760,6.0,19.5,66.4,68.1
+final_answers,distinct,6480,77760,6.0,22.3,80.3,84.9
+final_answers,identical,6480,77760,5.9,22.2,80.8,80.8
+start,common,6480,77760,2.9,13.7,74.6,78.8
+start,staggered,6480,77760,9.0,30.7,86.5,86.9
+arguments x answers x start,"('distinct', 'distinct', 'common')",1620,19440,2.9,15.7,89.6,100.0
+arguments x answers x start,"('distinct', 'distinct', 'staggered')",1620,19440,9.1,34.1,99.1,100.0
+arguments x answers x start,"('distinct', 'identical', 'common')",1620,19440,2.9,15.9,90.6,90.6
+arguments x answers x start,"('distinct', 'identical', 'staggered')",1620,19440,8.5,34.1,99.5,99.5
+arguments x answers x start,"('identical', 'distinct', 'common')",1620,19440,2.8,11.5,58.5,64.9
+arguments x answers x start,"('identical', 'distinct', 'staggered')",1620,19440,9.3,27.7,74.1,74.5
+arguments x answers x start,"('identical', 'identical', 'common')",1620,19440,3.0,11.8,59.8,59.8
+arguments x answers x start,"('identical', 'identical', 'staggered')",1620,19440,9.0,26.9,73.4,73.4

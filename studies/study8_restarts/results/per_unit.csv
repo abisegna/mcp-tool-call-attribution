@@ -1,0 +1,271 @@
+unit,app,fault,requests,status,client_errors,fault_injected,calls,ref_strong,ref_other,correct,false_consensus,withheld,unique_on_unscored,withheld_by_class
+lf-V06-app_restart-n2-b1,V06,app_restart,2,completed,2,True,2,2,0,0,0,2,0,missing_result 2
+lf-V06-app_restart-n2-b10,V06,app_restart,2,completed,2,True,2,2,0,0,0,2,0,missing_result 2
+lf-V06-app_restart-n2-b2,V06,app_restart,2,completed,2,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V06-app_restart-n2-b3,V06,app_restart,2,completed,2,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V06-app_restart-n2-b4,V06,app_restart,2,completed,2,True,2,2,0,0,0,2,0,missing_result 2
+lf-V06-app_restart-n2-b5,V06,app_restart,2,completed,2,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V06-app_restart-n2-b6,V06,app_restart,2,completed,2,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V06-app_restart-n2-b7,V06,app_restart,2,completed,2,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V06-app_restart-n2-b8,V06,app_restart,2,completed,2,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V06-app_restart-n2-b9,V06,app_restart,2,completed,2,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V06-app_restart-n4-b1,V06,app_restart,4,completed,4,True,4,4,0,0,0,4,0,out_of_model(followup_without_response) 4
+lf-V06-app_restart-n4-b10,V06,app_restart,4,completed,4,True,4,4,0,0,0,4,0,missing_result 4
+lf-V06-app_restart-n4-b2,V06,app_restart,4,completed,4,True,4,4,0,0,0,4,0,out_of_model(followup_without_response) 4
+lf-V06-app_restart-n4-b3,V06,app_restart,4,completed,4,True,3,3,0,0,0,3,0,out_of_model(missing_followup) 3
+lf-V06-app_restart-n4-b4,V06,app_restart,4,completed,4,True,4,4,0,0,0,4,0,out_of_model(followup_without_response) 4
+lf-V06-app_restart-n4-b5,V06,app_restart,4,completed,4,True,4,4,0,0,0,4,0,out_of_model(followup_without_response) 4
+lf-V06-app_restart-n4-b6,V06,app_restart,4,completed,4,True,4,4,0,0,0,4,0,out_of_model(followup_without_response) 4
+lf-V06-app_restart-n4-b7,V06,app_restart,4,completed,4,True,4,4,0,0,0,4,0,out_of_model(followup_without_response) 4
+lf-V06-app_restart-n4-b8,V06,app_restart,4,completed,4,True,4,4,0,0,0,4,0,missing_result 4
+lf-V06-app_restart-n4-b9,V06,app_restart,4,completed,4,True,4,4,0,0,0,4,0,out_of_model(followup_without_response) 4
+lf-V06-capture_restart_B-n2-b1,V06,capture_restart_B,2,completed,0,True,2,2,0,0,0,2,0,out_of_model(missing_followup) 2
+lf-V06-capture_restart_B-n2-b10,V06,capture_restart_B,2,completed,0,True,2,2,0,0,0,2,0,out_of_model(missing_followup) 2
+lf-V06-capture_restart_B-n2-b2,V06,capture_restart_B,2,completed,0,True,2,2,0,0,0,2,0,out_of_model(missing_followup) 2
+lf-V06-capture_restart_B-n2-b3,V06,capture_restart_B,2,completed,0,True,2,2,0,0,0,2,0,out_of_model(missing_followup) 2
+lf-V06-capture_restart_B-n2-b4,V06,capture_restart_B,2,completed,0,True,2,2,0,0,0,2,0,out_of_model(missing_followup) 2
+lf-V06-capture_restart_B-n2-b5,V06,capture_restart_B,2,completed,0,True,4,4,0,0,0,4,0,empty(no_perfect_matching) 4
+lf-V06-capture_restart_B-n2-b6,V06,capture_restart_B,2,completed,0,True,2,2,0,0,0,2,0,out_of_model(missing_followup) 2
+lf-V06-capture_restart_B-n2-b7,V06,capture_restart_B,2,completed,0,True,0,0,0,0,0,0,0,
+lf-V06-capture_restart_B-n2-b8,V06,capture_restart_B,2,completed,0,True,2,2,0,0,0,2,0,out_of_model(missing_followup) 2
+lf-V06-capture_restart_B-n2-b9,V06,capture_restart_B,2,completed,0,True,4,4,0,0,0,4,0,empty(no_perfect_matching) 4
+lf-V06-capture_restart_B-n4-b1,V06,capture_restart_B,4,completed,0,True,6,6,0,0,0,6,0,out_of_model(missing_followup) 6
+lf-V06-capture_restart_B-n4-b10,V06,capture_restart_B,4,completed,0,True,4,4,0,0,0,4,0,out_of_model(missing_followup) 4
+lf-V06-capture_restart_B-n4-b2,V06,capture_restart_B,4,completed,0,True,4,4,0,0,0,4,0,out_of_model(missing_followup) 4
+lf-V06-capture_restart_B-n4-b3,V06,capture_restart_B,4,completed,0,True,4,4,0,0,0,4,0,out_of_model(missing_followup) 4
+lf-V06-capture_restart_B-n4-b4,V06,capture_restart_B,4,completed,0,True,6,6,0,0,0,6,0,empty(no_perfect_matching) 6
+lf-V06-capture_restart_B-n4-b5,V06,capture_restart_B,4,completed,0,True,13,13,0,0,0,13,0,empty(no_perfect_matching) 13
+lf-V06-capture_restart_B-n4-b6,V06,capture_restart_B,4,completed,0,True,4,4,0,0,0,4,0,out_of_model(missing_followup) 4
+lf-V06-capture_restart_B-n4-b7,V06,capture_restart_B,4,completed,0,True,4,4,0,0,0,4,0,out_of_model(missing_followup) 4
+lf-V06-capture_restart_B-n4-b8,V06,capture_restart_B,4,completed,0,True,0,0,0,0,0,0,0,
+lf-V06-capture_restart_B-n4-b9,V06,capture_restart_B,4,completed,0,True,4,4,0,0,0,4,0,out_of_model(missing_followup) 4
+lf-V06-mcp_restart-n2-b1,V06,mcp_restart,2,completed,0,True,4,4,0,0,0,4,0,missing_result 4
+lf-V06-mcp_restart-n2-b10,V06,mcp_restart,2,completed,0,True,6,6,0,0,0,6,0,missing_result 6
+lf-V06-mcp_restart-n2-b2,V06,mcp_restart,2,completed,0,True,4,4,0,0,0,4,0,missing_result 4
+lf-V06-mcp_restart-n2-b3,V06,mcp_restart,2,completed,0,True,4,4,0,0,0,4,0,missing_result 4
+lf-V06-mcp_restart-n2-b4,V06,mcp_restart,2,completed,0,True,8,8,0,0,0,8,0,missing_result 8
+lf-V06-mcp_restart-n2-b5,V06,mcp_restart,2,completed,0,True,2,2,0,0,0,2,0,missing_result 2
+lf-V06-mcp_restart-n2-b6,V06,mcp_restart,2,completed,0,True,8,8,0,0,0,8,0,missing_result 8
+lf-V06-mcp_restart-n2-b7,V06,mcp_restart,2,completed,0,True,6,6,0,0,0,6,0,missing_result 6
+lf-V06-mcp_restart-n2-b8,V06,mcp_restart,2,completed,0,True,2,2,0,0,0,2,0,missing_result 2
+lf-V06-mcp_restart-n2-b9,V06,mcp_restart,2,completed,0,True,6,6,0,0,0,6,0,missing_result 6
+lf-V06-mcp_restart-n4-b1,V06,mcp_restart,4,completed,0,True,12,12,0,0,0,12,0,missing_result 12
+lf-V06-mcp_restart-n4-b10,V06,mcp_restart,4,completed,0,True,9,9,0,0,0,9,0,missing_result 9
+lf-V06-mcp_restart-n4-b2,V06,mcp_restart,4,completed,0,True,10,10,0,0,0,10,0,missing_result 10
+lf-V06-mcp_restart-n4-b3,V06,mcp_restart,4,completed,0,True,12,12,0,0,0,12,0,missing_result 12
+lf-V06-mcp_restart-n4-b4,V06,mcp_restart,4,completed,0,True,4,4,0,0,0,4,0,missing_result 4
+lf-V06-mcp_restart-n4-b5,V06,mcp_restart,4,completed,0,True,14,14,0,0,0,14,0,missing_result 14
+lf-V06-mcp_restart-n4-b6,V06,mcp_restart,4,completed,0,True,8,8,0,0,0,8,0,missing_result 8
+lf-V06-mcp_restart-n4-b7,V06,mcp_restart,4,completed,0,True,10,10,0,0,0,10,0,missing_result 10
+lf-V06-mcp_restart-n4-b8,V06,mcp_restart,4,completed,0,True,12,12,0,0,0,12,0,missing_result 12
+lf-V06-mcp_restart-n4-b9,V06,mcp_restart,4,completed,0,True,14,14,0,0,0,14,0,missing_result 14
+lf-V06-model_restart-n2-b1,V06,model_restart,2,completed,0,True,2,2,0,0,0,2,0,out_of_model(partial_return) 2
+lf-V06-model_restart-n2-b10,V06,model_restart,2,completed,0,True,2,2,0,0,0,2,0,out_of_model(missing_followup) 2
+lf-V06-model_restart-n2-b2,V06,model_restart,2,completed,0,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V06-model_restart-n2-b3,V06,model_restart,2,completed,0,True,2,2,0,2,0,0,0,
+lf-V06-model_restart-n2-b4,V06,model_restart,2,completed,0,True,2,2,0,0,0,2,0,out_of_model(missing_followup) 2
+lf-V06-model_restart-n2-b5,V06,model_restart,2,completed,0,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V06-model_restart-n2-b6,V06,model_restart,2,completed,0,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V06-model_restart-n2-b7,V06,model_restart,2,completed,0,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V06-model_restart-n2-b8,V06,model_restart,2,completed,0,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V06-model_restart-n2-b9,V06,model_restart,2,completed,0,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V06-model_restart-n4-b1,V06,model_restart,4,completed,0,True,4,4,0,0,0,4,0,out_of_model(followup_without_response) 4
+lf-V06-model_restart-n4-b10,V06,model_restart,4,completed,0,True,4,4,0,0,0,4,0,out_of_model(followup_without_response) 4
+lf-V06-model_restart-n4-b2,V06,model_restart,4,completed,0,True,4,4,0,0,0,4,0,out_of_model(followup_without_response) 4
+lf-V06-model_restart-n4-b3,V06,model_restart,4,completed,0,True,3,3,0,0,0,3,0,out_of_model(missing_followup) 3
+lf-V06-model_restart-n4-b4,V06,model_restart,4,completed,0,True,4,4,0,0,0,4,0,out_of_model(followup_without_response) 4
+lf-V06-model_restart-n4-b5,V06,model_restart,4,completed,0,True,4,4,0,0,0,4,0,out_of_model(followup_without_response) 4
+lf-V06-model_restart-n4-b6,V06,model_restart,4,completed,0,True,4,4,0,0,0,4,0,out_of_model(followup_without_response) 4
+lf-V06-model_restart-n4-b7,V06,model_restart,4,completed,0,True,1,1,0,0,0,1,0,out_of_model(missing_followup) 1
+lf-V06-model_restart-n4-b8,V06,model_restart,4,completed,0,True,4,4,0,0,0,4,0,out_of_model(followup_without_response) 4
+lf-V06-model_restart-n4-b9,V06,model_restart,4,completed,0,True,4,4,0,0,0,4,0,out_of_model(missing_followup) 4
+lf-V06-none-n2-b1,V06,none,2,completed,0,True,8,8,0,8,0,0,0,
+lf-V06-none-n2-b2,V06,none,2,completed,0,True,6,6,0,6,0,0,0,
+lf-V06-none-n2-b3,V06,none,2,completed,0,True,6,6,0,6,0,0,0,
+lf-V06-none-n2-b4,V06,none,2,completed,0,True,6,6,0,6,0,0,0,
+lf-V06-none-n2-b5,V06,none,2,completed,0,True,8,8,0,8,0,0,0,
+lf-V06-none-n4-b1,V06,none,4,completed,0,True,13,13,0,7,0,6,0,multiple 6
+lf-V06-none-n4-b2,V06,none,4,completed,0,True,12,12,0,8,0,4,0,multiple 4
+lf-V06-none-n4-b3,V06,none,4,completed,0,True,13,13,0,11,0,2,0,multiple 2
+lf-V06-none-n4-b4,V06,none,4,completed,0,True,12,12,0,8,0,4,0,multiple 4
+lf-V06-none-n4-b5,V06,none,4,completed,0,True,13,13,0,9,0,4,0,multiple 4
+lf-V07-app_restart-n2-b1,V07,app_restart,2,completed,2,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V07-app_restart-n2-b10,V07,app_restart,2,completed,2,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V07-app_restart-n2-b2,V07,app_restart,2,completed,2,True,2,2,0,0,0,2,0,missing_result 2
+lf-V07-app_restart-n2-b3,V07,app_restart,2,completed,2,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V07-app_restart-n2-b4,V07,app_restart,2,completed,2,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V07-app_restart-n2-b5,V07,app_restart,2,completed,2,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V07-app_restart-n2-b6,V07,app_restart,2,completed,2,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V07-app_restart-n2-b7,V07,app_restart,2,completed,2,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V07-app_restart-n2-b8,V07,app_restart,2,completed,2,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V07-app_restart-n2-b9,V07,app_restart,2,completed,2,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V07-app_restart-n4-b1,V07,app_restart,4,completed,4,True,4,4,0,0,0,4,0,out_of_model(followup_without_response) 4
+lf-V07-app_restart-n4-b10,V07,app_restart,4,completed,4,True,4,4,0,0,0,4,0,missing_result 4
+lf-V07-app_restart-n4-b2,V07,app_restart,4,completed,4,True,4,4,0,0,0,4,0,missing_result 4
+lf-V07-app_restart-n4-b3,V07,app_restart,4,completed,4,True,1,1,0,0,0,1,0,missing_result 1
+lf-V07-app_restart-n4-b4,V07,app_restart,4,completed,4,True,4,4,0,0,0,4,0,out_of_model(followup_without_response) 4
+lf-V07-app_restart-n4-b5,V07,app_restart,4,completed,4,True,3,3,0,0,0,3,0,out_of_model(missing_followup) 3
+lf-V07-app_restart-n4-b6,V07,app_restart,4,completed,4,True,4,4,0,0,0,4,0,missing_result 4
+lf-V07-app_restart-n4-b7,V07,app_restart,4,completed,4,True,4,4,0,0,0,4,0,out_of_model(followup_without_response) 4
+lf-V07-app_restart-n4-b8,V07,app_restart,4,completed,4,True,4,4,0,0,0,4,0,out_of_model(followup_without_response) 4
+lf-V07-app_restart-n4-b9,V07,app_restart,4,completed,4,True,4,4,0,0,0,4,0,out_of_model(followup_without_response) 4
+lf-V07-capture_restart_B-n2-b1,V07,capture_restart_B,2,completed,0,True,2,2,0,0,0,2,0,out_of_model(missing_followup) 2
+lf-V07-capture_restart_B-n2-b10,V07,capture_restart_B,2,completed,1,True,2,2,0,0,0,2,0,out_of_model(missing_followup) 2
+lf-V07-capture_restart_B-n2-b2,V07,capture_restart_B,2,completed,0,True,2,2,0,0,0,2,0,out_of_model(missing_followup) 2
+lf-V07-capture_restart_B-n2-b3,V07,capture_restart_B,2,completed,0,True,2,2,0,0,0,2,0,out_of_model(missing_followup) 2
+lf-V07-capture_restart_B-n2-b4,V07,capture_restart_B,2,completed,0,True,6,6,0,0,0,6,0,empty(no_perfect_matching) 6
+lf-V07-capture_restart_B-n2-b5,V07,capture_restart_B,2,completed,1,True,2,2,0,0,0,2,0,out_of_model(missing_followup) 2
+lf-V07-capture_restart_B-n2-b6,V07,capture_restart_B,2,completed,1,True,2,2,0,0,0,2,0,out_of_model(missing_followup) 2
+lf-V07-capture_restart_B-n2-b7,V07,capture_restart_B,2,completed,1,True,2,2,0,0,0,2,0,out_of_model(missing_followup) 2
+lf-V07-capture_restart_B-n2-b8,V07,capture_restart_B,2,completed,1,True,2,2,0,0,0,2,0,out_of_model(missing_followup) 2
+lf-V07-capture_restart_B-n2-b9,V07,capture_restart_B,2,completed,0,True,6,6,0,0,0,6,0,empty(no_perfect_matching) 6
+lf-V07-capture_restart_B-n4-b1,V07,capture_restart_B,4,completed,1,True,4,4,0,0,0,4,0,out_of_model(missing_followup) 4
+lf-V07-capture_restart_B-n4-b10,V07,capture_restart_B,4,completed,0,True,4,4,0,0,0,4,0,out_of_model(missing_followup) 4
+lf-V07-capture_restart_B-n4-b2,V07,capture_restart_B,4,completed,0,True,4,4,0,0,0,4,0,out_of_model(missing_followup) 4
+lf-V07-capture_restart_B-n4-b3,V07,capture_restart_B,4,completed,1,True,4,4,0,0,0,4,0,out_of_model(missing_followup) 4
+lf-V07-capture_restart_B-n4-b4,V07,capture_restart_B,4,completed,0,True,16,15,1,0,0,15,0,empty(no_perfect_matching) 15
+lf-V07-capture_restart_B-n4-b5,V07,capture_restart_B,4,completed,1,True,2,2,0,0,0,2,0,out_of_model(missing_followup) 2
+lf-V07-capture_restart_B-n4-b6,V07,capture_restart_B,4,completed,1,True,4,4,0,0,0,4,0,out_of_model(missing_followup) 4
+lf-V07-capture_restart_B-n4-b7,V07,capture_restart_B,4,completed,0,True,4,4,0,0,0,4,0,out_of_model(missing_followup) 4
+lf-V07-capture_restart_B-n4-b8,V07,capture_restart_B,4,completed,0,True,4,4,0,0,0,4,0,out_of_model(missing_followup) 4
+lf-V07-capture_restart_B-n4-b9,V07,capture_restart_B,4,completed,0,True,4,4,0,0,0,4,0,out_of_model(missing_followup) 4
+lf-V07-mcp_restart-n2-b1,V07,mcp_restart,2,completed,0,True,21,20,1,0,0,20,0,missing_result 20
+lf-V07-mcp_restart-n2-b10,V07,mcp_restart,2,completed,0,True,20,20,0,0,0,20,0,missing_result 20
+lf-V07-mcp_restart-n2-b2,V07,mcp_restart,2,completed,0,True,20,19,1,0,0,19,0,missing_result 19
+lf-V07-mcp_restart-n2-b3,V07,mcp_restart,2,completed,0,True,13,12,1,0,0,12,0,missing_result 12
+lf-V07-mcp_restart-n2-b4,V07,mcp_restart,2,completed,0,True,17,15,2,0,0,15,0,missing_result 15
+lf-V07-mcp_restart-n2-b5,V07,mcp_restart,2,completed,0,True,21,20,1,0,0,20,0,missing_result 20
+lf-V07-mcp_restart-n2-b6,V07,mcp_restart,2,completed,0,True,17,16,1,0,0,16,0,missing_result 16
+lf-V07-mcp_restart-n2-b7,V07,mcp_restart,2,completed,0,True,17,16,1,0,0,16,0,missing_result 16
+lf-V07-mcp_restart-n2-b8,V07,mcp_restart,2,completed,0,True,13,12,1,0,0,12,0,missing_result 12
+lf-V07-mcp_restart-n2-b9,V07,mcp_restart,2,completed,0,True,14,13,1,0,0,13,0,missing_result 13
+lf-V07-mcp_restart-n4-b1,V07,mcp_restart,4,completed,0,True,31,31,0,0,0,31,0,missing_result 31
+lf-V07-mcp_restart-n4-b10,V07,mcp_restart,4,completed,0,True,27,25,2,0,0,25,0,missing_result 25
+lf-V07-mcp_restart-n4-b2,V07,mcp_restart,4,completed,0,True,25,25,0,0,0,25,0,missing_result 25
+lf-V07-mcp_restart-n4-b3,V07,mcp_restart,4,completed,0,True,13,9,4,0,0,9,0,missing_result 9
+lf-V07-mcp_restart-n4-b4,V07,mcp_restart,4,completed,0,True,40,32,8,0,0,32,0,missing_result 32
+lf-V07-mcp_restart-n4-b5,V07,mcp_restart,4,completed,0,True,36,31,5,0,0,31,0,missing_result 31
+lf-V07-mcp_restart-n4-b6,V07,mcp_restart,4,completed,0,True,25,24,1,0,0,24,0,missing_result 24
+lf-V07-mcp_restart-n4-b7,V07,mcp_restart,4,completed,0,True,16,7,9,0,0,7,0,missing_result 7
+lf-V07-mcp_restart-n4-b8,V07,mcp_restart,4,completed,0,True,28,26,2,0,0,26,0,missing_result 26
+lf-V07-mcp_restart-n4-b9,V07,mcp_restart,4,completed,0,True,12,10,2,0,0,10,0,missing_result 10
+lf-V07-model_restart-n2-b1,V07,model_restart,2,completed,1,True,2,2,0,0,0,2,0,out_of_model(several_followups) 2
+lf-V07-model_restart-n2-b10,V07,model_restart,2,completed,2,True,2,2,0,0,0,2,0,out_of_model(several_followups) 2
+lf-V07-model_restart-n2-b2,V07,model_restart,2,completed,1,True,2,2,0,0,0,2,0,out_of_model(several_followups) 2
+lf-V07-model_restart-n2-b3,V07,model_restart,2,completed,0,True,4,4,0,0,0,4,0,out_of_model(several_followups) 4
+lf-V07-model_restart-n2-b4,V07,model_restart,2,completed,0,True,2,2,0,0,0,2,0,out_of_model(several_followups) 2
+lf-V07-model_restart-n2-b5,V07,model_restart,2,completed,2,True,2,2,0,0,0,2,0,out_of_model(several_followups) 2
+lf-V07-model_restart-n2-b6,V07,model_restart,2,completed,1,True,2,2,0,0,0,2,0,out_of_model(several_followups) 2
+lf-V07-model_restart-n2-b7,V07,model_restart,2,completed,1,True,2,2,0,0,0,2,0,out_of_model(several_followups) 2
+lf-V07-model_restart-n2-b8,V07,model_restart,2,completed,1,True,2,2,0,0,0,2,0,out_of_model(several_followups) 2
+lf-V07-model_restart-n2-b9,V07,model_restart,2,completed,1,True,2,2,0,0,0,2,0,out_of_model(several_followups) 2
+lf-V07-model_restart-n4-b1,V07,model_restart,4,completed,3,True,2,2,0,0,0,2,0,out_of_model(several_followups) 2
+lf-V07-model_restart-n4-b10,V07,model_restart,4,completed,1,True,4,4,0,0,0,4,0,out_of_model(several_followups) 4
+lf-V07-model_restart-n4-b2,V07,model_restart,4,completed,0,True,4,4,0,0,0,4,0,out_of_model(several_followups) 4
+lf-V07-model_restart-n4-b3,V07,model_restart,4,completed,4,True,3,3,0,0,0,3,0,out_of_model(several_followups) 3
+lf-V07-model_restart-n4-b4,V07,model_restart,4,completed,0,True,4,4,0,0,0,4,0,out_of_model(several_followups) 4
+lf-V07-model_restart-n4-b5,V07,model_restart,4,completed,1,True,4,4,0,0,0,4,0,out_of_model(several_followups) 4
+lf-V07-model_restart-n4-b6,V07,model_restart,4,completed,1,True,4,4,0,0,0,4,0,out_of_model(several_followups) 4
+lf-V07-model_restart-n4-b7,V07,model_restart,4,completed,0,True,4,4,0,0,0,4,0,out_of_model(several_followups) 4
+lf-V07-model_restart-n4-b8,V07,model_restart,4,completed,1,True,4,4,0,0,0,4,0,out_of_model(several_followups) 4
+lf-V07-model_restart-n4-b9,V07,model_restart,4,completed,1,True,4,4,0,0,0,4,0,out_of_model(several_followups) 4
+lf-V07-none-n2-b1,V07,none,2,completed,0,True,6,6,0,6,0,0,0,
+lf-V07-none-n2-b2,V07,none,2,completed,0,True,6,6,0,6,0,0,0,
+lf-V07-none-n2-b3,V07,none,2,completed,0,True,6,6,0,6,0,0,0,
+lf-V07-none-n2-b4,V07,none,2,completed,0,True,10,8,2,8,0,0,2,
+lf-V07-none-n2-b5,V07,none,2,completed,0,True,6,6,0,6,0,0,0,
+lf-V07-none-n4-b1,V07,none,4,completed,0,True,13,12,1,0,0,12,0,missing_result 12
+lf-V07-none-n4-b2,V07,none,4,completed,0,True,12,12,0,12,0,0,0,
+lf-V07-none-n4-b3,V07,none,4,completed,0,True,12,12,0,12,0,0,0,
+lf-V07-none-n4-b4,V07,none,4,completed,0,True,14,12,2,12,0,0,2,
+lf-V07-none-n4-b5,V07,none,4,completed,0,True,12,12,0,12,0,0,0,
+lf-V08-app_restart-n2-b1,V08,app_restart,2,completed,2,True,2,2,0,0,0,2,0,missing_result 2
+lf-V08-app_restart-n2-b10,V08,app_restart,2,completed,2,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V08-app_restart-n2-b2,V08,app_restart,2,completed,2,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V08-app_restart-n2-b3,V08,app_restart,2,completed,2,True,2,2,0,0,0,2,0,missing_result 2
+lf-V08-app_restart-n2-b4,V08,app_restart,2,completed,2,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V08-app_restart-n2-b5,V08,app_restart,2,completed,2,True,6,6,0,0,0,6,0,missing_result 6
+lf-V08-app_restart-n2-b6,V08,app_restart,2,completed,2,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V08-app_restart-n2-b7,V08,app_restart,2,completed,2,True,1,1,0,0,0,1,0,out_of_model(followup_without_response) 1
+lf-V08-app_restart-n2-b8,V08,app_restart,2,completed,2,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V08-app_restart-n2-b9,V08,app_restart,2,completed,2,True,1,1,0,0,0,1,0,missing_result 1
+lf-V08-app_restart-n4-b1,V08,app_restart,4,completed,4,True,8,8,0,0,0,8,0,out_of_model(followup_without_response) 8
+lf-V08-app_restart-n4-b10,V08,app_restart,4,completed,4,True,4,4,0,0,0,4,0,missing_result 4
+lf-V08-app_restart-n4-b2,V08,app_restart,4,completed,4,True,4,4,0,0,0,4,0,out_of_model(followup_without_response) 4
+lf-V08-app_restart-n4-b3,V08,app_restart,4,completed,4,True,2,2,0,0,0,2,0,missing_result 2
+lf-V08-app_restart-n4-b4,V08,app_restart,4,completed,4,True,4,4,0,0,0,4,0,out_of_model(followup_without_response) 4
+lf-V08-app_restart-n4-b5,V08,app_restart,4,completed,4,True,9,9,0,0,0,9,0,missing_result 9
+lf-V08-app_restart-n4-b6,V08,app_restart,4,completed,4,True,4,4,0,0,0,4,0,out_of_model(followup_without_response) 4
+lf-V08-app_restart-n4-b7,V08,app_restart,4,completed,4,True,2,2,0,0,0,2,0,out_of_model(followup_without_response) 2
+lf-V08-app_restart-n4-b8,V08,app_restart,4,completed,4,True,4,4,0,0,0,4,0,out_of_model(followup_without_response) 4
+lf-V08-app_restart-n4-b9,V08,app_restart,4,completed,4,True,8,8,0,0,0,8,0,out_of_model(missing_followup) 8
+lf-V08-capture_restart_B-n2-b1,V08,capture_restart_B,2,completed,2,True,2,2,0,0,0,2,0,out_of_model(missing_followup) 2
+lf-V08-capture_restart_B-n2-b10,V08,capture_restart_B,2,completed,0,True,6,6,0,6,0,0,0,
+lf-V08-capture_restart_B-n2-b2,V08,capture_restart_B,2,completed,2,True,0,0,0,0,0,0,0,
+lf-V08-capture_restart_B-n2-b3,V08,capture_restart_B,2,completed,2,True,4,4,0,0,0,4,0,out_of_model(missing_followup) 4
+lf-V08-capture_restart_B-n2-b4,V08,capture_restart_B,2,completed,0,True,6,6,0,6,0,0,0,
+lf-V08-capture_restart_B-n2-b5,V08,capture_restart_B,2,completed,0,True,7,7,0,3,0,4,0,multiple 4
+lf-V08-capture_restart_B-n2-b6,V08,capture_restart_B,2,completed,0,True,6,6,0,6,0,0,0,
+lf-V08-capture_restart_B-n2-b7,V08,capture_restart_B,2,completed,2,True,2,2,0,0,0,2,0,out_of_model(missing_followup) 2
+lf-V08-capture_restart_B-n2-b8,V08,capture_restart_B,2,completed,0,True,6,6,0,6,0,0,0,
+lf-V08-capture_restart_B-n2-b9,V08,capture_restart_B,2,completed,2,True,2,2,0,0,0,2,0,out_of_model(missing_followup) 2
+lf-V08-capture_restart_B-n4-b1,V08,capture_restart_B,4,completed,1,True,11,11,0,0,0,11,0,out_of_model(missing_followup) 11
+lf-V08-capture_restart_B-n4-b10,V08,capture_restart_B,4,completed,0,True,10,10,0,6,0,4,0,multiple 4
+lf-V08-capture_restart_B-n4-b2,V08,capture_restart_B,4,completed,4,True,0,0,0,0,0,0,0,
+lf-V08-capture_restart_B-n4-b3,V08,capture_restart_B,4,completed,4,True,0,0,0,0,0,0,0,
+lf-V08-capture_restart_B-n4-b4,V08,capture_restart_B,4,completed,0,True,12,12,0,8,0,4,0,multiple 4
+lf-V08-capture_restart_B-n4-b5,V08,capture_restart_B,4,completed,4,True,2,2,0,0,0,2,0,out_of_model(missing_followup) 2
+lf-V08-capture_restart_B-n4-b6,V08,capture_restart_B,4,completed,4,True,0,0,0,0,0,0,0,
+lf-V08-capture_restart_B-n4-b7,V08,capture_restart_B,4,completed,0,True,15,15,0,15,0,0,0,
+lf-V08-capture_restart_B-n4-b8,V08,capture_restart_B,4,completed,0,True,13,13,0,11,0,2,0,multiple 2
+lf-V08-capture_restart_B-n4-b9,V08,capture_restart_B,4,completed,0,True,16,16,0,6,0,10,0,multiple 10
+lf-V08-mcp_restart-n2-b1,V08,mcp_restart,2,completed,0,True,6,6,0,6,0,0,0,
+lf-V08-mcp_restart-n2-b10,V08,mcp_restart,2,completed,0,True,4,4,0,4,0,0,0,
+lf-V08-mcp_restart-n2-b2,V08,mcp_restart,2,completed,0,True,6,6,0,6,0,0,0,
+lf-V08-mcp_restart-n2-b3,V08,mcp_restart,2,completed,0,True,8,8,0,8,0,0,0,
+lf-V08-mcp_restart-n2-b4,V08,mcp_restart,2,completed,0,True,4,4,0,4,0,0,0,
+lf-V08-mcp_restart-n2-b5,V08,mcp_restart,2,completed,2,True,3,3,0,0,0,3,0,missing_result 3
+lf-V08-mcp_restart-n2-b6,V08,mcp_restart,2,completed,0,True,6,6,0,6,0,0,0,
+lf-V08-mcp_restart-n2-b7,V08,mcp_restart,2,completed,1,True,5,5,0,0,0,5,0,missing_result 5
+lf-V08-mcp_restart-n2-b8,V08,mcp_restart,2,completed,0,True,4,4,0,4,0,0,0,
+lf-V08-mcp_restart-n2-b9,V08,mcp_restart,2,completed,0,True,8,8,0,8,0,0,0,
+lf-V08-mcp_restart-n4-b1,V08,mcp_restart,4,completed,2,True,10,10,0,0,0,10,0,missing_result 10
+lf-V08-mcp_restart-n4-b10,V08,mcp_restart,4,completed,0,True,12,12,0,8,0,4,0,multiple 4
+lf-V08-mcp_restart-n4-b2,V08,mcp_restart,4,completed,4,True,4,4,0,0,0,4,0,missing_result 4
+lf-V08-mcp_restart-n4-b3,V08,mcp_restart,4,completed,0,True,16,16,0,8,0,8,0,multiple 8
+lf-V08-mcp_restart-n4-b4,V08,mcp_restart,4,completed,0,True,11,11,0,9,0,2,0,multiple 2
+lf-V08-mcp_restart-n4-b5,V08,mcp_restart,4,completed,4,True,3,3,0,0,0,3,0,missing_result 3
+lf-V08-mcp_restart-n4-b6,V08,mcp_restart,4,completed,4,True,4,4,0,0,0,4,0,missing_result 4
+lf-V08-mcp_restart-n4-b7,V08,mcp_restart,4,completed,0,True,15,15,0,12,0,3,0,multiple 3
+lf-V08-mcp_restart-n4-b8,V08,mcp_restart,4,completed,0,True,14,14,0,14,0,0,0,
+lf-V08-mcp_restart-n4-b9,V08,mcp_restart,4,completed,1,True,13,13,0,0,0,13,0,missing_result 13
+lf-V08-model_restart-n2-b1,V08,model_restart,2,completed,0,True,8,8,0,0,0,8,0,out_of_model(several_followups) 8
+lf-V08-model_restart-n2-b10,V08,model_restart,2,completed,0,True,4,4,0,0,0,4,0,out_of_model(several_followups) 4
+lf-V08-model_restart-n2-b2,V08,model_restart,2,completed,0,True,6,6,0,6,0,0,0,
+lf-V08-model_restart-n2-b3,V08,model_restart,2,completed,0,True,8,8,0,6,0,2,0,multiple 2
+lf-V08-model_restart-n2-b4,V08,model_restart,2,completed,0,True,6,6,0,0,0,6,0,out_of_model(several_followups) 6
+lf-V08-model_restart-n2-b5,V08,model_restart,2,completed,0,True,8,8,0,8,0,0,0,
+lf-V08-model_restart-n2-b6,V08,model_restart,2,completed,0,True,6,6,0,0,0,6,0,out_of_model(several_followups) 6
+lf-V08-model_restart-n2-b7,V08,model_restart,2,completed,0,True,8,8,0,0,0,8,0,out_of_model(several_followups) 8
+lf-V08-model_restart-n2-b8,V08,model_restart,2,completed,0,True,6,6,0,0,0,6,0,out_of_model(several_followups) 6
+lf-V08-model_restart-n2-b9,V08,model_restart,2,completed,0,True,8,8,0,0,0,8,0,out_of_model(several_followups) 8
+lf-V08-model_restart-n4-b1,V08,model_restart,4,completed,0,True,15,15,0,0,0,15,0,out_of_model(several_followups) 15
+lf-V08-model_restart-n4-b10,V08,model_restart,4,completed,0,True,12,12,0,0,0,12,0,out_of_model(several_followups) 12
+lf-V08-model_restart-n4-b2,V08,model_restart,4,completed,0,True,12,12,0,0,0,12,0,out_of_model(several_followups) 12
+lf-V08-model_restart-n4-b3,V08,model_restart,4,completed,0,True,17,17,0,0,0,17,0,out_of_model(several_followups) 17
+lf-V08-model_restart-n4-b4,V08,model_restart,4,completed,0,True,12,12,0,0,0,12,0,out_of_model(several_followups) 12
+lf-V08-model_restart-n4-b5,V08,model_restart,4,completed,0,True,13,13,0,0,0,13,0,out_of_model(several_followups) 13
+lf-V08-model_restart-n4-b6,V08,model_restart,4,completed,0,True,11,11,0,0,0,11,0,out_of_model(several_followups) 11
+lf-V08-model_restart-n4-b7,V08,model_restart,4,completed,0,True,16,16,0,0,0,16,0,out_of_model(several_followups) 16
+lf-V08-model_restart-n4-b8,V08,model_restart,4,completed,0,True,13,13,0,0,0,13,0,out_of_model(several_followups) 13
+lf-V08-model_restart-n4-b9,V08,model_restart,4,completed,0,True,12,12,0,0,0,12,0,out_of_model(several_followups) 12
+lf-V08-none-n2-b1,V08,none,2,completed,0,True,8,8,0,8,0,0,0,
+lf-V08-none-n2-b2,V08,none,2,completed,0,True,6,6,0,6,0,0,0,
+lf-V08-none-n2-b3,V08,none,2,completed,0,True,8,8,0,8,0,0,0,
+lf-V08-none-n2-b4,V08,none,2,completed,0,True,6,6,0,6,0,0,0,
+lf-V08-none-n2-b5,V08,none,2,completed,0,True,8,8,0,8,0,0,0,
+lf-V08-none-n4-b1,V08,none,4,completed,0,True,17,17,0,13,0,4,0,multiple 4
+lf-V08-none-n4-b2,V08,none,4,completed,0,True,10,10,0,6,0,4,0,multiple 4
+lf-V08-none-n4-b3,V08,none,4,completed,0,True,16,16,0,16,0,0,0,
+lf-V08-none-n4-b4,V08,none,4,completed,0,True,12,12,0,10,0,2,0,multiple 2
+lf-V08-none-n4-b5,V08,none,4,completed,0,True,14,14,0,10,0,4,0,multiple 4

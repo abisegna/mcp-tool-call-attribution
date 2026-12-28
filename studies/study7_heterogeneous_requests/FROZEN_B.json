@@ -1,0 +1,9 @@
+{
+ "arm": "B",
+ "frozen_utc": "2026-12-28T14:04:26Z",
+ "local_commit_before_freeze": "9a18191344aabcc6b175684db2a9a5424eaab3c3",
+ "files": 19,
+ "manifest_sha256": "ff46e039d8f1f75c1f32aa01c87093d285845d19ae613fe9089a9e27f88e8780",
+ "batch_manifest_sha256": "b728a7d146dc165e2be77647e0299642f69ce036c791914d8294911c97cee678",
+ "public_preregistration": false
+}

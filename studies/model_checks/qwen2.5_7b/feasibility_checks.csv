@@ -1,0 +1,7 @@
+check,app,steps,requests,client_errors,calls_captured,calls_with_strong_reference,requests_completing_expected_sequence,replies_with_proposals,replies_with_several_proposals,multi_complete,multi_partial,multi_none,multi_several_followups,patterns
+SMOKERS-V06-s2,V06,2,2,0,4,4,2,4,0,0,0,0,0,MTrMTrM
+SMOKERS-V06-s3,V06,3,2,0,6,6,2,6,0,0,0,0,0,MTrMTrMTrM
+SMOKERS-V07-s2,V07,2,2,0,4,4,2,4,0,0,0,0,0,MTrMTrM
+SMOKERS-V07-s3,V07,3,2,0,6,6,0,2,2,2,0,0,0,MTTTrrrM
+SMOKERS-V08-s2,V08,2,2,0,4,4,2,4,0,0,0,0,0,MTrMTrM
+SMOKERS-V08-s3,V08,3,2,0,6,6,2,6,0,0,0,0,0,MTrMTrMTrM

@@ -1,0 +1,4 @@
+model,checks,captured,proposing_replies,grouped_replies
+granite-4.0-h-tiny,6,30,30,0
+mistral-7b-instruct-v0.3,6,0,0,0
+qwen2.5_7b,6,30,26,2

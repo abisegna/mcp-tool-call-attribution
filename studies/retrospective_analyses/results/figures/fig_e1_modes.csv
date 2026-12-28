@@ -1,0 +1,13 @@
+dataset,mode,unique_origin_pct,N
+study3_main,window,0.2,582
+study3_main,no_grouping,39.0,582
+study3_main,no_reply,81.3,582
+study3_main,full,90.0,582
+study4_dev,window,0.2,468
+study4_dev,no_grouping,33.5,468
+study4_dev,no_reply,56.4,468
+study4_dev,full,61.8,468
+study6,window,0.6,469
+study6,no_grouping,36.0,469
+study6,no_reply,79.7,469
+study6,full,79.7,469

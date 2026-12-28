@@ -1,0 +1,17 @@
+id,claim,source,status_of_analysis,verdict
+A1,Qwen2.5-7B not admitted: grouped reply with complete return in 1 of 3 applications,../model_checks/qwen2.5_7b/feasibility_checks.csv,frozen plan,stands
+A2,Gain of strict over sequential with a second model,-,-,untested
+B1,"Arm B: 36 batches, 108 requests, 277 calls, 273 strongly referenced",B/results/calls.csv,frozen,stands
+B2,"Strict 206 of 273 correct (75.5%), 0 wrong, 29 deciding batches",B/results/profile_methods.csv,frozen,stands
+B3,"Sequential 140 of 273 (51.3%), 0 wrong",B/results/profile_methods.csv,frozen,stands
+B4,"Strict minus sequential +24.2 points; H1 +8.0, H2 +30.5, H3 +33.3",B/results/profile_gain.csv,"frozen, descriptive",stands
+B5,Window+arguments as frozen: 0 decisions (three-digit pattern),B/results/profile_methods.csv,frozen,stands
+B6,"Window+arguments adapted: 71 of 273 (26.0%), 0 wrong; H3 0",B/results/profile_methods.csv,"declared deviation, pre-data",stands
+B7,"Collisions: H1 0/36, 0/35, 11/13; H2 0/36, 32/38, 11/15; H3 35/36, 26/36, 12/16",B/results/collisions.csv,frozen script,stands
+B8,"Requests: expected sequence 68 of 108; all calls correct by strict 81, by sequential 57",B/results/profile_tasks.csv,frozen,stands
+B9,Ranking on 4 ambiguous: forced 4 correct 0 wrong; threshold 4 abstentions,B/results/profile_gain.csv,frozen,stands
+B10,Batch bound 9.8% with 29 deciding batches and 0 wrong,RESULTS.md,post hoc,stands
+C1,"Fault study: 234 batches with scored calls, bound 1.3%",../study8_restarts/recount/c1_fault_bounds.csv,protocol quantity,stands
+C2,"Fault study: 27 batches with a decision (26 Flowise), bound 10.5%",../study8_restarts/recount/c1_fault_bounds.csv,"post hoc, conditional",stands
+C3,Study 6: C and B on one system clock; no independent offset measure,../study8_restarts/recount/c2_clock.md,documentation,stands
+X1,Effect of heterogeneity isolated causally versus Study 6,-,-,not supported (unpaired)

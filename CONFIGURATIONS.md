@@ -1,7 +1,6 @@
 # Experimental configurations
 
-One place for the seeds, versions and freeze fingerprints of the six studies. Each value is taken from the file
-named in the last column; the frozen files remain the reference.
+Seeds and configurations for the eight studies and the model checks. The protocol and executed manifest take precedence over comments in the generator. See the final table for Studies 7 and 8.
 
 ## Common setup
 
@@ -48,6 +47,7 @@ Protocols were fixed before each collection; they were not publicly preregistere
 | 6 | 2026-12-27 12:05 | `56f6b9878bc4c7ba` | `studies/study6_validation/FROZEN14_manifest.txt` | `sha256sum` of the file |
 | Tracing on Study 6, one pool per application | 2026-12-27 13:26 | `6805467ee1aff9c4` | `studies/study6_tracing_pooled/FROZEN15_manifest.txt` | `sha256sum` of the file |
 | Tracing on Study 6, by machine | 2026-12-27 13:40 | `bb6a9d3989b829cd` | `studies/study6_tracing_by_machine/FROZEN15_1_manifest.txt` | `sha256sum` of the file |
+| 7 | 2026-12-28 14:04 | `ff46e039d8f1f75c` | `studies/study7_heterogeneous_requests/FROZEN_B_manifest.txt` | original file list in FROZEN_B.json |
 
 Each manifest lists the frozen files with their own hashes. Files that are not published (captures, private maps,
 collection harness) appear in the manifests but not in this repository.
@@ -62,3 +62,20 @@ collection harness) appear in the manifests but not in this repository.
 | 4 | 60 | 180 | 2 or 4 | shared | two or three dependent steps |
 | 5 | paired control and adaptive batches | - | - | - | a participant reacting to another user's traffic |
 | 6 | 60 | 180 | 2 or 4 | shared | two or three dependent steps; two machines per application, blocks 1-3 and 4-5 |
+| 7 | 36 | 108 | 2 or 4 | shared | three profiles varying products, suppliers and wording |
+| 8 | 240 fault + 30 control | 810 | 2 or 4 | shared | four interventions and controls, excluding the 30-batch pilot |
+
+## Studies 7 and 8 and model checks
+
+Weight fingerprints below refer to GGUF files. The model checks describe screening unless the row explicitly identifies a subsequent descriptive run. Model seeds follow the executed manifests.
+
+| Sample | Model | Quantisation | Weight SHA-256 | Seeds | Synthetic records and source |
+|---|---|---|---|---|---|
+| 7 | Qwen2.5-3B-Instruct | Q4_K_M | `48f4925de3417c3e259c5b460024ec9907458c52c9a7aab81269a4befd473e5e` | manifest 27102, profiles 829, 839, 853, bootstrap 27191 | 84 distinct records, non-contiguous EXP-2101 to EXP-2328, [catalogue](studies/study7_heterogeneous_requests/B/catalogue_B.csv) |
+| 8 | Qwen2.5-3B-Instruct | Q4_K_M | `48f4925de3417c3e259c5b460024ec9907458c52c9a7aab81269a4befd473e5e` | manifest 18002, blocks 701, 709, 719, 727, 733, 739, 743, 751, 757, 761, bootstrap 18091 | 90 records per application, 175 distinct across applications, [manifest](studies/study8_restarts/manifest_live.csv) |
+| Screening | Granite 4.0 H Tiny | Q4_K_M | `9811e90b0eecf2b194aafad5bb386279f338a45412a9e6f86b718cca6626c495` | 983 | EXP-1240 to EXP-1245, [checks](studies/model_checks/granite_mistral7b/feasibility_checks.csv) |
+| Screening | Mistral 7B Instruct v0.3 | Q4_K_M | `8e82de1e92aa0014bc506f8b6bd41a9f8960a45c99b854829ec3c7f14a25d3c0` | 977 | EXP-1220 to EXP-1225, [checks](studies/model_checks/granite_mistral7b/feasibility_checks.csv) |
+| Screening and descriptive run | Mistral Nemo Instruct 2407 (12B) | Q4_K_M | `3fd3b27ec12a4e53bc76df42eefadfdcda5ee278b1ce06882f2cfa37672aa5cc` | screening 971, manifest 16002, blocks 601, 607, 613, 617, 619, bootstrap 16091 | screening EXP-968 to EXP-973, descriptive EXP-1060 to EXP-1099 and EXP-1193 to EXP-1212, [protocol](studies/model_checks/mistral_nemo/protocol.md) |
+| Screening | Qwen2.5-7B-Instruct | Q4_K_M | `7848e617403f9c800ec80c974126803ec949388869dcd3d6ff6e886de0576b9b` | 857 | EXP-2091 to EXP-2096, [checks](studies/model_checks/qwen2.5_7b/manifest_A_smoke.csv) |
+
+For the original Qwen2.5-3B file digest see [versions](studies/study2_single_call/versions.md). Study 8 has a [confirmatory protocol](studies/study8_restarts/protocol_confirmatory.md) and executed manifest. Its public release checksums do not timestamp the original collection.

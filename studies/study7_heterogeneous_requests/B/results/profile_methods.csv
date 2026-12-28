@@ -1,0 +1,201 @@
+scope,method,batches,calls_total,calls_strong,calls_weak_or_none,correct,wrong,other,coverage_pct,correct_pct,risk_pct,batches_with_decision,batches_with_wrong
+all,window_args_frozen,36,277,273,4,0,0,abstain:273,0.0,0.0,undefined,0,0
+all,window_args_adapted,36,277,273,4,71,0,abstain:161 ambiguous:41,26.0,26.0,0.0,24,0
+all,single_call,36,277,273,4,0,0,inapplicable:247 missing:26,0.0,0.0,undefined,0,0
+all,sequential,36,277,273,4,140,0,ambiguous:4 inapplicable:103 missing:26,51.3,51.3,0.0,21,0
+all,strict,36,277,273,4,206,0,ambiguous:4 inapplicable:37 missing:26,75.5,75.5,0.0,29,0
+all,echo,36,277,273,4,241,0,ambiguous:6 missing:26,88.3,88.3,0.0,34,0
+all,rank_strict_forced,36,277,273,4,210,0,inapplicable:37 missing:26,76.9,76.9,0.0,29,0
+all,rank_strict_threshold,36,277,273,4,206,0,inapplicable:37 missing:26 threshold_abstention:4,75.5,75.5,0.0,29,0
+H1,window_args_frozen,12,90,88,2,0,0,abstain:88,0.0,0.0,undefined,0,0
+H1,window_args_adapted,12,90,88,2,35,0,abstain:53,39.8,39.8,0.0,12,0
+H1,single_call,12,90,88,2,0,0,inapplicable:75 missing:13,0.0,0.0,undefined,0,0
+H1,sequential,12,90,88,2,62,0,ambiguous:2 inapplicable:11 missing:13,70.5,70.5,0.0,9,0
+H1,strict,12,90,88,2,69,0,ambiguous:2 inapplicable:4 missing:13,78.4,78.4,0.0,10,0
+H1,echo,12,90,88,2,73,0,ambiguous:2 missing:13,83.0,83.0,0.0,11,0
+H1,rank_strict_forced,12,90,88,2,71,0,inapplicable:4 missing:13,80.7,80.7,0.0,10,0
+H1,rank_strict_threshold,12,90,88,2,69,0,inapplicable:4 missing:13 threshold_abstention:2,78.4,78.4,0.0,10,0
+H2,window_args_frozen,12,95,95,0,0,0,abstain:95,0.0,0.0,undefined,0,0
+H2,window_args_adapted,12,95,95,0,36,0,abstain:59,37.9,37.9,0.0,12,0
+H2,single_call,12,95,95,0,0,0,inapplicable:95,0.0,0.0,undefined,0,0
+H2,sequential,12,95,95,0,51,0,inapplicable:44,53.7,53.7,0.0,7,0
+H2,strict,12,95,95,0,80,0,inapplicable:15,84.2,84.2,0.0,10,0
+H2,echo,12,95,95,0,93,0,ambiguous:2,97.9,97.9,0.0,12,0
+H2,rank_strict_forced,12,95,95,0,80,0,inapplicable:15,84.2,84.2,0.0,10,0
+H2,rank_strict_threshold,12,95,95,0,80,0,inapplicable:15,84.2,84.2,0.0,10,0
+H3,window_args_frozen,12,92,90,2,0,0,abstain:90,0.0,0.0,undefined,0,0
+H3,window_args_adapted,12,92,90,2,0,0,abstain:49 ambiguous:41,0.0,0.0,undefined,0,0
+H3,single_call,12,92,90,2,0,0,inapplicable:77 missing:13,0.0,0.0,undefined,0,0
+H3,sequential,12,92,90,2,27,0,ambiguous:2 inapplicable:48 missing:13,30.0,30.0,0.0,5,0
+H3,strict,12,92,90,2,57,0,ambiguous:2 inapplicable:18 missing:13,63.3,63.3,0.0,9,0
+H3,echo,12,92,90,2,75,0,ambiguous:2 missing:13,83.3,83.3,0.0,11,0
+H3,rank_strict_forced,12,92,90,2,59,0,inapplicable:18 missing:13,65.6,65.6,0.0,9,0
+H3,rank_strict_threshold,12,92,90,2,57,0,inapplicable:18 missing:13 threshold_abstention:2,63.3,63.3,0.0,9,0
+"H1,V06",window_args_frozen,4,30,30,0,0,0,abstain:30,0.0,0.0,undefined,0,0
+"H1,V06",window_args_adapted,4,30,30,0,12,0,abstain:18,40.0,40.0,0.0,4,0
+"H1,V06",single_call,4,30,30,0,0,0,inapplicable:30,0.0,0.0,undefined,0,0
+"H1,V06",sequential,4,30,30,0,24,0,ambiguous:2 inapplicable:4,80.0,80.0,0.0,3,0
+"H1,V06",strict,4,30,30,0,24,0,ambiguous:2 inapplicable:4,80.0,80.0,0.0,3,0
+"H1,V06",echo,4,30,30,0,28,0,ambiguous:2,93.3,93.3,0.0,4,0
+"H1,V06",rank_strict_forced,4,30,30,0,26,0,inapplicable:4,86.7,86.7,0.0,3,0
+"H1,V06",rank_strict_threshold,4,30,30,0,24,0,inapplicable:4 threshold_abstention:2,80.0,80.0,0.0,3,0
+"H1,V07",window_args_frozen,4,33,31,2,0,0,abstain:31,0.0,0.0,undefined,0,0
+"H1,V07",window_args_adapted,4,33,31,2,11,0,abstain:20,35.5,35.5,0.0,4,0
+"H1,V07",single_call,4,33,31,2,0,0,inapplicable:18 missing:13,0.0,0.0,undefined,0,0
+"H1,V07",sequential,4,33,31,2,11,0,inapplicable:7 missing:13,35.5,35.5,0.0,2,0
+"H1,V07",strict,4,33,31,2,18,0,missing:13,58.1,58.1,0.0,3,0
+"H1,V07",echo,4,33,31,2,18,0,missing:13,58.1,58.1,0.0,3,0
+"H1,V07",rank_strict_forced,4,33,31,2,18,0,missing:13,58.1,58.1,0.0,3,0
+"H1,V07",rank_strict_threshold,4,33,31,2,18,0,missing:13,58.1,58.1,0.0,3,0
+"H1,V08",window_args_frozen,4,27,27,0,0,0,abstain:27,0.0,0.0,undefined,0,0
+"H1,V08",window_args_adapted,4,27,27,0,12,0,abstain:15,44.4,44.4,0.0,4,0
+"H1,V08",single_call,4,27,27,0,0,0,inapplicable:27,0.0,0.0,undefined,0,0
+"H1,V08",sequential,4,27,27,0,27,0,,100.0,100.0,0.0,4,0
+"H1,V08",strict,4,27,27,0,27,0,,100.0,100.0,0.0,4,0
+"H1,V08",echo,4,27,27,0,27,0,,100.0,100.0,0.0,4,0
+"H1,V08",rank_strict_forced,4,27,27,0,27,0,,100.0,100.0,0.0,4,0
+"H1,V08",rank_strict_threshold,4,27,27,0,27,0,,100.0,100.0,0.0,4,0
+"H2,V06",window_args_frozen,4,32,32,0,0,0,abstain:32,0.0,0.0,undefined,0,0
+"H2,V06",window_args_adapted,4,32,32,0,12,0,abstain:20,37.5,37.5,0.0,4,0
+"H2,V06",single_call,4,32,32,0,0,0,inapplicable:32,0.0,0.0,undefined,0,0
+"H2,V06",sequential,4,32,32,0,17,0,inapplicable:15,53.1,53.1,0.0,2,0
+"H2,V06",strict,4,32,32,0,17,0,inapplicable:15,53.1,53.1,0.0,2,0
+"H2,V06",echo,4,32,32,0,30,0,ambiguous:2,93.8,93.8,0.0,4,0
+"H2,V06",rank_strict_forced,4,32,32,0,17,0,inapplicable:15,53.1,53.1,0.0,2,0
+"H2,V06",rank_strict_threshold,4,32,32,0,17,0,inapplicable:15,53.1,53.1,0.0,2,0
+"H2,V07",window_args_frozen,4,30,30,0,0,0,abstain:30,0.0,0.0,undefined,0,0
+"H2,V07",window_args_adapted,4,30,30,0,12,0,abstain:18,40.0,40.0,0.0,4,0
+"H2,V07",single_call,4,30,30,0,0,0,inapplicable:30,0.0,0.0,undefined,0,0
+"H2,V07",sequential,4,30,30,0,30,0,,100.0,100.0,0.0,4,0
+"H2,V07",strict,4,30,30,0,30,0,,100.0,100.0,0.0,4,0
+"H2,V07",echo,4,30,30,0,30,0,,100.0,100.0,0.0,4,0
+"H2,V07",rank_strict_forced,4,30,30,0,30,0,,100.0,100.0,0.0,4,0
+"H2,V07",rank_strict_threshold,4,30,30,0,30,0,,100.0,100.0,0.0,4,0
+"H2,V08",window_args_frozen,4,33,33,0,0,0,abstain:33,0.0,0.0,undefined,0,0
+"H2,V08",window_args_adapted,4,33,33,0,12,0,abstain:21,36.4,36.4,0.0,4,0
+"H2,V08",single_call,4,33,33,0,0,0,inapplicable:33,0.0,0.0,undefined,0,0
+"H2,V08",sequential,4,33,33,0,4,0,inapplicable:29,12.1,12.1,0.0,1,0
+"H2,V08",strict,4,33,33,0,33,0,,100.0,100.0,0.0,4,0
+"H2,V08",echo,4,33,33,0,33,0,,100.0,100.0,0.0,4,0
+"H2,V08",rank_strict_forced,4,33,33,0,33,0,,100.0,100.0,0.0,4,0
+"H2,V08",rank_strict_threshold,4,33,33,0,33,0,,100.0,100.0,0.0,4,0
+"H3,V06",window_args_frozen,4,29,29,0,0,0,abstain:29,0.0,0.0,undefined,0,0
+"H3,V06",window_args_adapted,4,29,29,0,0,0,abstain:16 ambiguous:13,0.0,0.0,undefined,0,0
+"H3,V06",single_call,4,29,29,0,0,0,inapplicable:29,0.0,0.0,undefined,0,0
+"H3,V06",sequential,4,29,29,0,9,0,ambiguous:2 inapplicable:18,31.0,31.0,0.0,2,0
+"H3,V06",strict,4,29,29,0,9,0,ambiguous:2 inapplicable:18,31.0,31.0,0.0,2,0
+"H3,V06",echo,4,29,29,0,27,0,ambiguous:2,93.1,93.1,0.0,4,0
+"H3,V06",rank_strict_forced,4,29,29,0,11,0,inapplicable:18,37.9,37.9,0.0,2,0
+"H3,V06",rank_strict_threshold,4,29,29,0,9,0,inapplicable:18 threshold_abstention:2,31.0,31.0,0.0,2,0
+"H3,V07",window_args_frozen,4,33,31,2,0,0,abstain:31,0.0,0.0,undefined,0,0
+"H3,V07",window_args_adapted,4,33,31,2,0,0,abstain:18 ambiguous:13,0.0,0.0,undefined,0,0
+"H3,V07",single_call,4,33,31,2,0,0,inapplicable:18 missing:13,0.0,0.0,undefined,0,0
+"H3,V07",sequential,4,33,31,2,18,0,missing:13,58.1,58.1,0.0,3,0
+"H3,V07",strict,4,33,31,2,18,0,missing:13,58.1,58.1,0.0,3,0
+"H3,V07",echo,4,33,31,2,18,0,missing:13,58.1,58.1,0.0,3,0
+"H3,V07",rank_strict_forced,4,33,31,2,18,0,missing:13,58.1,58.1,0.0,3,0
+"H3,V07",rank_strict_threshold,4,33,31,2,18,0,missing:13,58.1,58.1,0.0,3,0
+"H3,V08",window_args_frozen,4,30,30,0,0,0,abstain:30,0.0,0.0,undefined,0,0
+"H3,V08",window_args_adapted,4,30,30,0,0,0,abstain:15 ambiguous:15,0.0,0.0,undefined,0,0
+"H3,V08",single_call,4,30,30,0,0,0,inapplicable:30,0.0,0.0,undefined,0,0
+"H3,V08",sequential,4,30,30,0,0,0,inapplicable:30,0.0,0.0,undefined,0,0
+"H3,V08",strict,4,30,30,0,30,0,,100.0,100.0,0.0,4,0
+"H3,V08",echo,4,30,30,0,30,0,,100.0,100.0,0.0,4,0
+"H3,V08",rank_strict_forced,4,30,30,0,30,0,,100.0,100.0,0.0,4,0
+"H3,V08",rank_strict_threshold,4,30,30,0,30,0,,100.0,100.0,0.0,4,0
+"H1,steps=2",window_args_frozen,6,36,35,1,0,0,abstain:35,0.0,0.0,undefined,0,0
+"H1,steps=2",window_args_adapted,6,36,35,1,18,0,abstain:17,51.4,51.4,0.0,6,0
+"H1,steps=2",single_call,6,36,35,1,0,0,inapplicable:35,0.0,0.0,undefined,0,0
+"H1,steps=2",sequential,6,36,35,1,31,0,inapplicable:4,88.6,88.6,0.0,5,0
+"H1,steps=2",strict,6,36,35,1,31,0,inapplicable:4,88.6,88.6,0.0,5,0
+"H1,steps=2",echo,6,36,35,1,35,0,,100.0,100.0,0.0,6,0
+"H1,steps=2",rank_strict_forced,6,36,35,1,31,0,inapplicable:4,88.6,88.6,0.0,5,0
+"H1,steps=2",rank_strict_threshold,6,36,35,1,31,0,inapplicable:4,88.6,88.6,0.0,5,0
+"H1,steps=3",window_args_frozen,6,54,53,1,0,0,abstain:53,0.0,0.0,undefined,0,0
+"H1,steps=3",window_args_adapted,6,54,53,1,17,0,abstain:36,32.1,32.1,0.0,6,0
+"H1,steps=3",single_call,6,54,53,1,0,0,inapplicable:40 missing:13,0.0,0.0,undefined,0,0
+"H1,steps=3",sequential,6,54,53,1,31,0,ambiguous:2 inapplicable:7 missing:13,58.5,58.5,0.0,4,0
+"H1,steps=3",strict,6,54,53,1,38,0,ambiguous:2 missing:13,71.7,71.7,0.0,5,0
+"H1,steps=3",echo,6,54,53,1,38,0,ambiguous:2 missing:13,71.7,71.7,0.0,5,0
+"H1,steps=3",rank_strict_forced,6,54,53,1,40,0,missing:13,75.5,75.5,0.0,5,0
+"H1,steps=3",rank_strict_threshold,6,54,53,1,38,0,missing:13 threshold_abstention:2,71.7,71.7,0.0,5,0
+"H2,steps=2",window_args_frozen,6,36,36,0,0,0,abstain:36,0.0,0.0,undefined,0,0
+"H2,steps=2",window_args_adapted,6,36,36,0,18,0,abstain:18,50.0,50.0,0.0,6,0
+"H2,steps=2",single_call,6,36,36,0,0,0,inapplicable:36,0.0,0.0,undefined,0,0
+"H2,steps=2",sequential,6,36,36,0,20,0,inapplicable:16,55.6,55.6,0.0,4,0
+"H2,steps=2",strict,6,36,36,0,28,0,inapplicable:8,77.8,77.8,0.0,5,0
+"H2,steps=2",echo,6,36,36,0,34,0,ambiguous:2,94.4,94.4,0.0,6,0
+"H2,steps=2",rank_strict_forced,6,36,36,0,28,0,inapplicable:8,77.8,77.8,0.0,5,0
+"H2,steps=2",rank_strict_threshold,6,36,36,0,28,0,inapplicable:8,77.8,77.8,0.0,5,0
+"H2,steps=3",window_args_frozen,6,59,59,0,0,0,abstain:59,0.0,0.0,undefined,0,0
+"H2,steps=3",window_args_adapted,6,59,59,0,18,0,abstain:41,30.5,30.5,0.0,6,0
+"H2,steps=3",single_call,6,59,59,0,0,0,inapplicable:59,0.0,0.0,undefined,0,0
+"H2,steps=3",sequential,6,59,59,0,31,0,inapplicable:28,52.5,52.5,0.0,3,0
+"H2,steps=3",strict,6,59,59,0,52,0,inapplicable:7,88.1,88.1,0.0,5,0
+"H2,steps=3",echo,6,59,59,0,59,0,,100.0,100.0,0.0,6,0
+"H2,steps=3",rank_strict_forced,6,59,59,0,52,0,inapplicable:7,88.1,88.1,0.0,5,0
+"H2,steps=3",rank_strict_threshold,6,59,59,0,52,0,inapplicable:7,88.1,88.1,0.0,5,0
+"H3,steps=2",window_args_frozen,6,34,34,0,0,0,abstain:34,0.0,0.0,undefined,0,0
+"H3,steps=2",window_args_adapted,6,34,34,0,0,0,abstain:13 ambiguous:21,0.0,0.0,undefined,0,0
+"H3,steps=2",single_call,6,34,34,0,0,0,inapplicable:34,0.0,0.0,undefined,0,0
+"H3,steps=2",sequential,6,34,34,0,21,0,ambiguous:2 inapplicable:11,61.8,61.8,0.0,4,0
+"H3,steps=2",strict,6,34,34,0,32,0,ambiguous:2,94.1,94.1,0.0,6,0
+"H3,steps=2",echo,6,34,34,0,32,0,ambiguous:2,94.1,94.1,0.0,6,0
+"H3,steps=2",rank_strict_forced,6,34,34,0,34,0,,100.0,100.0,0.0,6,0
+"H3,steps=2",rank_strict_threshold,6,34,34,0,32,0,threshold_abstention:2,94.1,94.1,0.0,6,0
+"H3,steps=3",window_args_frozen,6,58,56,2,0,0,abstain:56,0.0,0.0,undefined,0,0
+"H3,steps=3",window_args_adapted,6,58,56,2,0,0,abstain:36 ambiguous:20,0.0,0.0,undefined,0,0
+"H3,steps=3",single_call,6,58,56,2,0,0,inapplicable:43 missing:13,0.0,0.0,undefined,0,0
+"H3,steps=3",sequential,6,58,56,2,6,0,inapplicable:37 missing:13,10.7,10.7,0.0,1,0
+"H3,steps=3",strict,6,58,56,2,25,0,inapplicable:18 missing:13,44.6,44.6,0.0,3,0
+"H3,steps=3",echo,6,58,56,2,43,0,missing:13,76.8,76.8,0.0,5,0
+"H3,steps=3",rank_strict_forced,6,58,56,2,25,0,inapplicable:18 missing:13,44.6,44.6,0.0,3,0
+"H3,steps=3",rank_strict_threshold,6,58,56,2,25,0,inapplicable:18 missing:13,44.6,44.6,0.0,3,0
+"H1,tasks=2",window_args_frozen,6,29,29,0,0,0,abstain:29,0.0,0.0,undefined,0,0
+"H1,tasks=2",window_args_adapted,6,29,29,0,12,0,abstain:17,41.4,41.4,0.0,6,0
+"H1,tasks=2",single_call,6,29,29,0,0,0,inapplicable:29,0.0,0.0,undefined,0,0
+"H1,tasks=2",sequential,6,29,29,0,18,0,inapplicable:11,62.1,62.1,0.0,4,0
+"H1,tasks=2",strict,6,29,29,0,25,0,inapplicable:4,86.2,86.2,0.0,5,0
+"H1,tasks=2",echo,6,29,29,0,29,0,,100.0,100.0,0.0,6,0
+"H1,tasks=2",rank_strict_forced,6,29,29,0,25,0,inapplicable:4,86.2,86.2,0.0,5,0
+"H1,tasks=2",rank_strict_threshold,6,29,29,0,25,0,inapplicable:4,86.2,86.2,0.0,5,0
+"H1,tasks=4",window_args_frozen,6,61,59,2,0,0,abstain:59,0.0,0.0,undefined,0,0
+"H1,tasks=4",window_args_adapted,6,61,59,2,23,0,abstain:36,39.0,39.0,0.0,6,0
+"H1,tasks=4",single_call,6,61,59,2,0,0,inapplicable:46 missing:13,0.0,0.0,undefined,0,0
+"H1,tasks=4",sequential,6,61,59,2,44,0,ambiguous:2 missing:13,74.6,74.6,0.0,5,0
+"H1,tasks=4",strict,6,61,59,2,44,0,ambiguous:2 missing:13,74.6,74.6,0.0,5,0
+"H1,tasks=4",echo,6,61,59,2,44,0,ambiguous:2 missing:13,74.6,74.6,0.0,5,0
+"H1,tasks=4",rank_strict_forced,6,61,59,2,46,0,missing:13,78.0,78.0,0.0,5,0
+"H1,tasks=4",rank_strict_threshold,6,61,59,2,44,0,missing:13 threshold_abstention:2,74.6,74.6,0.0,5,0
+"H2,tasks=2",window_args_frozen,6,33,33,0,0,0,abstain:33,0.0,0.0,undefined,0,0
+"H2,tasks=2",window_args_adapted,6,33,33,0,12,0,abstain:21,36.4,36.4,0.0,6,0
+"H2,tasks=2",single_call,6,33,33,0,0,0,inapplicable:33,0.0,0.0,undefined,0,0
+"H2,tasks=2",sequential,6,33,33,0,18,0,inapplicable:15,54.5,54.5,0.0,4,0
+"H2,tasks=2",strict,6,33,33,0,26,0,inapplicable:7,78.8,78.8,0.0,5,0
+"H2,tasks=2",echo,6,33,33,0,33,0,,100.0,100.0,0.0,6,0
+"H2,tasks=2",rank_strict_forced,6,33,33,0,26,0,inapplicable:7,78.8,78.8,0.0,5,0
+"H2,tasks=2",rank_strict_threshold,6,33,33,0,26,0,inapplicable:7,78.8,78.8,0.0,5,0
+"H2,tasks=4",window_args_frozen,6,62,62,0,0,0,abstain:62,0.0,0.0,undefined,0,0
+"H2,tasks=4",window_args_adapted,6,62,62,0,24,0,abstain:38,38.7,38.7,0.0,6,0
+"H2,tasks=4",single_call,6,62,62,0,0,0,inapplicable:62,0.0,0.0,undefined,0,0
+"H2,tasks=4",sequential,6,62,62,0,33,0,inapplicable:29,53.2,53.2,0.0,3,0
+"H2,tasks=4",strict,6,62,62,0,54,0,inapplicable:8,87.1,87.1,0.0,5,0
+"H2,tasks=4",echo,6,62,62,0,60,0,ambiguous:2,96.8,96.8,0.0,6,0
+"H2,tasks=4",rank_strict_forced,6,62,62,0,54,0,inapplicable:8,87.1,87.1,0.0,5,0
+"H2,tasks=4",rank_strict_threshold,6,62,62,0,54,0,inapplicable:8,87.1,87.1,0.0,5,0
+"H3,tasks=2",window_args_frozen,6,31,31,0,0,0,abstain:31,0.0,0.0,undefined,0,0
+"H3,tasks=2",window_args_adapted,6,31,31,0,0,0,abstain:18 ambiguous:13,0.0,0.0,undefined,0,0
+"H3,tasks=2",single_call,6,31,31,0,0,0,inapplicable:31,0.0,0.0,undefined,0,0
+"H3,tasks=2",sequential,6,31,31,0,14,0,inapplicable:17,45.2,45.2,0.0,3,0
+"H3,tasks=2",strict,6,31,31,0,24,0,inapplicable:7,77.4,77.4,0.0,5,0
+"H3,tasks=2",echo,6,31,31,0,31,0,,100.0,100.0,0.0,6,0
+"H3,tasks=2",rank_strict_forced,6,31,31,0,24,0,inapplicable:7,77.4,77.4,0.0,5,0
+"H3,tasks=2",rank_strict_threshold,6,31,31,0,24,0,inapplicable:7,77.4,77.4,0.0,5,0
+"H3,tasks=4",window_args_frozen,6,61,59,2,0,0,abstain:59,0.0,0.0,undefined,0,0
+"H3,tasks=4",window_args_adapted,6,61,59,2,0,0,abstain:31 ambiguous:28,0.0,0.0,undefined,0,0
+"H3,tasks=4",single_call,6,61,59,2,0,0,inapplicable:46 missing:13,0.0,0.0,undefined,0,0
+"H3,tasks=4",sequential,6,61,59,2,13,0,ambiguous:2 inapplicable:31 missing:13,22.0,22.0,0.0,2,0
+"H3,tasks=4",strict,6,61,59,2,33,0,ambiguous:2 inapplicable:11 missing:13,55.9,55.9,0.0,4,0
+"H3,tasks=4",echo,6,61,59,2,44,0,ambiguous:2 missing:13,74.6,74.6,0.0,5,0
+"H3,tasks=4",rank_strict_forced,6,61,59,2,35,0,inapplicable:11 missing:13,59.3,59.3,0.0,4,0
+"H3,tasks=4",rank_strict_threshold,6,61,59,2,33,0,inapplicable:11 missing:13 threshold_abstention:2,55.9,55.9,0.0,4,0
