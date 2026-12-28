@@ -21,10 +21,16 @@ It copies the tree into `.build/` under the working-folder ids of `layout.tsv`, 
 | studies/study7_heterogeneous_requests | synthetic catalogue properties, rule unit tests, three public prediction hashes and three profile tables from calls, tasks and saved window decisions |
 | studies/study8_restarts | confirmatory summary and bootstrap from batch counts, then bounds with both denominators |
 | studies/model_checks | screening totals from the check rows and consistency of descriptive Nemo aggregates |
+| studies/study9_qwen7b_followup | original and executed manifest checks, sealed predictions, rule tests, method counts and paired intervals from call scores, task totals, transitions, discordance, slot uniqueness, coverage and risk, and the three collection rows of model_app.csv |
+| studies/retrospective_analyses/timing_tolerance | sealed timing hashes, then sensitivity, overlap, per-application and mechanism tables from Study 6 call scores and sealed predictions |
 | studies/retrospective_analyses | graph and input-separation tests, agreement of decisions and candidate counts, per-run table from scored calls |
 | extensions | Appendix C aggregate consistency checks |
 
-For the four later folders `support/recount.py` verifies the published data files against their folder's `SHA256SUMS` before recounting. Regenerated tables are under `.build/<folder>/recounted/`. Logs are in `.build/<folder>.log`. The command prints ten OK lines on success. A hash check alone verifies file integrity. It cannot regenerate a table whose source was excluded. These include the collision observations, fault injection records, descriptive Nemo decisions and traffic perturbations. The pre-collection hashes describe the original experimental environment, including files outside this release.
+For the six later entries under studies/ `support/recount.py` verifies the published data files against their folder's `SHA256SUMS` before recounting. Regenerated tables are under `.build/<folder>/recounted/`. Logs are in `.build/<folder>.log`. The command prints twelve OK lines on success. A hash check alone verifies file integrity. It cannot regenerate a table whose source was excluded. These include the collision observations, fault injection records, descriptive Nemo decisions and traffic perturbations. The pre-collection hashes describe the original experimental environment, including files outside this release.
+
+The Study 9 recount uses the original stratified bootstrap with seed 27091 and 10,000 resamples. Screening rows, private turn audits and observations that require captured messages cannot be regenerated from these scores. The timing recount joins the opaque call keys already present in both public tables. Its gap measurements and example require the original client windows. The step verifies their hashes along with the software inventory. See [Study 9](studies/study9_qwen7b_followup/README.md) and [timing tolerance](studies/retrospective_analyses/timing_tolerance/README.md).
+
+The release omits the private hook verdicts and model-reply ownership fields from the Study 6 turn and echo tables. Their release checksums cover these reduced tables. No score or aggregate changed. Recomputing the original private tables would require the original observations.
 
 ## Studies 1 to 3
 

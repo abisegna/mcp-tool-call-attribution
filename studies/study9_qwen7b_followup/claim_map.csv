@@ -1,0 +1,14 @@
+id,claim,source,status_of_analysis,verdict
+A0,"Study 6 rebuilt offline before the protocol: 3,808 prediction rows and tables identical; 469 / 252 / 374 / 0 wrong",checks/study6_reconstruction.txt,verification,stands
+A1,"Arm A: 60 of 60 planned batches started and completed once; 180 requests; 444 calls captured, 439 strongly referenced, 5 weak, 0 none",model_app.csv; A/results,frozen,stands
+A2,"PRIMARY Qwen2.5-7B x Chat UI: strict 144 of 146 correct, sequential 24; difference +82.2 points (68.0-94.8); 0 wrong; 20 deciding batches","model_app.csv; A/results/paired.csv (app=V07, seed 27091)",frozen primary,stands
+A3,Chat UI: 48 of 91 replies with proposals contain several; 48 of 48 returned completely; calls of one reply sent overlapping,model_app.csv; A/results/tasks.csv,frozen,stands
+A4,"Chat UI: 12 of 60 requests complete the expected sequence (0 of 30 with three steps); 54 requests fully attributed by strict, 12 by sequential",model_app.csv,frozen,stands
+A5,"Control AnythingLLM: strict = sequential = 76 of 143; 17 multi-proposal replies, all partial returns; 8 requests failed (two four-request batches, connection closed after 600 s)",model_app.csv; A/results/batches.csv,frozen control,stands
+A6,"Control Flowise: strict 114, sequential 102 of 150; +8.0 points (0.0-18.7); 6 of 144 replies with several proposals, all complete",model_app.csv,frozen control,stands
+A7,"Descriptive total, 60 batches: strict 334, sequential 202 of 439; +30.1 points (24.0-36.1); 0 wrong; forced ranking 29 correct and 30 wrong on 59 ambiguous; threshold 59 abstentions",A/results,frozen descriptive,stands
+A8,"Flowise with Qwen2.5-7B emits one proposal per reply in 138 of 144 replies (10 of 10 in the screening); no reused identifier, no unreadable message",flowise_mechanism.csv,frozen script,stands
+B1,Llama 3.2 3B Instruct: 0 of 53 replies with several proposals; both pairs excluded at screening; no batch collected,../model_checks/llama3.2_3b_screening/screening_checks.csv,frozen criteria,stands
+B2,Gain of strict over sequential with a model of a family other than Qwen,-,-,untested
+T1,"Stated time units 70 / 31 / 54 s: AnythingLLM 71.2 s and Flowise 53.4 s are medians of the complete response (first content = completion); Chat UI first byte 0.1 s, first tool proposal 31.2 s",timing.csv,post hoc on Study 3 data,partly supported: wording 'first content' is inexact for Chat UI
+X1,Passing a screening is not a replication; the original admission criterion of replica_strict was not met and is not rewritten,protocol.md,-,stands

@@ -14,3 +14,5 @@ studies/study7_heterogeneous_requests	study7_heterogeneous_requests
 studies/study8_restarts	study8_restarts
 studies/model_checks	model_checks
 studies/retrospective_analyses	retrospective_analyses
+studies/study9_qwen7b_followup	study9_qwen7b_followup
+studies/retrospective_analyses/timing_tolerance	timing_tolerance

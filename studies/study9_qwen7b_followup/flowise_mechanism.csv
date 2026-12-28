@@ -1,0 +1,4 @@
+source,flowise_batches,replies_with_proposals,replies_one_proposal,replies_several_proposals,multi_complete,multi_partial,multi_none,multi_several_followups,proposals,tool_sends,calls_in_groups_with_reused_identifier,replies_not_finished_normally,unparsable_arguments,model_requests_rejected_http_4xx_5xx
+Qwen2.5-7B screening (replica_strict),2,10,10,0,0,0,0,0,10,10,0,0,0,0
+Qwen2.5-7B collection (Arm A),20,144,138,6,6,0,0,0,150,150,0,0,0,0
+Llama 3.2 3B screening (Arm B),2,18,18,0,0,0,0,0,18,16,0,0,0,0

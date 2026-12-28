@@ -1,0 +1,43 @@
+{
+ "applications": {
+  "AnythingLLM": "mintplexlabs/anythingllm 1.21.0 sha256:7e2815041a52827b60144367091d8d1277548e8ecfb5accd88b1b81f70f26f86",
+  "Chat UI": "huggingface/chat-ui sha-cac5329 sha256:2c662732eb3fe1e04d7b301ef8e2d4a21f2cb7391c235453ba5f1c977fb0c432 (+ mongo 7)",
+  "Flowise": "flowiseai/flowise 3.1.4 sha256:3922767afb52a5777759fd8b28a3c9eee864daea96018a791f2429eae2a76571"
+ },
+ "capture": "mitmproxy 12.3.2, two host processes per batch (C and B), one system clock per batch",
+ "mcp_servers": "both destinations of Study 6 loaded (9700 catalogue, 9710 second server)",
+ "engine": {
+  "name": "llama.cpp",
+  "build": "v1.2.0 tree of the Phase 11 build",
+  "source_id": "7b923e60af99239b876f33c192b736623ab573cf",
+  "server_flags": "-t 4 --jinja --parallel (4 slots via runner) --ctx-size per slot 8192 --seed 1 --temp 0 --top-p 1 -n 512; temperature 0.2 sent per request by the applications",
+  "chat_template": "embedded in each GGUF (--jinja)"
+ },
+ "models": {
+  "M5": {
+   "name": "Qwen2.5-7B-Instruct",
+   "quantisation": "Q4_K_M",
+   "source": "Docker Hub ai/qwen2.5:7B-Q4_K_M",
+   "sha256": "7848e617403f9c800ec80c974126803ec949388869dcd3d6ff6e886de0576b9b",
+   "bytes": 4683073952
+  },
+  "M6": {
+   "name": "Llama 3.2 3B Instruct",
+   "gguf_general_name": "Llama 3.2 3B Instruct",
+   "quantisation": "Q4_K_M",
+   "source": "Docker Hub ai/llama3.2:3B-Q4_K_M",
+   "sha256": "91651317fc958f8e6b4f1414cd71e2529ad335b4a6af9c3add2f5f09c822fba0",
+   "bytes": 2019377440,
+   "chat_template_sha256": "5816fce10444e03c2e9ee1ef8a4a1ea61ae7e69e438613f3b17b69d0426223a4",
+   "context_length": 131072
+  }
+ },
+ "rules": {
+  "rules.py": "e5d7dde0b30844bc7a71b56ad46ba5ea5b152ba37f588284b30f57d069b72aff",
+  "rules13.py": "d30980e01c6cbc35e34c535c1996d5426bac5597e23c32eda16a38e8539ad652",
+  "brute13.py": "c771d49564527e5d4aa3e121732e641ebd9ff1d9200e3c81c1e01f37bcca1b45"
+ },
+ "threshold_s2": "0.6436477831884986",
+ "hardware": "cloud containers, 4 vCPU, about 15 GiB RAM, CPU only; per-machine description archived by each worker (cpu count, memory, boot time, clock source, synchronisation status when the tool is present)",
+ "manifest_A_sha256": "ccbd0e1bc003c727ad786293936b5c9351a0b676cee9316dcb57c895bcd4862b (byte-identical to replica_strict/A/manifest_A.csv)"
+}

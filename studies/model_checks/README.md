@@ -4,4 +4,6 @@ The [screening totals](checks.csv) use the six checks per candidate in [Granite 
 
 [Mistral Nemo](mistral_nemo/RESULTS.md) did not pass the three-application screen. Its later run was descriptive. The [screening report](mistral_nemo/feasibility_result.md) includes the six checks. The protocol, reports and anonymous tables come from the separate second-model handoff. The repository checks the pooled counts against the application rows and the three Appendix C tables. Individual Nemo decisions cannot be reconstructed from these aggregates.
 
-The central coverage gain remains untested with a second model meeting the admission criteria.
+[Llama 3.2 3B](llama3.2_3b_screening/screening_result.md) had no grouped proposals in 53 proposing replies across four checks. Neither application proceeded to collection. Its [plan](llama3.2_3b_screening/protocol.md) is Arm B of the joint follow-up protocol.
+
+The [Qwen2.5-7B follow-up](../study9_qwen7b_followup/) was planned after the screening. A coverage gain with a model from another family remains untested.

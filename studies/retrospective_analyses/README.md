@@ -6,4 +6,6 @@ The public recount compares the outcomes, assigned origins and candidate counts 
 
 The remaining result files cover synthetic enumeration, evidence loss, ambiguity and minimal evidence, policy checks, clock sensitivity and scalability. Their integrity is verified against the release checksums. Repeating perturbations of captured traffic needs the private event streams. Real witness records are excluded. The example under `results/witness_pairs/` is synthetic.
 
+The [tolerance analysis](timing_tolerance/) compares the actual assignments behind two identical coverage totals on Study 6.
+
 See [Study 8](../study8_restarts/) for the separate live restart experiment.

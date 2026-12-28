@@ -1,0 +1,11 @@
+tolerance_ms,variant,groups_total,batches_with_one_group,batches_with_several_groups,calls_assigned,strict50_assigned_kept,strict50_assigned_lost,lost_now_ambiguous,lost_other_class,newly_assigned,extra122_surviving,sequential252_surviving,sequential252_lost,lost_V06,lost_V07,lost_V08,calls_with_more_candidates_than_at_50,mean_windows_containing_call,wrong
+50,full,60,60,0,374,374,0,0,0,0,122,252,0,0,0,0,0,3.296,0
+100,full,60,60,0,370,370,4,4,0,0,122,248,4,4,0,0,4,3.296,0
+100,groups,60,60,0,374,374,0,0,0,0,122,252,0,0,0,0,0,3.296,0
+100,windows,60,60,0,370,370,4,4,0,0,122,248,4,4,0,0,4,3.296,0
+200,full,60,60,0,252,252,122,122,0,0,96,156,96,66,56,0,126,3.303,0
+200,groups,60,60,0,374,374,0,0,0,0,122,252,0,0,0,0,0,3.296,0
+200,windows,60,60,0,252,252,122,122,0,0,96,156,96,66,56,0,126,3.303,0
+500,full,60,60,0,218,218,156,156,0,0,96,122,130,94,62,0,168,3.305,0
+500,groups,60,60,0,374,374,0,0,0,0,122,252,0,0,0,0,0,3.296,0
+500,windows,60,60,0,218,218,156,156,0,0,96,122,130,94,62,0,168,3.305,0

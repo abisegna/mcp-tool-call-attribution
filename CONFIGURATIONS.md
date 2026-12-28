@@ -1,6 +1,6 @@
 # Experimental configurations
 
-Seeds and configurations for the eight studies and the model checks. The protocol and executed manifest take precedence over comments in the generator. See the final table for Studies 7 and 8.
+Seeds and configurations for the nine studies and the model checks. The protocol and executed manifest take precedence over comments in the generator. See the final table for Studies 7–9. The [software inventory](SOFTWARE_VERSIONS.md) and [CSV](software_versions.csv) distinguish VERIFIED, CONFIGURED, INFERRED and UNKNOWN evidence. In particular, the server build for Studies 6–8 and the worker proxy version are CONFIGURED. The Node.js versions and Chat UI release number are UNKNOWN.
 
 ## Common setup
 
@@ -9,7 +9,7 @@ Seeds and configurations for the eight studies and the model checks. The protoco
 | Applications | AnythingLLM 1.21.0, Chat UI at revision `cac5329`, Flowise 3.1.4 |
 | Model | Qwen2.5-3B-Instruct, Q4_K_M quantisation, llama.cpp on CPU, 4 parallel slots, temperature 0.2 |
 | Second model (Study 3 arm) | Granite 4.0 H Tiny, same quantisation and slots |
-| Capture | mitmproxy 12.3.2 at the client side and at the backend side of each application |
+| Capture | mitmproxy 12.3.2 (CONFIGURED on workers) at the client side and at the backend side of each application |
 | Tool delay | fixed 2 s, or drawn in advance between 0.5 and 3.5 s (profile P2, Studies 1-3) |
 | Bootstrap | 10,000 resamples of whole batches within design strata |
 | TraceWeaver code | commit `ee8dff3d` of https://github.com/Sachin-A/TraceWeaver, through `tw_adapter.py` |
@@ -48,6 +48,7 @@ Protocols were fixed before each collection; they were not publicly preregistere
 | Tracing on Study 6, one pool per application | 2026-12-27 13:26 | `6805467ee1aff9c4` | `studies/study6_tracing_pooled/FROZEN15_manifest.txt` | `sha256sum` of the file |
 | Tracing on Study 6, by machine | 2026-12-27 13:40 | `bb6a9d3989b829cd` | `studies/study6_tracing_by_machine/FROZEN15_1_manifest.txt` | `sha256sum` of the file |
 | 7 | 2026-12-28 14:04 | `ff46e039d8f1f75c` | `studies/study7_heterogeneous_requests/FROZEN_B_manifest.txt` | original file list in FROZEN_B.json |
+| 9 and Llama screening | 2026-12-28 16:54 | `5f578cce5185b80e` | `studies/study9_qwen7b_followup/FROZEN_manifest.txt` | original file list in FROZEN.json |
 
 Each manifest lists the frozen files with their own hashes. Files that are not published (captures, private maps,
 collection harness) appear in the manifests but not in this repository.
@@ -64,8 +65,9 @@ collection harness) appear in the manifests but not in this repository.
 | 6 | 60 | 180 | 2 or 4 | shared | two or three dependent steps; two machines per application, blocks 1-3 and 4-5 |
 | 7 | 36 | 108 | 2 or 4 | shared | three profiles varying products, suppliers and wording |
 | 8 | 240 fault + 30 control | 810 | 2 or 4 | shared | four interventions and controls, excluding the 30-batch pilot |
+| 9 | 60 | 180 | 2 or 4 | shared | 20 Chat UI batches and 20 per transfer control, planned after screening |
 
-## Studies 7 and 8 and model checks
+## Studies 7–9 and model checks
 
 Weight fingerprints below refer to GGUF files. The model checks describe screening unless the row explicitly identifies a subsequent descriptive run. Model seeds follow the executed manifests.
 
@@ -77,5 +79,7 @@ Weight fingerprints below refer to GGUF files. The model checks describe screeni
 | Screening | Mistral 7B Instruct v0.3 | Q4_K_M | `8e82de1e92aa0014bc506f8b6bd41a9f8960a45c99b854829ec3c7f14a25d3c0` | 977 | EXP-1220 to EXP-1225, [checks](studies/model_checks/granite_mistral7b/feasibility_checks.csv) |
 | Screening and descriptive run | Mistral Nemo Instruct 2407 (12B) | Q4_K_M | `3fd3b27ec12a4e53bc76df42eefadfdcda5ee278b1ce06882f2cfa37672aa5cc` | screening 971, manifest 16002, blocks 601, 607, 613, 617, 619, bootstrap 16091 | screening EXP-968 to EXP-973, descriptive EXP-1060 to EXP-1099 and EXP-1193 to EXP-1212, [protocol](studies/model_checks/mistral_nemo/protocol.md) |
 | Screening | Qwen2.5-7B-Instruct | Q4_K_M | `7848e617403f9c800ec80c974126803ec949388869dcd3d6ff6e886de0576b9b` | 857 | EXP-2091 to EXP-2096, [checks](studies/model_checks/qwen2.5_7b/manifest_A_smoke.csv) |
+| 9 | Qwen2.5-7B-Instruct | Q4_K_M | `7848e617403f9c800ec80c974126803ec949388869dcd3d6ff6e886de0576b9b` | manifest 27002, blocks 809, 811, 821, 823, 827, bootstrap 27091 | EXP-2001 to EXP-2060, [executed manifest](studies/study9_qwen7b_followup/manifest_executed_A.csv) |
+| Screening | Llama 3.2 3B Instruct | Q4_K_M | `91651317fc958f8e6b4f1414cd71e2529ad335b4a6af9c3add2f5f09c822fba0` | 887 | EXP-2491 to EXP-2494, [four checks](studies/model_checks/llama3.2_3b_screening/manifest_B_screen.csv), no collection |
 
 For the original Qwen2.5-3B file digest see [versions](studies/study2_single_call/versions.md). Study 8 has a [confirmatory protocol](studies/study8_restarts/protocol_confirmatory.md) and executed manifest. Its public release checksums do not timestamp the original collection.

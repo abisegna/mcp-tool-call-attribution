@@ -1,0 +1,62 @@
+{
+ "calls": 444,
+ "consistent": true,
+ "recount": {
+  "echo": {
+   "ambiguous": 63,
+   "correct": 360,
+   "inapplicable": 16
+  },
+  "model_timing": {
+   "inapplicable": 439
+  },
+  "rank_echo_forced": {
+   "correct": 391,
+   "inapplicable": 16,
+   "wrong": 32
+  },
+  "rank_echo_threshold": {
+   "correct": 360,
+   "inapplicable": 16,
+   "threshold_abstention": 63
+  },
+  "rank_sequential_forced": {
+   "correct": 229,
+   "inapplicable": 184,
+   "wrong": 26
+  },
+  "rank_sequential_threshold": {
+   "correct": 202,
+   "inapplicable": 184,
+   "threshold_abstention": 53
+  },
+  "rank_strict_forced": {
+   "correct": 363,
+   "inapplicable": 46,
+   "wrong": 30
+  },
+  "rank_strict_threshold": {
+   "correct": 334,
+   "inapplicable": 46,
+   "threshold_abstention": 59
+  },
+  "sequential": {
+   "ambiguous": 53,
+   "correct": 202,
+   "inapplicable": 184
+  },
+  "single_call": {
+   "inapplicable": 439
+  },
+  "strict": {
+   "ambiguous": 59,
+   "correct": 334,
+   "inapplicable": 46
+  }
+ },
+ "reference": {
+  "strong": 439,
+  "weak": 5
+ },
+ "scored": 439
+}

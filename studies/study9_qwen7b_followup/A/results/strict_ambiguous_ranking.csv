@@ -1,0 +1,9 @@
+scope,policy,strict_ambiguous,correct,wrong,threshold_abstention,other
+all,rank_strict_forced,59,29,30,0,0
+all,rank_strict_threshold,59,0,0,59,0
+app=V06,rank_strict_forced,21,13,8,0,0
+app=V06,rank_strict_threshold,21,0,0,21,0
+app=V07,rank_strict_forced,2,2,0,0,0
+app=V07,rank_strict_threshold,2,0,0,2,0
+app=V08,rank_strict_forced,36,14,22,0,0
+app=V08,rank_strict_threshold,36,0,0,36,0

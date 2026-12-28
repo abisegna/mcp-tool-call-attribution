@@ -1,0 +1,5 @@
+unit,app,tasks,steps,status,started_utc,finished_utc,duration_s,task_errors,calls,scored_calls,note
+SCREENB-V07-s2,V07,2,2,completed,2026-12-28T16:55:30.355835+00:00,2026-12-28T17:03:57.611754+00:00,507.3,0,19,17,screening only; manifest_B_V07.csv and manifest_B_V08.csv planned and never executed
+SCREENB-V07-s3,V07,2,3,completed,2026-12-28T17:03:57.612245+00:00,2026-12-28T17:10:50.238296+00:00,412.6,0,16,16,screening only; manifest_B_V07.csv and manifest_B_V08.csv planned and never executed
+SCREENB-V08-s2,V08,2,2,completed,2026-12-28T17:10:50.238868+00:00,2026-12-28T17:14:48.869638+00:00,238.6,2,10,10,screening only; manifest_B_V07.csv and manifest_B_V08.csv planned and never executed
+SCREENB-V08-s3,V08,2,3,completed,2026-12-28T17:14:48.870135+00:00,2026-12-28T17:17:54.294563+00:00,185.4,0,6,6,screening only; manifest_B_V07.csv and manifest_B_V08.csv planned and never executed

@@ -1,2 +1,2 @@
-unit,app,reply_flow,owner_task_flow,proposals,returned,echo_matches_return,omitted_position,omitted_tool,omitted_arguments,private_verdict,task_hook_sends,task_returned_proposals
-val-V06-s3-n4-b3,V06,63b3f30a-8230-4ff7-aa3f-2a0a5a8ec57f,fe4b5c12-0c20-4e2f-a690-87283bda28e6,2,1,True,1,lab-catalog-search_products,"{""product_id"": ""supplier_of_EXP-1160""}",not_sent,3,3
+unit,app,reply_flow,proposals,returned,echo_matches_return,omitted_position,omitted_tool,omitted_arguments
+val-V06-s3-n4-b3,V06,63b3f30a-8230-4ff7-aa3f-2a0a5a8ec57f,2,1,True,1,lab-catalog-search_products,"{""product_id"": ""supplier_of_EXP-1160""}"

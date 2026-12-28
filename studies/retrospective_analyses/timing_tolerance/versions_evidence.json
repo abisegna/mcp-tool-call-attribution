@@ -1,0 +1,342 @@
+{
+ "Study 3": {
+  "batches": 400,
+  "mcp_client_info": [
+   [
+    "V08",
+    "flowise-client",
+    "1.0.0",
+    1203
+   ],
+   [
+    "V07",
+    "chat-ui-mcp",
+    "0.1.0",
+    943
+   ],
+   [
+    "V06",
+    "lab-catalog",
+    "1.0.0",
+    188
+   ],
+   [
+    "V06",
+    "lab-orders",
+    "1.0.0",
+    188
+   ]
+  ],
+  "mcp_server_info": [
+   [
+    "lab-catalog-mcp",
+    "1.3.0",
+    1575
+   ],
+   [
+    "lab-orders-mcp",
+    "3.1.0",
+    947
+   ]
+  ],
+  "mcp_protocol_version": [
+   [
+    "2025-11-25",
+    5044
+   ]
+  ],
+  "user_agents_at_B": [
+   [
+    "V08",
+    "node",
+    4812
+   ],
+   [
+    "V07",
+    "undici",
+    4119
+   ],
+   [
+    "V06",
+    "node",
+    3384
+   ],
+   [
+    "V06",
+    "AnythingLLM/1.21.0",
+    1520
+   ],
+   [
+    "V07",
+    "OpenAI/JS 4.104.0",
+    960
+   ],
+   [
+    "V07",
+    "node",
+    105
+   ]
+  ],
+  "server_headers_at_B": [
+   [
+    "uvicorn",
+    7958
+   ]
+  ]
+ },
+ "Study 6": {
+  "batches": 60,
+  "mcp_client_info": [
+   [
+    "V08",
+    "flowise-client",
+    "1.0.0",
+    282
+   ],
+   [
+    "V07",
+    "chat-ui-mcp",
+    "0.1.0",
+    145
+   ],
+   [
+    "V06",
+    "lab-catalog",
+    "1.0.0",
+    20
+   ],
+   [
+    "V06",
+    "lab-orders",
+    "1.0.0",
+    20
+   ]
+  ],
+  "mcp_server_info": [
+   [
+    "lab-catalog-mcp",
+    "1.3.0",
+    327
+   ],
+   [
+    "lab-orders-mcp",
+    "3.1.0",
+    140
+   ]
+  ],
+  "mcp_protocol_version": [
+   [
+    "2025-11-25",
+    934
+   ]
+  ],
+  "user_agents_at_B": [
+   [
+    "V08",
+    "node",
+    1128
+   ],
+   [
+    "V07",
+    "undici",
+    716
+   ],
+   [
+    "V06",
+    "node",
+    393
+   ],
+   [
+    "V06",
+    "AnythingLLM/1.21.0",
+    213
+   ],
+   [
+    "V07",
+    "OpenAI/JS 4.104.0",
+    204
+   ],
+   [
+    "V07",
+    "node",
+    20
+   ]
+  ],
+  "server_headers_at_B": [
+   [
+    "uvicorn",
+    1636
+   ]
+  ]
+ },
+ "Study 7": {
+  "batches": 36,
+  "mcp_client_info": [
+   [
+    "V08",
+    "flowise-client",
+    "1.0.0",
+    162
+   ],
+   [
+    "V07",
+    "chat-ui-mcp",
+    "0.1.0",
+    89
+   ],
+   [
+    "V06",
+    "lab-catalog",
+    "1.0.0",
+    12
+   ],
+   [
+    "V06",
+    "lab-orders",
+    "1.0.0",
+    12
+   ]
+  ],
+  "mcp_server_info": [
+   [
+    "lab-catalog-mcp",
+    "1.3.0",
+    191
+   ],
+   [
+    "lab-orders-mcp",
+    "3.1.0",
+    84
+   ]
+  ],
+  "mcp_protocol_version": [
+   [
+    "2025-11-25",
+    550
+   ]
+  ],
+  "user_agents_at_B": [
+   [
+    "V08",
+    "node",
+    648
+   ],
+   [
+    "V07",
+    "undici",
+    435
+   ],
+   [
+    "V06",
+    "node",
+    235
+   ],
+   [
+    "V06",
+    "AnythingLLM/1.21.0",
+    127
+   ],
+   [
+    "V07",
+    "OpenAI/JS 4.104.0",
+    125
+   ],
+   [
+    "V07",
+    "node",
+    12
+   ]
+  ],
+  "server_headers_at_B": [
+   [
+    "uvicorn",
+    958
+   ]
+  ]
+ },
+ "Study 8": {
+  "batches": 270,
+  "mcp_client_info": [
+   [
+    "V08",
+    "flowise-client",
+    "1.0.0",
+    1221
+   ],
+   [
+    "V07",
+    "chat-ui-mcp",
+    "0.1.0",
+    658
+   ],
+   [
+    "V06",
+    "lab-catalog",
+    "1.0.0",
+    90
+   ],
+   [
+    "V06",
+    "lab-orders",
+    "1.0.0",
+    90
+   ]
+  ],
+  "mcp_server_info": [
+   [
+    "lab-catalog-mcp",
+    "1.3.0",
+    1429
+   ],
+   [
+    "lab-orders-mcp",
+    "3.1.0",
+    630
+   ]
+  ],
+  "mcp_protocol_version": [
+   [
+    "2025-11-25",
+    4118
+   ]
+  ],
+  "user_agents_at_B": [
+   [
+    "V08",
+    "node",
+    4890
+   ],
+   [
+    "V07",
+    "undici",
+    3268
+   ],
+   [
+    "V06",
+    "node",
+    1601
+   ],
+   [
+    "V07",
+    "OpenAI/JS 4.104.0",
+    1331
+   ],
+   [
+    "V06",
+    "AnythingLLM/1.21.0",
+    676
+   ],
+   [
+    "V07",
+    "node",
+    90
+   ]
+  ],
+  "server_headers_at_B": [
+   [
+    "uvicorn",
+    6992
+   ]
+  ]
+ }
+}

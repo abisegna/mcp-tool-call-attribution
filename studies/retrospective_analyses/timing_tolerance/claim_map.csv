@@ -1,0 +1,15 @@
+id,claim,source,status_of_analysis,verdict
+T1,"Strict 200 ms: 252 correct, 0 wrong, 181 ambiguous, 12 inapplicable, 24 missing (53.7%) - reproduced",timing_sensitivity.csv,post hoc reproduction,stands
+T2,"Strict 50 / 100 / 500 ms: 374 / 370 / 218 correct, 0 wrong",timing_sensitivity.csv,post hoc,stands
+T3,"The two sets of 252 calls (strict 200 ms, sequential 50 ms) share 156 calls; Jaccard 0.448; equality of totals is a coincidence",timing_overlap.csv,post hoc,stands; 'identical sets' refuted
+T4,No group merges at any tolerance (60 groups); the loss is reproduced by widening the window tests alone,mechanism.csv,post hoc,stands
+T5,"122 attributions lost at 200 ms, all ambiguous: AnythingLLM 66, Chat UI 56, Flowise 0",mechanism.csv; timing_by_application.csv,post hoc,stands
+T6,96 of the 122 strict-only attributions survive at 200 ms and 500 ms; 156 of the 252 sequential ones survive at 200 ms,mechanism.csv,post hoc,stands
+T7,Response ends of owner and new candidate differ by 0.10-0.21 s (median 0.15 s),mechanism_gaps.csv,post hoc,stands
+T8,"Coverage monotone decreasing over 50, 100, 200, 500 ms",timing_sensitivity.csv,post hoc,stands for these values only
+V1,"AnythingLLM 1.21.0, Flowise 3.1.4, Chat UI revision cac5329",../../../software_versions.csv,VERIFIED,stands
+V2,llama.cpp v1.2.0 commit 7b923e6,../../../software_versions.csv,VERIFIED Study 3; CONFIGURED Studies 6-8,stands with that qualification
+V3,mitmproxy 12.3.2; MCP Python SDK 2.4.0,../../../software_versions.csv,CONFIGURED (pinned); verified on coordinator,stands
+V4,MCP servers are our implementations; protocol revision 2025-11-25,versions_evidence.json,VERIFIED,stands
+V5,Chat UI release number,../../../software_versions.csv,UNKNOWN,do not state
+V6,Node.js versions,../../../software_versions.csv,UNKNOWN,do not state

@@ -1,0 +1,5 @@
+check,app,steps,requests,client_errors,calls_captured,reference_strong,reference_weak,reference_none,requests_completing_expected_sequence,replies_with_proposals,replies_with_several_proposals,multi_complete,multi_partial,multi_none,multi_several_followups,same_request_sequence_and_complete_group,patterns,structures
+SCREENB-V07-s2,V07,2,2,0,19,17,2,0,0,19,0,0,0,0,0,0,MTrMTrMTrMTrMTrMTrMTrMTrMTrM MTrMTrMTrMTrMTrMTrMTrMTrMTrMTrM,one_call_per_model_turn
+SCREENB-V07-s3,V07,3,2,0,16,16,0,0,0,16,0,0,0,0,0,0,MTrMTrMTrMTrMTrMTrMTrMTrM,one_call_per_model_turn
+SCREENB-V08-s2,V08,2,2,2,10,10,0,0,0,12,0,0,0,0,0,0,MTrMTrMTrMTrMTrM,one_call_per_model_turn
+SCREENB-V08-s3,V08,3,2,0,6,6,0,0,2,6,0,0,0,0,0,0,MTrMTrMTrM,one_call_per_model_turn

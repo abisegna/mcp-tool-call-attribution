@@ -5,7 +5,7 @@ calls.csv - one row per observed tools/call. unit, app, tasks, steps_requested, 
  rank_k_forced, rank_k_threshold, k_true_in_candidates; single_call, model_timing; cohort flags.
  Outcomes: correct, wrong, ambiguous, threshold_abstention, inapplicable, missing, inconsistent, failure.
 turns.csv - one row per model reply with proposals: proposals, tools, followups, returned, return_type (complete, partial,
- none, several_followups), echo_matches_return, is_continuation, returned_positions, omitted_positions, owner (private).
+ none, several_followups), echo_matches_return, is_continuation, returned_positions, omitted_positions. The public table omits the private owner.
 tasks.csv - one row per client request: tool_sends, tools, pattern (M model request, T tool send, r result decoded),
  observed_structure, visible_chain, expected_sequence_realised, reference_complete, all_calls_correct_<method>, any_wrong_<method>.
 groups.csv - one row per group: label-free structure and reasons for each rule, oracle agreement.
@@ -14,5 +14,5 @@ methods.csv - one row per scope x method: counts per outcome, correct/coverage/w
  batches, batches with a wrong link, bound; for rankings: decisions added (correct, wrong), consensus links lost/changed.
 paired.csv - paired differences in points of N with intervals. transitions.csv - before/after counts per application.
 discordant.csv - every wrong link, lost link, recipient change, excluded true task. echo_audit.csv - one row per omitted
- proposal of a partial return with the private verdict. reconciliation.csv - received, captured, loaded, predicted, reference.
+ proposal of a partial return with private verdict and hook evidence omitted. reconciliation.csv - received, captured, loaded, predicted, reference.
 task_totals.csv, turn_totals.csv, slot_uniqueness.csv, coverage_risk_curve.csv, check_counts.json; claim_map.csv (top level).

@@ -62,7 +62,7 @@ def tab(d, label):
     out.append({"study": label, "row": "replies with proposals / with several proposals", "N": tt["replies_with_proposals"], "correct": tt["replies_with_several_proposals"]})
     out.append({"study": label, "row": "tasks realising the expected sequence (of planned)", "N": tk["planned_tasks"], "correct": tk["expected_sequence_realised"]}); return out
 if (S6 / "methods.csv").exists():
-    wr("study6_side_by_side.csv", tab(S6, "Study 6 (Phase 14, Qwen2.5-3B-Instruct)") + tab(R, "Phase 16 (Granite 4.0 H Tiny)"))
+    wr("study6_side_by_side.csv", tab(S6, "Study 6 (Phase 14, Qwen2.5-3B-Instruct)") + tab(R, "Study 7 (Qwen2.5-3B-Instruct)"))
 # claims
 cm = R.parent / "claim_map.csv" if R.name == "results" else R / "claim_map.csv"; cl = rd(cm) if cm.exists() else []
 cl = [c for c in cl if not c["file"].startswith(("results/opportunities", "results/gain_", "results/leave_one", "results/strict_ambiguous"))]

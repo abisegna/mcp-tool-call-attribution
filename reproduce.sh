@@ -13,11 +13,14 @@ while IFS=$'\t' read -r dir id; do
 done < layout.tsv
 # Later studies provide portable entry points and use the repository layout directly.
 export PYTHONDONTWRITEBYTECODE=1
-for id in study7_heterogeneous_requests study8_restarts model_checks retrospective_analyses; do
-  if python3 support/recount.py "studies/$id" ".build/$id/recounted" > ".build/$id.log" 2>&1; then
+for id in study7_heterogeneous_requests study8_restarts model_checks study9_qwen7b_followup \
+          retrospective_analyses retrospective_analyses/timing_tolerance; do
+  log=".build/${id##*/}.log"
+  out=".build/${id##*/}/recounted"
+  if python3 support/recount.py "studies/$id" "$out" > "$log" 2>&1; then
     echo "OK    studies/$id"
   else
-    echo "FAIL  studies/$id (see .build/$id.log)"
+    echo "FAIL  studies/$id (see $log)"
     rc=1
   fi
 done
