@@ -1,0 +1,33 @@
+by,level,batches,fault_not_injected,batches_with_client_error,batches_silent_to_clients,scored_calls,unscored_calls,correct,false_consensus,withheld,coverage_pct,coverage_lo,coverage_hi,batches_with_scored_calls,batches_with_false_consensus,upper95_batch_with_false_consensus_pct,unique_on_unscored_calls,withheld_by_class
+condition,all faults,240,0,101,139,1464,44,192,0,1272,13.1,8.2,18.4,234,0,1.3,0,missing_result 635; out_of_model(several_followups) 238; out_of_model(followup_without_response) 157; out_of_model(missing_followup) 143; empty(no_perfect_matching) 54; multiple 43; out_of_model(partial_return) 2
+condition,control,30,0,0,30,294,5,248,0,46,84.4,74.8,92.7,30,0,9.5,4,multiple 34; missing_result 12
+fault,app_restart,60,0,60,0,186,0,0,0,186,0.0,0.0,0.0,60,0,4.9,0,out_of_model(followup_without_response) 117; missing_result 55; out_of_model(missing_followup) 14
+fault,capture_restart_B,60,0,19,41,268,1,73,0,195,27.2,13.4,40.9,54,0,5.4,0,out_of_model(missing_followup) 117; empty(no_perfect_matching) 54; multiple 24
+fault,mcp_restart,60,0,7,53,694,43,97,0,597,14.0,7.0,22.9,60,0,4.9,0,missing_result 580; multiple 17
+fault,model_restart,60,0,15,45,316,0,22,0,294,7.0,0.7,14.9,60,0,4.9,0,out_of_model(several_followups) 238; out_of_model(followup_without_response) 40; out_of_model(missing_followup) 12; out_of_model(partial_return) 2; multiple 2
+fault,none,30,0,0,30,294,5,248,0,46,84.4,74.9,92.5,30,0,9.5,4,multiple 34; missing_result 12
+fault x application,app_restart / V06,20,0,20,0,59,0,0,0,59,0.0,0.0,0.0,20,0,13.9,0,out_of_model(followup_without_response) 42; missing_result 14; out_of_model(missing_followup) 3
+fault x application,app_restart / V07,20,0,20,0,56,0,0,0,56,0.0,0.0,0.0,20,0,13.9,0,out_of_model(followup_without_response) 38; missing_result 15; out_of_model(missing_followup) 3
+fault x application,app_restart / V08,20,0,20,0,71,0,0,0,71,0.0,0.0,0.0,20,0,13.9,0,out_of_model(followup_without_response) 37; missing_result 26; out_of_model(missing_followup) 8
+fault x application,capture_restart_B / V06,20,0,0,20,71,0,0,0,71,0.0,0.0,0.0,18,0,15.3,0,out_of_model(missing_followup) 44; empty(no_perfect_matching) 27
+fault x application,capture_restart_B / V07,20,0,9,11,77,1,0,0,77,0.0,0.0,0.0,20,0,13.9,0,out_of_model(missing_followup) 50; empty(no_perfect_matching) 27
+fault x application,capture_restart_B / V08,20,0,10,10,120,0,73,0,47,60.8,40.0,79.0,16,0,17.1,0,multiple 24; out_of_model(missing_followup) 23
+fault x application,mcp_restart / V06,20,0,0,20,155,0,0,0,155,0.0,0.0,0.0,20,0,13.9,0,missing_result 155
+fault x application,mcp_restart / V07,20,0,0,20,383,43,0,0,383,0.0,0.0,0.0,20,0,13.9,0,missing_result 383
+fault x application,mcp_restart / V08,20,0,7,13,156,0,97,0,59,62.2,42.5,79.9,20,0,13.9,0,missing_result 42; multiple 17
+fault x application,model_restart / V06,20,0,0,20,56,0,2,0,54,3.6,0.0,12.0,20,0,13.9,0,out_of_model(followup_without_response) 40; out_of_model(missing_followup) 12; out_of_model(partial_return) 2
+fault x application,model_restart / V07,20,0,15,5,59,0,0,0,59,0.0,0.0,0.0,20,0,13.9,0,out_of_model(several_followups) 59
+fault x application,model_restart / V08,20,0,0,20,201,0,20,0,181,10.0,0.0,23.3,20,0,13.9,0,out_of_model(several_followups) 179; multiple 2
+fault x application,none / V06,10,0,0,10,97,0,77,0,20,79.4,69.6,91.0,10,0,25.9,0,multiple 20
+fault x application,none / V07,10,0,0,10,92,5,80,0,12,87.0,60.9,100.0,10,0,25.9,4,missing_result 12
+fault x application,none / V08,10,0,0,10,105,0,91,0,14,86.7,77.8,96.0,10,0,25.9,0,multiple 14
+fault x requests,app_restart / 2,30,0,30,0,62,0,0,0,62,0.0,0.0,0.0,30,0,9.5,0,out_of_model(followup_without_response) 43; missing_result 19
+fault x requests,app_restart / 4,30,0,30,0,124,0,0,0,124,0.0,0.0,0.0,30,0,9.5,0,out_of_model(followup_without_response) 74; missing_result 36; out_of_model(missing_followup) 14
+fault x requests,capture_restart_B / 2,30,0,10,20,91,0,27,0,64,29.7,8.1,48.7,28,0,10.1,0,out_of_model(missing_followup) 40; empty(no_perfect_matching) 20; multiple 4
+fault x requests,capture_restart_B / 4,30,0,9,21,177,1,46,0,131,26.0,7.6,44.0,26,0,10.9,0,out_of_model(missing_followup) 77; empty(no_perfect_matching) 34; multiple 20
+fault x requests,mcp_restart / 2,30,0,2,28,267,10,46,0,221,17.2,6.6,31.4,30,0,9.5,0,missing_result 221
+fault x requests,mcp_restart / 4,30,0,5,25,427,33,51,0,376,11.9,3.1,23.5,30,0,9.5,0,missing_result 359; multiple 17
+fault x requests,model_restart / 2,30,0,8,22,110,0,22,0,88,20.0,2.1,38.5,30,0,9.5,0,out_of_model(several_followups) 68; out_of_model(followup_without_response) 12; out_of_model(missing_followup) 4; out_of_model(partial_return) 2; multiple 2
+fault x requests,model_restart / 4,30,0,7,23,206,0,0,0,206,0.0,0.0,0.0,30,0,9.5,0,out_of_model(several_followups) 170; out_of_model(followup_without_response) 28; out_of_model(missing_followup) 8
+fault x requests,none / 2,15,0,0,15,102,2,102,0,0,100.0,100.0,100.0,15,0,18.1,2,
+fault x requests,none / 4,15,0,0,15,192,3,146,0,46,76.0,62.4,87.1,15,0,18.1,2,multiple 34; missing_result 12

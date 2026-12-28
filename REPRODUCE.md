@@ -14,8 +14,8 @@ It copies the tree into `.build/` under the working-folder ids of `layout.tsv`, 
 | Folder | What is recomputed from the published data |
 |---|---|
 | studies/study4_study5_multistep_reactive | tables of Studies 4 and 5 and of the threshold analysis, from call-level tables |
-| studies/study4_retrospective_strict_echo | Table 9 counts, intervals and claim map |
-| studies/study6_validation | Table 4, Fig. 2 data, task-level counts, intervals |
+| studies/study4_retrospective_strict_echo | Table D.5 counts, intervals and claim map |
+| studies/study6_validation | Table 2, Fig. 2 data, task-level counts, intervals |
 | studies/study6_tracing_pooled | Appendix B, one pool per application |
 | studies/study6_tracing_by_machine | Appendix B, one pool per application and machine; comparison of the two poolings |
 
@@ -38,3 +38,7 @@ published as they are and cannot be rebuilt from this repository alone.
 
 Rebuilding predictions (`predict*.py`), reference labels and the tracing decisions needs the raw captures and
 private maps, which are not published. The sealed predictions and their hashes are in each study's `pred*` folder.
+
+## Appendix C
+
+Run `python3 extensions/check.py` from the repository root. See [the data dictionary](extensions/README.md) for what can be verified without the private inputs.

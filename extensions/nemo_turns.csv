@@ -1,0 +1,5 @@
+app,replies_with_proposals,replies_with_several_proposals,multi_complete,multi_partial,multi_none,multi_several_followups,multi_partial_with_matching_echo,omitted_proposals,omitted_not_sent
+all,178,42,38,4,0,0,4,5,5
+V06,60,4,0,4,0,0,4,5,5
+V07,60,38,38,0,0,0,0,0,0
+V08,58,0,0,0,0,0,0,0,0

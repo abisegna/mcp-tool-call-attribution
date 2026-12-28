@@ -1,4 +1,4 @@
-# Who Asked for That? Attributing AI Agent Tool Calls to User Requests from HTTP Traffic
+# Who Asked for That? Tracing AI Agent Tool Calls Back to User Requests
 
 Replication materials for the paper by Andrea Bisegna, Tahir Ahmad and Silvio Ranise.
 
@@ -11,7 +11,7 @@ This repository holds the attribution rules, the frozen protocols, the sealed pr
 and the analysis code of all six studies. Applications: AnythingLLM 1.21.0, Chat UI (revision cac5329), Flowise 3.1.4.
 All records are synthetic.
 
-The version that accompanies the paper is tagged `v1.0`.
+The `v1.0` tag preserves the earlier release. For the additional experiments and offline analyses in Appendix C, see [extensions](extensions/README.md). Run `python3 extensions/check.py` to check the derived tables.
 
 ## Quick start
 
@@ -27,16 +27,16 @@ needs private inputs.
 
 | Study | Question | Design | Folder | In the paper |
 |---|---|---|---|---|
-| 1 | Single calls: which rules and thresholds? | 120 batches, 360 tasks; development | [studies/study1_single_call](studies/study1_single_call) | Table 2, Section 4 |
-| 2 | Single-call rules fixed before collection; tracing adapters | 120 batches + 30 diagnostic; prospective | [studies/study2_single_call](studies/study2_single_call) | Tables 2, 6 |
-| 3 | Sequential consensus, repeated calls, five side arms (staggered arrival, imitation, faults, wording, second model) | 120 main batches, 584 calls; prospective | [studies/study3_sequential](studies/study3_sequential) | Tables 5, 7, 10, 11; Fig. 3 |
-| 4 | Dependent multi-step requests | 60 batches, 468 scored calls; prospective for the sequential rule | [studies/study4_study5_multistep_reactive](studies/study4_study5_multistep_reactive) | Table 8 |
-| 5 | A participant who reacts to another user's traffic | paired batches; prospective | same folder (`12C` files) | Section 5 |
+| 1 | Single calls: which rules and thresholds? | 120 batches, 360 tasks; development | [studies/study1_single_call](studies/study1_single_call) | Tables D.2 and D.3 |
+| 2 | Single-call rules fixed before collection; tracing adapters | 120 batches + 30 diagnostic; prospective | [studies/study2_single_call](studies/study2_single_call) | Tables D.2 and D.3 |
+| 3 | Sequential consensus, repeated calls, five side arms (staggered arrival, imitation, faults, wording, second model) | 120 main batches, 584 calls; prospective | [studies/study3_sequential](studies/study3_sequential) | Tables B.1 and D.4, Fig. 3 |
+| 4 | Dependent multi-step requests | 60 batches, 468 scored calls; prospective for the sequential rule | [studies/study4_study5_multistep_reactive](studies/study4_study5_multistep_reactive) | Tables D.2 and D.5 |
+| 5 | A participant who reacts to another user's traffic | paired batches; prospective | same folder (`12C` files) | Appendix D |
 | - | Margin threshold for ranking, learned on Study 2 | offline | same folder, [`calibration/`](studies/study4_study5_multistep_reactive/calibration) | Sections 4-5 |
-| 4, reanalysis | Strict and echo consensus developed on Study 4 | offline, retrospective | [studies/study4_retrospective_strict_echo](studies/study4_retrospective_strict_echo) | Table 9 |
-| 6 | Strict and echo consensus on new traffic | 60 batches, 469 scored calls; prospective | [studies/study6_validation](studies/study6_validation) | Table 4, Fig. 2 |
-| 6, tracing | TraceWeaver and CrossTrace adaptations, one pool per application | offline, retrospective | [studies/study6_tracing_pooled](studies/study6_tracing_pooled) | Appendix B, Table B1, Fig. B1 |
-| 6, tracing | Same, one pool per application and machine | offline, retrospective | [studies/study6_tracing_by_machine](studies/study6_tracing_by_machine) | Appendix B, Table B1, Fig. B1 |
+| 4, reanalysis | Strict and echo consensus developed on Study 4 | offline, retrospective | [studies/study4_retrospective_strict_echo](studies/study4_retrospective_strict_echo) | Table D.5 |
+| 6 | Strict and echo consensus on new traffic | 60 batches, 469 scored calls; prospective | [studies/study6_validation](studies/study6_validation) | Table 2, Fig. 2 |
+| 6, tracing | TraceWeaver and CrossTrace adaptations, one pool per application | offline, retrospective | [studies/study6_tracing_pooled](studies/study6_tracing_pooled) | Appendix B, Table B.2, Fig. B.1 |
+| 6, tracing | Same, one pool per application and machine | offline, retrospective | [studies/study6_tracing_by_machine](studies/study6_tracing_by_machine) | Appendix B, Table B.2, Fig. B.1 |
 
 Headline result (Study 6, 469 calls with corroborated origin): sequential consensus 252 correct, strict consensus
 374 correct, echo 386 correct, no wrong link observed; forced ranking on the strict histories 411 correct and 22 wrong.
