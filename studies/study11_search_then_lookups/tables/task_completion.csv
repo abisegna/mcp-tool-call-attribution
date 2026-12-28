@@ -1,0 +1,16 @@
+application,completion_class,requests,requests_planned,requests_observed,requests_with_client_error,reads_grouped_and_returned_completely,reads_grouped_partial_or_not_returned,reads_in_separate_replies,grouping_none_or_unverifiable,reasons,strong_calls,correct_sequential,wrong_sequential,correct_strict,wrong_strict,correct_rank_strict_forced,wrong_rank_strict_forced,correct_rank_strict_threshold,wrong_rank_strict_threshold,gained_by_strict,lost_by_strict,delta_points_within_class,requests_all_calls_correct_sequential,requests_with_a_wrong_link_sequential,requests_all_calls_correct_strict,requests_with_a_wrong_link_strict,requests_all_calls_correct_rank_strict_forced,requests_with_a_wrong_link_rank_strict_forced,requests_all_calls_correct_rank_strict_threshold,requests_with_a_wrong_link_rank_strict_threshold,requests_without_strong_calls
+Chat UI,exact_mixed,44,60,60,0,44,0,0,0,,132,0,0,82,0,99,33,82,0,82,0,62.1,0,0,26,0,33,11,26,0,0
+Chat UI,valid_with_extras,0,60,60,0,0,0,0,0,,0,0,0,0,0,0,0,0,0,0,0,NA,0,0,0,0,0,0,0,0,0
+Chat UI,invalid_or_incomplete,0,60,60,0,0,0,0,0,,0,0,0,0,0,0,0,0,0,0,0,NA,0,0,0,0,0,0,0,0,0
+Chat UI,unverifiable,16,60,60,0,13,0,0,3,,42,0,0,12,0,23,8,12,0,12,0,28.6,0,0,0,0,0,5,0,0,0
+Chat UI,any,60,60,60,0,57,0,0,3,,174,0,0,94,0,122,41,94,0,94,0,54.0,0,0,26,0,33,16,26,0,0
+Flowise,exact_mixed,60,60,60,0,60,0,0,0,,180,0,0,161,0,170,10,161,0,161,0,89.4,0,0,47,0,54,6,47,0,0
+Flowise,valid_with_extras,0,60,60,0,0,0,0,0,,0,0,0,0,0,0,0,0,0,0,0,NA,0,0,0,0,0,0,0,0,0
+Flowise,invalid_or_incomplete,0,60,60,0,0,0,0,0,,0,0,0,0,0,0,0,0,0,0,0,NA,0,0,0,0,0,0,0,0,0
+Flowise,unverifiable,0,60,60,0,0,0,0,0,,0,0,0,0,0,0,0,0,0,0,0,NA,0,0,0,0,0,0,0,0,0
+Flowise,any,60,60,60,0,60,0,0,0,,180,0,0,161,0,170,10,161,0,161,0,89.4,0,0,47,0,54,6,47,0,0
+both (descriptive),exact_mixed,104,120,120,0,104,0,0,0,,312,0,0,243,0,269,43,243,0,243,0,77.9,0,0,73,0,87,17,73,0,0
+both (descriptive),valid_with_extras,0,120,120,0,0,0,0,0,,0,0,0,0,0,0,0,0,0,0,0,NA,0,0,0,0,0,0,0,0,0
+both (descriptive),invalid_or_incomplete,0,120,120,0,0,0,0,0,,0,0,0,0,0,0,0,0,0,0,0,NA,0,0,0,0,0,0,0,0,0
+both (descriptive),unverifiable,16,120,120,0,13,0,0,3,,42,0,0,12,0,23,8,12,0,12,0,28.6,0,0,0,0,0,5,0,0,0
+both (descriptive),any,120,120,120,0,117,0,0,3,,354,0,0,255,0,292,51,255,0,255,0,72.0,0,0,73,0,87,22,73,0,0

@@ -1,0 +1,16 @@
+application,completion_class,requests,requests_planned,requests_observed,requests_with_client_error,requests_with_multi_proposal_reply,strong_calls,correct_sequential,wrong_sequential,correct_strict,wrong_strict,correct_rank_strict_forced,wrong_rank_strict_forced,correct_rank_strict_threshold,wrong_rank_strict_threshold,gained_by_strict,lost_by_strict,delta_points_within_class,requests_all_calls_correct_sequential,requests_with_a_wrong_link_sequential,requests_all_calls_correct_strict,requests_with_a_wrong_link_strict,requests_all_calls_correct_rank_strict_forced,requests_with_a_wrong_link_rank_strict_forced,requests_all_calls_correct_rank_strict_threshold,requests_with_a_wrong_link_rank_strict_threshold,requests_without_strong_calls
+Chat UI,exact_two,58,60,60,0,58,116,0,0,52,0,84,28,52,0,52,0,44.8,0,0,25,0,40,16,25,0,0
+Chat UI,both_plus_extra,0,60,60,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,0,0,0,0,0,0,0,0,0
+Chat UI,incomplete,0,60,60,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,0,0,0,0,0,0,0,0,0
+Chat UI,unverifiable,2,60,60,0,2,5,0,0,0,0,0,0,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0
+Chat UI,any,60,60,60,0,60,121,0,0,52,0,84,28,52,0,52,0,43.0,0,0,25,0,40,16,25,0,0
+Flowise,exact_two,60,60,60,0,60,120,0,0,88,0,104,16,88,0,88,0,73.3,0,0,40,0,48,12,40,0,0
+Flowise,both_plus_extra,0,60,60,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,0,0,0,0,0,0,0,0,0
+Flowise,incomplete,0,60,60,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,0,0,0,0,0,0,0,0,0
+Flowise,unverifiable,0,60,60,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,0,0,0,0,0,0,0,0,0
+Flowise,any,60,60,60,0,60,120,0,0,88,0,104,16,88,0,88,0,73.3,0,0,40,0,48,12,40,0,0
+both (descriptive),exact_two,118,120,120,0,118,236,0,0,140,0,188,44,140,0,140,0,59.3,0,0,65,0,88,28,65,0,0
+both (descriptive),both_plus_extra,0,120,120,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,0,0,0,0,0,0,0,0,0
+both (descriptive),incomplete,0,120,120,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,0,0,0,0,0,0,0,0,0
+both (descriptive),unverifiable,2,120,120,0,2,5,0,0,0,0,0,0,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0
+both (descriptive),any,120,120,120,0,120,241,0,0,140,0,188,44,140,0,140,0,58.1,0,0,65,0,88,28,65,0,0

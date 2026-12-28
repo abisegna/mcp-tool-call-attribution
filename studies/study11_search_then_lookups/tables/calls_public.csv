@@ -1,0 +1,363 @@
+unit,application,concurrent_requests,block,call,tool,reference,role,result,dependency_ok,request_class,sequential,strict,rank_strict_forced,rank_strict_threshold
+mix-V07-n2-b01,Chat UI,2,1,mix-V07-n2-b01-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b01,Chat UI,2,1,mix-V07-n2-b01-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b01,Chat UI,2,1,mix-V07-n2-b01-c2,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b01,Chat UI,2,1,mix-V07-n2-b01-c3,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b01,Chat UI,2,1,mix-V07-n2-b01-c4,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b01,Chat UI,2,1,mix-V07-n2-b01-c5,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b02,Chat UI,2,2,mix-V07-n2-b02-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b02,Chat UI,2,2,mix-V07-n2-b02-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b02,Chat UI,2,2,mix-V07-n2-b02-c2,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b02,Chat UI,2,2,mix-V07-n2-b02-c3,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b02,Chat UI,2,2,mix-V07-n2-b02-c4,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b02,Chat UI,2,2,mix-V07-n2-b02-c5,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b03,Chat UI,2,3,mix-V07-n2-b03-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b03,Chat UI,2,3,mix-V07-n2-b03-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b03,Chat UI,2,3,mix-V07-n2-b03-c2,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b03,Chat UI,2,3,mix-V07-n2-b03-c3,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b03,Chat UI,2,3,mix-V07-n2-b03-c4,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b03,Chat UI,2,3,mix-V07-n2-b03-c5,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b04,Chat UI,2,4,mix-V07-n2-b04-c0,search_products,strong,search,valid,,unverifiable,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n2-b04,Chat UI,2,4,mix-V07-n2-b04-c1,search_products,weak,search,,,,,,,
+mix-V07-n2-b04,Chat UI,2,4,mix-V07-n2-b04-c2,lookup_price,strong,price,valid,True,unverifiable,inapplicable,correct,correct,correct
+mix-V07-n2-b04,Chat UI,2,4,mix-V07-n2-b04-c3,get_product_specs,strong,specs,valid,True,unverifiable,inapplicable,correct,correct,correct
+mix-V07-n2-b04,Chat UI,2,4,mix-V07-n2-b04-c4,lookup_price,strong,price,valid,True,unverifiable,inapplicable,correct,correct,correct
+mix-V07-n2-b04,Chat UI,2,4,mix-V07-n2-b04-c5,get_product_specs,strong,specs,valid,True,unverifiable,inapplicable,correct,correct,correct
+mix-V07-n2-b05,Chat UI,2,5,mix-V07-n2-b05-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n2-b05,Chat UI,2,5,mix-V07-n2-b05-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n2-b05,Chat UI,2,5,mix-V07-n2-b05-c2,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n2-b05,Chat UI,2,5,mix-V07-n2-b05-c3,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n2-b05,Chat UI,2,5,mix-V07-n2-b05-c4,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n2-b05,Chat UI,2,5,mix-V07-n2-b05-c5,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n2-b06,Chat UI,2,6,mix-V07-n2-b06-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b06,Chat UI,2,6,mix-V07-n2-b06-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b06,Chat UI,2,6,mix-V07-n2-b06-c2,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b06,Chat UI,2,6,mix-V07-n2-b06-c3,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b06,Chat UI,2,6,mix-V07-n2-b06-c4,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b06,Chat UI,2,6,mix-V07-n2-b06-c5,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b07,Chat UI,2,7,mix-V07-n2-b07-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b07,Chat UI,2,7,mix-V07-n2-b07-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b07,Chat UI,2,7,mix-V07-n2-b07-c2,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b07,Chat UI,2,7,mix-V07-n2-b07-c3,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b07,Chat UI,2,7,mix-V07-n2-b07-c4,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b07,Chat UI,2,7,mix-V07-n2-b07-c5,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b08,Chat UI,2,8,mix-V07-n2-b08-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b08,Chat UI,2,8,mix-V07-n2-b08-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b08,Chat UI,2,8,mix-V07-n2-b08-c2,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b08,Chat UI,2,8,mix-V07-n2-b08-c3,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b08,Chat UI,2,8,mix-V07-n2-b08-c4,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b08,Chat UI,2,8,mix-V07-n2-b08-c5,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b09,Chat UI,2,9,mix-V07-n2-b09-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b09,Chat UI,2,9,mix-V07-n2-b09-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b09,Chat UI,2,9,mix-V07-n2-b09-c2,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b09,Chat UI,2,9,mix-V07-n2-b09-c3,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b09,Chat UI,2,9,mix-V07-n2-b09-c4,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b09,Chat UI,2,9,mix-V07-n2-b09-c5,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n2-b10,Chat UI,2,10,mix-V07-n2-b10-c0,search_products,strong,search,valid,,unverifiable,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n2-b10,Chat UI,2,10,mix-V07-n2-b10-c1,search_products,weak,search,,,,,,,
+mix-V07-n2-b10,Chat UI,2,10,mix-V07-n2-b10-c2,lookup_price,strong,price,valid,True,unverifiable,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n2-b10,Chat UI,2,10,mix-V07-n2-b10-c3,get_product_specs,strong,specs,valid,True,unverifiable,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n2-b10,Chat UI,2,10,mix-V07-n2-b10-c4,lookup_price,strong,price,valid,True,unverifiable,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n2-b10,Chat UI,2,10,mix-V07-n2-b10-c5,get_product_specs,strong,specs,valid,True,unverifiable,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n4-b01,Chat UI,4,1,mix-V07-n4-b01-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b01,Chat UI,4,1,mix-V07-n4-b01-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b01,Chat UI,4,1,mix-V07-n4-b01-c2,search_products,strong,search,valid,,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b01,Chat UI,4,1,mix-V07-n4-b01-c3,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b01,Chat UI,4,1,mix-V07-n4-b01-c4,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b01,Chat UI,4,1,mix-V07-n4-b01-c5,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b01,Chat UI,4,1,mix-V07-n4-b01-c6,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b01,Chat UI,4,1,mix-V07-n4-b01-c7,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b01,Chat UI,4,1,mix-V07-n4-b01-c8,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b01,Chat UI,4,1,mix-V07-n4-b01-c9,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b01,Chat UI,4,1,mix-V07-n4-b01-c10,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b01,Chat UI,4,1,mix-V07-n4-b01-c11,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b02,Chat UI,4,2,mix-V07-n4-b02-c0,search_products,strong,search,valid,,unverifiable,missing,missing,missing,missing
+mix-V07-n4-b02,Chat UI,4,2,mix-V07-n4-b02-c1,search_products,strong,search,valid,,unverifiable,missing,missing,missing,missing
+mix-V07-n4-b02,Chat UI,4,2,mix-V07-n4-b02-c2,search_products,weak,search,,,,,,,
+mix-V07-n4-b02,Chat UI,4,2,mix-V07-n4-b02-c3,search_products,weak,search,,,,,,,
+mix-V07-n4-b02,Chat UI,4,2,mix-V07-n4-b02-c4,lookup_price,strong,price,valid,True,unverifiable,missing,missing,missing,missing
+mix-V07-n4-b02,Chat UI,4,2,mix-V07-n4-b02-c5,get_product_specs,weak,specs,,,,,,,
+mix-V07-n4-b02,Chat UI,4,2,mix-V07-n4-b02-c6,lookup_price,strong,price,valid,True,unverifiable,missing,missing,missing,missing
+mix-V07-n4-b02,Chat UI,4,2,mix-V07-n4-b02-c7,get_product_specs,strong,specs,valid,True,unverifiable,missing,missing,missing,missing
+mix-V07-n4-b02,Chat UI,4,2,mix-V07-n4-b02-c8,lookup_price,strong,price,valid,,unverifiable,missing,missing,missing,missing
+mix-V07-n4-b02,Chat UI,4,2,mix-V07-n4-b02-c9,get_product_specs,strong,specs,valid,,unverifiable,missing,missing,missing,missing
+mix-V07-n4-b02,Chat UI,4,2,mix-V07-n4-b02-c10,lookup_price,strong,price,missing,True,unverifiable,missing,missing,missing,missing
+mix-V07-n4-b02,Chat UI,4,2,mix-V07-n4-b02-c11,get_product_specs,strong,specs,missing,True,unverifiable,missing,missing,missing,missing
+mix-V07-n4-b02,Chat UI,4,2,mix-V07-n4-b02-c12,lookup_price,strong,price,valid,,unverifiable,missing,missing,missing,missing
+mix-V07-n4-b02,Chat UI,4,2,mix-V07-n4-b02-c13,get_product_specs,strong,specs,missing,,unverifiable,missing,missing,missing,missing
+mix-V07-n4-b03,Chat UI,4,3,mix-V07-n4-b03-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b03,Chat UI,4,3,mix-V07-n4-b03-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b03,Chat UI,4,3,mix-V07-n4-b03-c2,search_products,strong,search,valid,,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b03,Chat UI,4,3,mix-V07-n4-b03-c3,search_products,strong,search,valid,,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b03,Chat UI,4,3,mix-V07-n4-b03-c4,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b03,Chat UI,4,3,mix-V07-n4-b03-c5,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b03,Chat UI,4,3,mix-V07-n4-b03-c6,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b03,Chat UI,4,3,mix-V07-n4-b03-c7,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b03,Chat UI,4,3,mix-V07-n4-b03-c8,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b03,Chat UI,4,3,mix-V07-n4-b03-c9,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b03,Chat UI,4,3,mix-V07-n4-b03-c10,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b03,Chat UI,4,3,mix-V07-n4-b03-c11,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b04,Chat UI,4,4,mix-V07-n4-b04-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b04,Chat UI,4,4,mix-V07-n4-b04-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n4-b04,Chat UI,4,4,mix-V07-n4-b04-c2,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b04,Chat UI,4,4,mix-V07-n4-b04-c3,search_products,strong,search,valid,,exact_mixed,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n4-b04,Chat UI,4,4,mix-V07-n4-b04-c4,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b04,Chat UI,4,4,mix-V07-n4-b04-c5,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b04,Chat UI,4,4,mix-V07-n4-b04-c6,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n4-b04,Chat UI,4,4,mix-V07-n4-b04-c7,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n4-b04,Chat UI,4,4,mix-V07-n4-b04-c8,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n4-b04,Chat UI,4,4,mix-V07-n4-b04-c9,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n4-b04,Chat UI,4,4,mix-V07-n4-b04-c10,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b04,Chat UI,4,4,mix-V07-n4-b04-c11,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b05,Chat UI,4,5,mix-V07-n4-b05-c0,search_products,strong,search,valid,,unverifiable,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b05,Chat UI,4,5,mix-V07-n4-b05-c1,search_products,weak,search,,,,,,,
+mix-V07-n4-b05,Chat UI,4,5,mix-V07-n4-b05-c2,search_products,strong,search,valid,,unverifiable,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b05,Chat UI,4,5,mix-V07-n4-b05-c3,search_products,strong,search,valid,,unverifiable,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b05,Chat UI,4,5,mix-V07-n4-b05-c4,lookup_price,strong,price,valid,True,unverifiable,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b05,Chat UI,4,5,mix-V07-n4-b05-c5,get_product_specs,strong,specs,valid,True,unverifiable,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b05,Chat UI,4,5,mix-V07-n4-b05-c6,lookup_price,strong,price,valid,True,unverifiable,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n4-b05,Chat UI,4,5,mix-V07-n4-b05-c7,get_product_specs,strong,specs,valid,True,unverifiable,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n4-b05,Chat UI,4,5,mix-V07-n4-b05-c8,lookup_price,strong,price,valid,True,unverifiable,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b05,Chat UI,4,5,mix-V07-n4-b05-c9,get_product_specs,strong,specs,valid,True,unverifiable,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b05,Chat UI,4,5,mix-V07-n4-b05-c10,lookup_price,strong,price,valid,True,unverifiable,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n4-b05,Chat UI,4,5,mix-V07-n4-b05-c11,get_product_specs,strong,specs,valid,True,unverifiable,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n4-b06,Chat UI,4,6,mix-V07-n4-b06-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b06,Chat UI,4,6,mix-V07-n4-b06-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n4-b06,Chat UI,4,6,mix-V07-n4-b06-c2,search_products,strong,search,valid,,exact_mixed,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n4-b06,Chat UI,4,6,mix-V07-n4-b06-c3,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b06,Chat UI,4,6,mix-V07-n4-b06-c4,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b06,Chat UI,4,6,mix-V07-n4-b06-c5,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b06,Chat UI,4,6,mix-V07-n4-b06-c6,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b06,Chat UI,4,6,mix-V07-n4-b06-c7,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b06,Chat UI,4,6,mix-V07-n4-b06-c8,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b06,Chat UI,4,6,mix-V07-n4-b06-c9,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b06,Chat UI,4,6,mix-V07-n4-b06-c10,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b06,Chat UI,4,6,mix-V07-n4-b06-c11,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b07,Chat UI,4,7,mix-V07-n4-b07-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b07,Chat UI,4,7,mix-V07-n4-b07-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b07,Chat UI,4,7,mix-V07-n4-b07-c2,search_products,strong,search,valid,,exact_mixed,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n4-b07,Chat UI,4,7,mix-V07-n4-b07-c3,search_products,strong,search,valid,,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b07,Chat UI,4,7,mix-V07-n4-b07-c4,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n4-b07,Chat UI,4,7,mix-V07-n4-b07-c5,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n4-b07,Chat UI,4,7,mix-V07-n4-b07-c6,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b07,Chat UI,4,7,mix-V07-n4-b07-c7,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b07,Chat UI,4,7,mix-V07-n4-b07-c8,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b07,Chat UI,4,7,mix-V07-n4-b07-c9,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b07,Chat UI,4,7,mix-V07-n4-b07-c10,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b07,Chat UI,4,7,mix-V07-n4-b07-c11,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b08,Chat UI,4,8,mix-V07-n4-b08-c0,search_products,strong,search,valid,,unverifiable,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n4-b08,Chat UI,4,8,mix-V07-n4-b08-c1,search_products,strong,search,valid,,unverifiable,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n4-b08,Chat UI,4,8,mix-V07-n4-b08-c2,search_products,weak,search,,,,,,,
+mix-V07-n4-b08,Chat UI,4,8,mix-V07-n4-b08-c3,search_products,weak,search,,,,,,,
+mix-V07-n4-b08,Chat UI,4,8,mix-V07-n4-b08-c4,lookup_price,strong,price,valid,True,unverifiable,inapplicable,correct,correct,correct
+mix-V07-n4-b08,Chat UI,4,8,mix-V07-n4-b08-c5,get_product_specs,strong,specs,valid,True,unverifiable,inapplicable,correct,correct,correct
+mix-V07-n4-b08,Chat UI,4,8,mix-V07-n4-b08-c6,lookup_price,strong,price,valid,True,unverifiable,inapplicable,correct,correct,correct
+mix-V07-n4-b08,Chat UI,4,8,mix-V07-n4-b08-c7,get_product_specs,strong,specs,valid,True,unverifiable,inapplicable,correct,correct,correct
+mix-V07-n4-b08,Chat UI,4,8,mix-V07-n4-b08-c8,lookup_price,strong,price,valid,True,unverifiable,inapplicable,correct,correct,correct
+mix-V07-n4-b08,Chat UI,4,8,mix-V07-n4-b08-c9,get_product_specs,strong,specs,valid,True,unverifiable,inapplicable,correct,correct,correct
+mix-V07-n4-b08,Chat UI,4,8,mix-V07-n4-b08-c10,lookup_price,strong,price,valid,True,unverifiable,inapplicable,correct,correct,correct
+mix-V07-n4-b08,Chat UI,4,8,mix-V07-n4-b08-c11,get_product_specs,strong,specs,valid,True,unverifiable,inapplicable,correct,correct,correct
+mix-V07-n4-b09,Chat UI,4,9,mix-V07-n4-b09-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b09,Chat UI,4,9,mix-V07-n4-b09-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b09,Chat UI,4,9,mix-V07-n4-b09-c2,search_products,strong,search,valid,,exact_mixed,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n4-b09,Chat UI,4,9,mix-V07-n4-b09-c3,search_products,strong,search,valid,,exact_mixed,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n4-b09,Chat UI,4,9,mix-V07-n4-b09-c4,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b09,Chat UI,4,9,mix-V07-n4-b09-c5,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b09,Chat UI,4,9,mix-V07-n4-b09-c6,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n4-b09,Chat UI,4,9,mix-V07-n4-b09-c7,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n4-b09,Chat UI,4,9,mix-V07-n4-b09-c8,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b09,Chat UI,4,9,mix-V07-n4-b09-c9,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b09,Chat UI,4,9,mix-V07-n4-b09-c10,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n4-b09,Chat UI,4,9,mix-V07-n4-b09-c11,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,ambiguous,correct,threshold_abstention
+mix-V07-n4-b10,Chat UI,4,10,mix-V07-n4-b10-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b10,Chat UI,4,10,mix-V07-n4-b10-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b10,Chat UI,4,10,mix-V07-n4-b10-c2,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b10,Chat UI,4,10,mix-V07-n4-b10-c3,search_products,strong,search,valid,,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b10,Chat UI,4,10,mix-V07-n4-b10-c4,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b10,Chat UI,4,10,mix-V07-n4-b10-c5,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b10,Chat UI,4,10,mix-V07-n4-b10-c6,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b10,Chat UI,4,10,mix-V07-n4-b10-c7,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V07-n4-b10,Chat UI,4,10,mix-V07-n4-b10-c8,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b10,Chat UI,4,10,mix-V07-n4-b10-c9,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b10,Chat UI,4,10,mix-V07-n4-b10-c10,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V07-n4-b10,Chat UI,4,10,mix-V07-n4-b10-c11,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V08-n2-b01,Flowise,2,1,mix-V08-n2-b01-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b01,Flowise,2,1,mix-V08-n2-b01-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b01,Flowise,2,1,mix-V08-n2-b01-c2,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b01,Flowise,2,1,mix-V08-n2-b01-c3,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b01,Flowise,2,1,mix-V08-n2-b01-c4,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b01,Flowise,2,1,mix-V08-n2-b01-c5,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b02,Flowise,2,2,mix-V08-n2-b02-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b02,Flowise,2,2,mix-V08-n2-b02-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b02,Flowise,2,2,mix-V08-n2-b02-c2,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b02,Flowise,2,2,mix-V08-n2-b02-c3,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b02,Flowise,2,2,mix-V08-n2-b02-c4,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b02,Flowise,2,2,mix-V08-n2-b02-c5,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b03,Flowise,2,3,mix-V08-n2-b03-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b03,Flowise,2,3,mix-V08-n2-b03-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b03,Flowise,2,3,mix-V08-n2-b03-c2,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b03,Flowise,2,3,mix-V08-n2-b03-c3,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b03,Flowise,2,3,mix-V08-n2-b03-c4,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b03,Flowise,2,3,mix-V08-n2-b03-c5,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b04,Flowise,2,4,mix-V08-n2-b04-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b04,Flowise,2,4,mix-V08-n2-b04-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b04,Flowise,2,4,mix-V08-n2-b04-c2,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b04,Flowise,2,4,mix-V08-n2-b04-c3,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b04,Flowise,2,4,mix-V08-n2-b04-c4,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b04,Flowise,2,4,mix-V08-n2-b04-c5,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b05,Flowise,2,5,mix-V08-n2-b05-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b05,Flowise,2,5,mix-V08-n2-b05-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b05,Flowise,2,5,mix-V08-n2-b05-c2,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b05,Flowise,2,5,mix-V08-n2-b05-c3,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b05,Flowise,2,5,mix-V08-n2-b05-c4,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b05,Flowise,2,5,mix-V08-n2-b05-c5,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b06,Flowise,2,6,mix-V08-n2-b06-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b06,Flowise,2,6,mix-V08-n2-b06-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b06,Flowise,2,6,mix-V08-n2-b06-c2,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b06,Flowise,2,6,mix-V08-n2-b06-c3,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b06,Flowise,2,6,mix-V08-n2-b06-c4,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b06,Flowise,2,6,mix-V08-n2-b06-c5,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b07,Flowise,2,7,mix-V08-n2-b07-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b07,Flowise,2,7,mix-V08-n2-b07-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b07,Flowise,2,7,mix-V08-n2-b07-c2,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b07,Flowise,2,7,mix-V08-n2-b07-c3,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b07,Flowise,2,7,mix-V08-n2-b07-c4,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b07,Flowise,2,7,mix-V08-n2-b07-c5,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b08,Flowise,2,8,mix-V08-n2-b08-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b08,Flowise,2,8,mix-V08-n2-b08-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b08,Flowise,2,8,mix-V08-n2-b08-c2,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b08,Flowise,2,8,mix-V08-n2-b08-c3,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b08,Flowise,2,8,mix-V08-n2-b08-c4,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b08,Flowise,2,8,mix-V08-n2-b08-c5,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b09,Flowise,2,9,mix-V08-n2-b09-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b09,Flowise,2,9,mix-V08-n2-b09-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b09,Flowise,2,9,mix-V08-n2-b09-c2,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b09,Flowise,2,9,mix-V08-n2-b09-c3,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b09,Flowise,2,9,mix-V08-n2-b09-c4,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b09,Flowise,2,9,mix-V08-n2-b09-c5,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b10,Flowise,2,10,mix-V08-n2-b10-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b10,Flowise,2,10,mix-V08-n2-b10-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b10,Flowise,2,10,mix-V08-n2-b10-c2,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b10,Flowise,2,10,mix-V08-n2-b10-c3,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b10,Flowise,2,10,mix-V08-n2-b10-c4,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n2-b10,Flowise,2,10,mix-V08-n2-b10-c5,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b01,Flowise,4,1,mix-V08-n4-b01-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b01,Flowise,4,1,mix-V08-n4-b01-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b01,Flowise,4,1,mix-V08-n4-b01-c2,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b01,Flowise,4,1,mix-V08-n4-b01-c3,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b01,Flowise,4,1,mix-V08-n4-b01-c4,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b01,Flowise,4,1,mix-V08-n4-b01-c5,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b01,Flowise,4,1,mix-V08-n4-b01-c6,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b01,Flowise,4,1,mix-V08-n4-b01-c7,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b01,Flowise,4,1,mix-V08-n4-b01-c8,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b01,Flowise,4,1,mix-V08-n4-b01-c9,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b01,Flowise,4,1,mix-V08-n4-b01-c10,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b01,Flowise,4,1,mix-V08-n4-b01-c11,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b02,Flowise,4,2,mix-V08-n4-b02-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b02,Flowise,4,2,mix-V08-n4-b02-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b02,Flowise,4,2,mix-V08-n4-b02-c2,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b02,Flowise,4,2,mix-V08-n4-b02-c3,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b02,Flowise,4,2,mix-V08-n4-b02-c4,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b02,Flowise,4,2,mix-V08-n4-b02-c5,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,correct,threshold_abstention
+mix-V08-n4-b02,Flowise,4,2,mix-V08-n4-b02-c6,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,correct,threshold_abstention
+mix-V08-n4-b02,Flowise,4,2,mix-V08-n4-b02-c7,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b02,Flowise,4,2,mix-V08-n4-b02-c8,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b02,Flowise,4,2,mix-V08-n4-b02-c9,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V08-n4-b02,Flowise,4,2,mix-V08-n4-b02-c10,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V08-n4-b02,Flowise,4,2,mix-V08-n4-b02-c11,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b03,Flowise,4,3,mix-V08-n4-b03-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b03,Flowise,4,3,mix-V08-n4-b03-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b03,Flowise,4,3,mix-V08-n4-b03-c2,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b03,Flowise,4,3,mix-V08-n4-b03-c3,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b03,Flowise,4,3,mix-V08-n4-b03-c4,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b03,Flowise,4,3,mix-V08-n4-b03-c5,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,correct,threshold_abstention
+mix-V08-n4-b03,Flowise,4,3,mix-V08-n4-b03-c6,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,correct,threshold_abstention
+mix-V08-n4-b03,Flowise,4,3,mix-V08-n4-b03-c7,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b03,Flowise,4,3,mix-V08-n4-b03-c8,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b03,Flowise,4,3,mix-V08-n4-b03-c9,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b03,Flowise,4,3,mix-V08-n4-b03-c10,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b03,Flowise,4,3,mix-V08-n4-b03-c11,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b04,Flowise,4,4,mix-V08-n4-b04-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b04,Flowise,4,4,mix-V08-n4-b04-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b04,Flowise,4,4,mix-V08-n4-b04-c2,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b04,Flowise,4,4,mix-V08-n4-b04-c3,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b04,Flowise,4,4,mix-V08-n4-b04-c4,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b04,Flowise,4,4,mix-V08-n4-b04-c5,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,correct,threshold_abstention
+mix-V08-n4-b04,Flowise,4,4,mix-V08-n4-b04-c6,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,correct,threshold_abstention
+mix-V08-n4-b04,Flowise,4,4,mix-V08-n4-b04-c7,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b04,Flowise,4,4,mix-V08-n4-b04-c8,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b04,Flowise,4,4,mix-V08-n4-b04-c9,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b04,Flowise,4,4,mix-V08-n4-b04-c10,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b04,Flowise,4,4,mix-V08-n4-b04-c11,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b05,Flowise,4,5,mix-V08-n4-b05-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b05,Flowise,4,5,mix-V08-n4-b05-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b05,Flowise,4,5,mix-V08-n4-b05-c2,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b05,Flowise,4,5,mix-V08-n4-b05-c3,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b05,Flowise,4,5,mix-V08-n4-b05-c4,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b05,Flowise,4,5,mix-V08-n4-b05-c5,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b05,Flowise,4,5,mix-V08-n4-b05-c6,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b05,Flowise,4,5,mix-V08-n4-b05-c7,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b05,Flowise,4,5,mix-V08-n4-b05-c8,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b05,Flowise,4,5,mix-V08-n4-b05-c9,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b05,Flowise,4,5,mix-V08-n4-b05-c10,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b05,Flowise,4,5,mix-V08-n4-b05-c11,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b06,Flowise,4,6,mix-V08-n4-b06-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b06,Flowise,4,6,mix-V08-n4-b06-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b06,Flowise,4,6,mix-V08-n4-b06-c2,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b06,Flowise,4,6,mix-V08-n4-b06-c3,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b06,Flowise,4,6,mix-V08-n4-b06-c4,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b06,Flowise,4,6,mix-V08-n4-b06-c5,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b06,Flowise,4,6,mix-V08-n4-b06-c6,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b06,Flowise,4,6,mix-V08-n4-b06-c7,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b06,Flowise,4,6,mix-V08-n4-b06-c8,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b06,Flowise,4,6,mix-V08-n4-b06-c9,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b06,Flowise,4,6,mix-V08-n4-b06-c10,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b06,Flowise,4,6,mix-V08-n4-b06-c11,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b07,Flowise,4,7,mix-V08-n4-b07-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b07,Flowise,4,7,mix-V08-n4-b07-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b07,Flowise,4,7,mix-V08-n4-b07-c2,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b07,Flowise,4,7,mix-V08-n4-b07-c3,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b07,Flowise,4,7,mix-V08-n4-b07-c4,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b07,Flowise,4,7,mix-V08-n4-b07-c5,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b07,Flowise,4,7,mix-V08-n4-b07-c6,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b07,Flowise,4,7,mix-V08-n4-b07-c7,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b07,Flowise,4,7,mix-V08-n4-b07-c8,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b07,Flowise,4,7,mix-V08-n4-b07-c9,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b07,Flowise,4,7,mix-V08-n4-b07-c10,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b07,Flowise,4,7,mix-V08-n4-b07-c11,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b08,Flowise,4,8,mix-V08-n4-b08-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b08,Flowise,4,8,mix-V08-n4-b08-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b08,Flowise,4,8,mix-V08-n4-b08-c2,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b08,Flowise,4,8,mix-V08-n4-b08-c3,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b08,Flowise,4,8,mix-V08-n4-b08-c4,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V08-n4-b08,Flowise,4,8,mix-V08-n4-b08-c5,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V08-n4-b08,Flowise,4,8,mix-V08-n4-b08-c6,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b08,Flowise,4,8,mix-V08-n4-b08-c7,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b08,Flowise,4,8,mix-V08-n4-b08-c8,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V08-n4-b08,Flowise,4,8,mix-V08-n4-b08-c9,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V08-n4-b08,Flowise,4,8,mix-V08-n4-b08-c10,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b08,Flowise,4,8,mix-V08-n4-b08-c11,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b09,Flowise,4,9,mix-V08-n4-b09-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b09,Flowise,4,9,mix-V08-n4-b09-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b09,Flowise,4,9,mix-V08-n4-b09-c2,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b09,Flowise,4,9,mix-V08-n4-b09-c3,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b09,Flowise,4,9,mix-V08-n4-b09-c4,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,correct,threshold_abstention
+mix-V08-n4-b09,Flowise,4,9,mix-V08-n4-b09-c5,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V08-n4-b09,Flowise,4,9,mix-V08-n4-b09-c6,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V08-n4-b09,Flowise,4,9,mix-V08-n4-b09-c7,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b09,Flowise,4,9,mix-V08-n4-b09-c8,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b09,Flowise,4,9,mix-V08-n4-b09-c9,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V08-n4-b09,Flowise,4,9,mix-V08-n4-b09-c10,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,ambiguous,wrong,threshold_abstention
+mix-V08-n4-b09,Flowise,4,9,mix-V08-n4-b09-c11,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b10,Flowise,4,10,mix-V08-n4-b10-c0,search_products,strong,search,valid,,exact_mixed,inapplicable,ambiguous,correct,threshold_abstention
+mix-V08-n4-b10,Flowise,4,10,mix-V08-n4-b10-c1,search_products,strong,search,valid,,exact_mixed,inapplicable,ambiguous,correct,threshold_abstention
+mix-V08-n4-b10,Flowise,4,10,mix-V08-n4-b10-c2,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b10,Flowise,4,10,mix-V08-n4-b10-c3,search_products,strong,search,valid,,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b10,Flowise,4,10,mix-V08-n4-b10-c4,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b10,Flowise,4,10,mix-V08-n4-b10-c5,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b10,Flowise,4,10,mix-V08-n4-b10-c6,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b10,Flowise,4,10,mix-V08-n4-b10-c7,lookup_price,strong,price,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b10,Flowise,4,10,mix-V08-n4-b10-c8,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b10,Flowise,4,10,mix-V08-n4-b10-c9,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b10,Flowise,4,10,mix-V08-n4-b10-c10,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct
+mix-V08-n4-b10,Flowise,4,10,mix-V08-n4-b10-c11,get_product_specs,strong,specs,valid,True,exact_mixed,inapplicable,correct,correct,correct

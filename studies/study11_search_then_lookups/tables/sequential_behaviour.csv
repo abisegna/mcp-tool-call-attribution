@@ -1,0 +1,20 @@
+application,call_role,grouping_of_reads_in_the_request,sequential_outcome,sequential_reason,calls,of_which_strict_correct,of_which_in_batches_with_a_multi_proposal_reply
+Chat UI,search,complete,inapplicable,parallel_proposals,51,26,51
+Chat UI,search,unverifiable,missing,,2,0,2
+Chat UI,price,complete,inapplicable,parallel_proposals,56,34,56
+Chat UI,price,complete,missing,,1,0,1
+Chat UI,price,unverifiable,missing,,4,0,4
+Chat UI,specs,complete,inapplicable,parallel_proposals,56,34,56
+Chat UI,specs,complete,missing,,1,0,1
+Chat UI,specs,unverifiable,missing,,3,0,3
+Flowise,search,complete,inapplicable,parallel_proposals,60,58,60
+Flowise,price,complete,inapplicable,parallel_proposals,60,49,60
+Flowise,specs,complete,inapplicable,parallel_proposals,60,54,60
+both (descriptive),search,complete,inapplicable,parallel_proposals,111,84,111
+both (descriptive),search,unverifiable,missing,,2,0,2
+both (descriptive),price,complete,inapplicable,parallel_proposals,116,83,116
+both (descriptive),price,complete,missing,,1,0,1
+both (descriptive),price,unverifiable,missing,,4,0,4
+both (descriptive),specs,complete,inapplicable,parallel_proposals,116,88,116
+both (descriptive),specs,complete,missing,,1,0,1
+both (descriptive),specs,unverifiable,missing,,3,0,3

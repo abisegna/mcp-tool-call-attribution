@@ -1,0 +1,12 @@
+component,observed,evidence_class,source
+Chat UI,huggingface/chat-ui:sha-cac5329 digest sha256:2c662732eb3f... on both Chat UI machines,VERIFIED,machine files (docker images --digests)
+Flowise,flowiseai/flowise:3.1.4 digest sha256:3922767afb52... on both Flowise machines,VERIFIED,machine files
+Model snapshot served,gpt-5.4-mini-2026-03-17 in the model field of all 360 API responses (180 non-streamed bodies; every chunk of 180 streamed replies),VERIFIED,raw_B captures
+Request parameters,temperature 0.2; max_completion_tokens 512; parallel_tool_calls true; Chat UI streams and Flowise does not,VERIFIED,gateway log (changes per request) and raw_B request bodies
+Gateway and runner,hashes equal to FROZEN20.json on every machine before and after collection,VERIFIED,worker logs (freeze20 check-lab)
+Clock,one host clock per batch (clock source tsc),VERIFIED,machine files
+Rules and threshold,unchanged (hash check before scoring),VERIFIED,freeze20.py check
+mitmproxy,12.3.2,CONFIGURED,phase11/cloud/requirements.txt
+MCP SDK,2.4.0 pinned,CONFIGURED,phase11/cloud/requirements.txt
+Provider-side settings not visible in traffic,system fingerprint and backend revision,UNKNOWN,-
+Catalogue adapter,tools20.py active on all four machines before the first batch (40 suppliers; 40 different first products; unknown query without list); P absent from every model context without a tool result in 120 of 120 requests,VERIFIED,machine files; private request table

@@ -1,0 +1,61 @@
+application,reads_grouping,policy,exact_mixed_requests,requests_all_started,only_search_attributed,both_reads_attributed_without_search,whole_chain_attributed,requests_with_a_wrong_link
+Chat UI,complete,sequential,44,60,0,0,0,0
+Chat UI,complete,strict,44,60,0,2,26,0
+Chat UI,complete,rank_strict_forced,44,60,0,0,33,11
+Chat UI,complete,rank_strict_threshold,44,60,0,2,26,0
+Chat UI,separate_replies,sequential,0,60,0,0,0,0
+Chat UI,separate_replies,strict,0,60,0,0,0,0
+Chat UI,separate_replies,rank_strict_forced,0,60,0,0,0,0
+Chat UI,separate_replies,rank_strict_threshold,0,60,0,0,0,0
+Chat UI,partial,sequential,0,60,0,0,0,0
+Chat UI,partial,strict,0,60,0,0,0,0
+Chat UI,partial,rank_strict_forced,0,60,0,0,0,0
+Chat UI,partial,rank_strict_threshold,0,60,0,0,0,0
+Chat UI,not_returned,sequential,0,60,0,0,0,0
+Chat UI,not_returned,strict,0,60,0,0,0,0
+Chat UI,not_returned,rank_strict_forced,0,60,0,0,0,0
+Chat UI,not_returned,rank_strict_threshold,0,60,0,0,0,0
+Chat UI,any,sequential,44,60,0,0,0,0
+Chat UI,any,strict,44,60,0,2,26,0
+Chat UI,any,rank_strict_forced,44,60,0,0,33,11
+Chat UI,any,rank_strict_threshold,44,60,0,2,26,0
+Flowise,complete,sequential,60,60,0,0,0,0
+Flowise,complete,strict,60,60,11,2,47,0
+Flowise,complete,rank_strict_forced,60,60,6,0,54,6
+Flowise,complete,rank_strict_threshold,60,60,11,2,47,0
+Flowise,separate_replies,sequential,0,60,0,0,0,0
+Flowise,separate_replies,strict,0,60,0,0,0,0
+Flowise,separate_replies,rank_strict_forced,0,60,0,0,0,0
+Flowise,separate_replies,rank_strict_threshold,0,60,0,0,0,0
+Flowise,partial,sequential,0,60,0,0,0,0
+Flowise,partial,strict,0,60,0,0,0,0
+Flowise,partial,rank_strict_forced,0,60,0,0,0,0
+Flowise,partial,rank_strict_threshold,0,60,0,0,0,0
+Flowise,not_returned,sequential,0,60,0,0,0,0
+Flowise,not_returned,strict,0,60,0,0,0,0
+Flowise,not_returned,rank_strict_forced,0,60,0,0,0,0
+Flowise,not_returned,rank_strict_threshold,0,60,0,0,0,0
+Flowise,any,sequential,60,60,0,0,0,0
+Flowise,any,strict,60,60,11,2,47,0
+Flowise,any,rank_strict_forced,60,60,6,0,54,6
+Flowise,any,rank_strict_threshold,60,60,11,2,47,0
+both (descriptive),complete,sequential,104,120,0,0,0,0
+both (descriptive),complete,strict,104,120,11,4,73,0
+both (descriptive),complete,rank_strict_forced,104,120,6,0,87,17
+both (descriptive),complete,rank_strict_threshold,104,120,11,4,73,0
+both (descriptive),separate_replies,sequential,0,120,0,0,0,0
+both (descriptive),separate_replies,strict,0,120,0,0,0,0
+both (descriptive),separate_replies,rank_strict_forced,0,120,0,0,0,0
+both (descriptive),separate_replies,rank_strict_threshold,0,120,0,0,0,0
+both (descriptive),partial,sequential,0,120,0,0,0,0
+both (descriptive),partial,strict,0,120,0,0,0,0
+both (descriptive),partial,rank_strict_forced,0,120,0,0,0,0
+both (descriptive),partial,rank_strict_threshold,0,120,0,0,0,0
+both (descriptive),not_returned,sequential,0,120,0,0,0,0
+both (descriptive),not_returned,strict,0,120,0,0,0,0
+both (descriptive),not_returned,rank_strict_forced,0,120,0,0,0,0
+both (descriptive),not_returned,rank_strict_threshold,0,120,0,0,0,0
+both (descriptive),any,sequential,104,120,0,0,0,0
+both (descriptive),any,strict,104,120,11,4,73,0
+both (descriptive),any,rank_strict_forced,104,120,6,0,87,17
+both (descriptive),any,rank_strict_threshold,104,120,11,4,73,0

@@ -1,0 +1,10 @@
+application,concurrent_requests,replies_with_proposals,replies_with_several_proposals,groups_returned_completely_in_one_continuation,groups_returned_partially,groups_not_returned,groups_with_unknown_owner,calls_in_groups_with_reused_identifier,requests,requests_serial_sends,requests_overlapping_sends,requests_one_call_per_reply,requests_other_structure,completed_with_complete_group,completed_without_complete_group,not_completed_with_complete_group,not_completed_without_complete_group,links_gained_by_strict,gained_in_a_request_with_a_complete_group,gained_in_other_requests,links_lost_by_strict
+Chat UI,2,20,20,20,0,0,0,0,20,0,20,0,0,20,0,0,0,28,28,0,0
+Chat UI,4,40,40,40,0,0,0,0,40,0,40,0,0,38,0,2,0,24,24,0,0
+Chat UI,any,60,60,60,0,0,0,0,60,0,60,0,0,58,0,2,0,52,52,0,0
+Flowise,2,20,20,20,0,0,0,0,20,20,0,0,0,20,0,0,0,24,24,0,0
+Flowise,4,40,40,40,0,0,0,0,40,40,0,0,0,40,0,0,0,64,64,0,0
+Flowise,any,60,60,60,0,0,0,0,60,60,0,0,0,60,0,0,0,88,88,0,0
+both (descriptive),2,40,40,40,0,0,0,0,40,20,20,0,0,40,0,0,0,52,52,0,0
+both (descriptive),4,80,80,80,0,0,0,0,80,40,40,0,0,78,0,2,0,88,88,0,0
+both (descriptive),any,120,120,120,0,0,0,0,120,60,60,0,0,118,0,2,0,140,140,0,0

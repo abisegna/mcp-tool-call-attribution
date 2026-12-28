@@ -1,0 +1,31 @@
+application,requests_scope,call_role,N,correct_sequential,wrong_sequential,suspended_sequential,correct_strict,wrong_strict,suspended_strict,correct_rank_strict_forced,wrong_rank_strict_forced,suspended_rank_strict_forced,correct_rank_strict_threshold,wrong_rank_strict_threshold,suspended_rank_strict_threshold,gained_by_strict,lost_by_strict
+Chat UI,exact_mixed,search,44,0,0,44,26,0,18,33,11,0,26,0,18,26,0
+Chat UI,exact_mixed,price,44,0,0,44,28,0,16,33,11,0,28,0,16,28,0
+Chat UI,exact_mixed,specs,44,0,0,44,28,0,16,33,11,0,28,0,16,28,0
+Chat UI,exact_mixed,reads (price+specs),88,0,0,88,56,0,32,66,22,0,56,0,32,56,0
+Chat UI,exact_mixed,other,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Chat UI,all requests,search,53,0,0,53,26,0,27,36,15,2,26,0,27,26,0
+Chat UI,all requests,price,61,0,0,61,34,0,27,43,13,5,34,0,27,34,0
+Chat UI,all requests,specs,60,0,0,60,34,0,26,43,13,4,34,0,26,34,0
+Chat UI,all requests,reads (price+specs),121,0,0,121,68,0,53,86,26,9,68,0,53,68,0
+Chat UI,all requests,other,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Flowise,exact_mixed,search,60,0,0,60,58,0,2,60,0,0,58,0,2,58,0
+Flowise,exact_mixed,price,60,0,0,60,49,0,11,56,4,0,49,0,11,49,0
+Flowise,exact_mixed,specs,60,0,0,60,54,0,6,54,6,0,54,0,6,54,0
+Flowise,exact_mixed,reads (price+specs),120,0,0,120,103,0,17,110,10,0,103,0,17,103,0
+Flowise,exact_mixed,other,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Flowise,all requests,search,60,0,0,60,58,0,2,60,0,0,58,0,2,58,0
+Flowise,all requests,price,60,0,0,60,49,0,11,56,4,0,49,0,11,49,0
+Flowise,all requests,specs,60,0,0,60,54,0,6,54,6,0,54,0,6,54,0
+Flowise,all requests,reads (price+specs),120,0,0,120,103,0,17,110,10,0,103,0,17,103,0
+Flowise,all requests,other,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+both (descriptive),exact_mixed,search,104,0,0,104,84,0,20,93,11,0,84,0,20,84,0
+both (descriptive),exact_mixed,price,104,0,0,104,77,0,27,89,15,0,77,0,27,77,0
+both (descriptive),exact_mixed,specs,104,0,0,104,82,0,22,87,17,0,82,0,22,82,0
+both (descriptive),exact_mixed,reads (price+specs),208,0,0,208,159,0,49,176,32,0,159,0,49,159,0
+both (descriptive),exact_mixed,other,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+both (descriptive),all requests,search,113,0,0,113,84,0,29,96,15,2,84,0,29,84,0
+both (descriptive),all requests,price,121,0,0,121,83,0,38,99,17,5,83,0,38,83,0
+both (descriptive),all requests,specs,120,0,0,120,88,0,32,97,19,4,88,0,32,88,0
+both (descriptive),all requests,reads (price+specs),241,0,0,241,171,0,70,196,36,9,171,0,70,171,0
+both (descriptive),all requests,other,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

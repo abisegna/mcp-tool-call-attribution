@@ -1,0 +1,7 @@
+application,policy,strict_ambiguous_calls,comparison,added_correct,added_wrong,still_suspended,strict_decisions,strict_decisions_changed_or_dropped,strict_decisions_dropped_by_threshold,calls_outside_model,links_emitted_outside_model,total_correct,total_wrong
+Chat UI,rank_strict_forced,69,assessable,28,41,0,94,0,0,11,0,122,41
+Chat UI,rank_strict_threshold,69,assessable,0,0,69,94,0,0,11,0,94,0
+Flowise,rank_strict_forced,19,assessable,9,10,0,161,0,0,0,0,170,10
+Flowise,rank_strict_threshold,19,assessable,0,0,19,161,0,0,0,0,161,0
+both (descriptive),rank_strict_forced,88,assessable,37,51,0,255,0,0,11,0,292,51
+both (descriptive),rank_strict_threshold,88,assessable,0,0,88,255,0,0,11,0,255,0

@@ -9,6 +9,8 @@ import shutil
 import subprocess
 import sys
 
+from hosted import recount_hosted
+
 if not __debug__:
     raise RuntimeError("Run the checks without -O")
 
@@ -176,4 +178,6 @@ if __name__ == "__main__":
     verify(folder / "SHA256SUMS")
     {"study7_heterogeneous_requests": study7, "study8_restarts": study8,
      "study9_qwen7b_followup": study9, "timing_tolerance": tolerance,
+     "study10_independent_lookups": recount_hosted,
+     "study11_search_then_lookups": recount_hosted,
      "model_checks": checks, "retrospective_analyses": retrospective}[folder.name](folder, out)

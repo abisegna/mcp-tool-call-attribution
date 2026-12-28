@@ -1,0 +1,11 @@
+component,observed,evidence_class,source
+Chat UI,huggingface/chat-ui:sha-cac5329 digest sha256:2c662732eb3f... on both Chat UI machines,VERIFIED,machine files (docker images --digests)
+Flowise,flowiseai/flowise:3.1.4 digest sha256:3922767afb52... on both Flowise machines,VERIFIED,machine files
+Model snapshot served,gpt-5.4-mini-2026-03-17 in the model field of all 240 API responses (120 non-streamed bodies; every chunk of 120 streamed replies),VERIFIED,raw_B captures
+Request parameters,temperature 0.2; max_completion_tokens 512; parallel_tool_calls true; Chat UI streams and Flowise does not,VERIFIED,gateway log (changes per request) and raw_B request bodies
+Gateway and runner,hashes equal to FROZEN19.json on every machine before and after collection,VERIFIED,worker logs (freeze19 check-lab)
+Clock,one host clock per batch (clock source tsc),VERIFIED,machine files
+Rules and threshold,unchanged (hash check before scoring),VERIFIED,freeze19.py check
+mitmproxy,12.3.2,CONFIGURED,phase11/cloud/requirements.txt
+MCP SDK,2.4.0 pinned,CONFIGURED,phase11/cloud/requirements.txt
+Provider-side settings not visible in traffic,system fingerprint and backend revision,UNKNOWN,-

@@ -7,8 +7,8 @@ The paper asks which user request triggered each Model Context Protocol (MCP) to
 captured at the client side and at the backend side of the application. A call is attributed only when every
 admissible reconstruction of the traffic names the same request (*consensus*); otherwise the method abstains.
 
-This repository documents Studies 1–9 and includes the attribution rules, protocols and analysis code.
-The release includes sealed predictions and call-level scores for Studies 1–7 and 9 and batch-level scores for Study 8. Applications: AnythingLLM 1.21.0, Chat UI (revision cac5329), Flowise 3.1.4.
+This repository documents Studies 1–11 and includes the attribution rules, protocols and analysis code.
+The release includes sealed predictions and call-level scores for Studies 1–7 and 9 and batch-level scores for Study 8. Study 10 provides aggregate tables. Study 11 provides anonymised call scores and request summaries. Applications: AnythingLLM 1.21.0, Chat UI (revision cac5329), Flowise 3.1.4.
 All records are synthetic.
 
 The `v1.0` tag preserves the earlier release. For the additional experiments and offline analyses in Appendix C, see [extensions](extensions/README.md). Run `python3 extensions/check.py` to check the derived tables.
@@ -20,7 +20,7 @@ pip install numpy
 ./reproduce.sh          # recounts the published tables listed in REPRODUCE.md and checks hashes
 ```
 
-Expected output: twelve `OK` lines. See [REPRODUCE.md](REPRODUCE.md) for Studies 1-3 and for what
+Expected output: fourteen `OK` lines. See [REPRODUCE.md](REPRODUCE.md) for Studies 1-3 and for what
 needs private inputs.
 
 ## Map of the experiments
@@ -39,13 +39,17 @@ needs private inputs.
 | 6, tracing | Same, one pool per application and machine | offline, retrospective | [studies/study6_tracing_by_machine](studies/study6_tracing_by_machine) | Appendix B, Table B.2, Fig. B.1 |
 | 7 | Heterogeneous requests | 206 correct with strict vs 140 with sequential consensus on 273 calls, no wrong links observed | [Study 7](studies/study7_heterogeneous_requests) | Table 3 |
 | 8 | Restarts | 240 fault batches, 192 of 1,464 calls attributed, no wrong links observed | [Study 8](studies/study8_restarts) | Table C.4 |
-| 9 | Qwen2.5-7B-Instruct follow-up | Chat UI, 144 vs 24 correct on 146 calls (+82.2 percentage points), no wrong links. Controls, AnythingLLM 76 vs 76 of 143 and Flowise 114 vs 102 of 150 | [Study 9](studies/study9_qwen7b_followup) | Section 5.1 and Table 4 |
-| Model checks | Portability | A gain with a model outside the Qwen family remains untested | [Checks](studies/model_checks) | Table C.5 |
+| 9 | Qwen2.5-7B-Instruct follow-up | Chat UI, 144 vs 24 correct on 146 calls (+82.2 percentage points), no wrong links. Controls, AnythingLLM 76 vs 76 of 143 and Flowise 114 vs 102 of 150 | [Study 9](studies/study9_qwen7b_followup) | Section 5.1 and Table 5 |
+| 10 | GPT-5.4 mini, independent lookups | 40 new batches. Strict linked 52/121 calls in Chat UI and 88/120 in Flowise | [Study 10](studies/study10_independent_lookups) | Table 4, Sections 5.1 and 5.3 |
+| 11 | GPT-5.4 mini, search followed by two lookups | 40 new batches. Strict linked 94/174 calls in Chat UI and 161/180 in Flowise | [Study 11](studies/study11_search_then_lookups) | Table 4, Sections 5.1 and 5.3 |
+| Model checks | Portability | Screening across models preceded the separate GPT studies | [Checks](studies/model_checks) | Table C.5 |
 | Retrospective | Reconstruction and missing evidence | Enumerator agreement on 1,909 calls | [Analyses](studies/retrospective_analyses) | Appendix C |
 | Timing tolerance | How much overlap do equal totals conceal? | Strict at 200 ms and sequential at 50 ms each assign 252 calls, with 156 in common | [Timing analysis](studies/retrospective_analyses/timing_tolerance) | Study 6 reanalysis |
 
 Headline result (Study 6, 469 calls with corroborated origin): sequential consensus 252 correct, strict consensus
 374 correct, echo 386 correct, no wrong link observed; forced ranking on the strict histories 411 correct and 22 wrong.
+
+In Studies 10 and 11, sequential consensus abstained throughout. The calibrated ranking matched strict in both tests. Forcing the remaining ambiguous decisions added 48 correct and 44 wrong links in Study 10, and 37 correct and 51 wrong links in Study 11. The two workloads and the earlier [screening](studies/study10_independent_lookups/screening.csv) are reported separately.
 
 ## Where things are
 
@@ -57,7 +61,7 @@ Headline result (Study 6, 469 calls with corroborated origin): sequential consen
 | Unit tests of the rules | `studies/study4_retrospective_strict_echo/tests/`, `studies/study6_validation/tests/` |
 | Tracing adapters and their thresholds | [`studies/study3_sequential/lib/`](studies/study3_sequential/lib) (`tw_adapter.py`, `crosstrace.py`, `tau_frozen.json`) |
 | A number quoted in the paper | `claim_map.csv` in the study folder: claim, value, formula, file, row |
-| Outcome of every call | `results/calls.csv` in the study folder (Study 1: `outputs/scores/`) |
+| Call outcomes where released | `results/calls.csv` in the study folder (Study 1: `outputs/scores/`) |
 | What was fixed before collection | `protocol.md` and the `FROZEN*.json` manifest in the study folder |
 | What went wrong or changed | `PROBLEMS.md` and `deviations.md` in the study folder |
 | Column meanings | `DATA_DICTIONARY.md` (Study 6), `FIELDS.md` (Study 1), `field_dictionary.md` (Study 2) |
@@ -72,6 +76,8 @@ support/     shared evaluation code used by Studies 1-3
 layout.tsv   repository folder <-> working-folder id used inside the frozen scripts
 reproduce.sh one command for the recount
 ```
+
+For Study 10, the recount checks aggregate counts only. For Study 11, it recomputes paired intervals from the published scores. See [reproduction limits](REPRODUCE.md).
 
 The original scripts for Studies 1–6 are byte-identical to the ones frozen before each collection, so the hashes in the freeze manifests
 can be checked. They refer to one another through short working-folder ids (`phase9` ... `phase15_1`);

@@ -1,0 +1,4 @@
+application,N_strong_calls,correct_strict,correct_sequential,wrong_strict,wrong_sequential,delta_points,ci95_low,ci95_high,bootstrap_seed,resamples,calls_all,calls_not_strong
+Chat UI,174,94,0,0,0,54.0,39.3,67.4,32091,10000,182,8
+Flowise,180,161,0,0,0,89.4,83.3,95.6,32091,10000,180,0
+both applications (descriptive),354,255,0,0,0,72.0,64.1,79.3,32091,10000,362,8

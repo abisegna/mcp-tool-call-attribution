@@ -1,6 +1,6 @@
 # Experimental configurations
 
-Seeds and configurations for the nine studies and the model checks. The protocol and executed manifest take precedence over comments in the generator. See the final table for Studies 7–9. The [software inventory](SOFTWARE_VERSIONS.md) and [CSV](software_versions.csv) distinguish VERIFIED, CONFIGURED, INFERRED and UNKNOWN evidence. In particular, the server build for Studies 6–8 and the worker proxy version are CONFIGURED. The Node.js versions and Chat UI release number are UNKNOWN.
+Seeds and configurations for the eleven studies and the model checks. The protocol and executed manifest take precedence over comments in the generator. See the tables below for Studies 7–11. The [software inventory](SOFTWARE_VERSIONS.md) and [CSV](software_versions.csv) distinguish VERIFIED, CONFIGURED, INFERRED and UNKNOWN evidence. In particular, the server build for Studies 6–8 and the worker proxy version are CONFIGURED. The Node.js versions and Chat UI release number are UNKNOWN.
 
 ## Common setup
 
@@ -66,6 +66,8 @@ collection harness) appear in the manifests but not in this repository.
 | 7 | 36 | 108 | 2 or 4 | shared | three profiles varying products, suppliers and wording |
 | 8 | 240 fault + 30 control | 810 | 2 or 4 | shared | four interventions and controls, excluding the 30-batch pilot |
 | 9 | 60 | 180 | 2 or 4 | shared | 20 Chat UI batches and 20 per transfer control, planned after screening |
+| 10 | 40 | 120 | 2 or 4 | shared | independent lookups, 10 batches per application and concurrency level |
+| 11 | 40 | 120 | 2 or 4 | shared | search followed by price and specification lookups, 10 batches per cell |
 
 ## Studies 7–9 and model checks
 
@@ -83,3 +85,12 @@ Weight fingerprints below refer to GGUF files. The model checks describe screeni
 | Screening | Llama 3.2 3B Instruct | Q4_K_M | `91651317fc958f8e6b4f1414cd71e2529ad335b4a6af9c3add2f5f09c822fba0` | 887 | EXP-2491 to EXP-2494, [four checks](studies/model_checks/llama3.2_3b_screening/manifest_B_screen.csv), no collection |
 
 For the original Qwen2.5-3B file digest see [versions](studies/study2_single_call/versions.md). Study 8 has a [confirmatory protocol](studies/study8_restarts/protocol_confirmatory.md) and executed manifest. Its public release checksums do not timestamp the original collection.
+
+## Hosted model studies
+
+Chat UI and Flowise used `gpt-5.4-mini-2026-03-17`, temperature 0.2, a 512-token completion cap, parallel tool calls enabled, a 2 s tool delay and a 50 ms tolerance. Chat UI streamed responses and Flowise did not. Design seeds control the schedule only. The provider's internal revision is unknown. Both protocols used 10,000 paired whole-batch resamples stratified by application and concurrency.
+
+| Study | Design seed | Bootstrap seed | Protocol | Version evidence |
+|---|---:|---:|---|---|
+| 10 | 31002 | 31091 | [Independent](studies/study10_independent_lookups/protocol.md) | [Observed settings](studies/study10_independent_lookups/software_versions_observed.csv) |
+| 11 | 32002 | 32091 | [Mixed](studies/study11_search_then_lookups/protocol.md) | [Observed settings](studies/study11_search_then_lookups/software_versions_observed.csv) |

@@ -1,0 +1,5 @@
+application,concurrent_requests,batches_planned,batches_started,batches_completed,batches_failed,batches_without_strong_calls,batches_with_a_strict_decision,requests,requests_with_client_error,requests_overlapping_all_others,max_start_spread_ms,N_strong_calls,correct_strict,correct_sequential,wrong_strict,wrong_sequential,delta_points
+Chat UI,2,10,10,10,0,0,8,20,0,20,1.8,58,46,0,0,0,79.3
+Chat UI,4,10,10,10,0,0,7,40,0,40,6.9,116,48,0,0,0,41.4
+Flowise,2,10,10,10,0,0,10,20,0,20,1.2,60,60,0,0,0,100.0
+Flowise,4,10,10,10,0,0,10,40,0,40,16.9,120,101,0,0,0,84.2

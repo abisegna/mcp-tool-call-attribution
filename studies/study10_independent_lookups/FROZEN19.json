@@ -1,0 +1,38 @@
+{
+ "frozen_utc": "2026-12-28T20:03:22Z",
+ "local_commit_before_freeze": "6ab85ea0c01241ae661b384b66cf456124f564b1",
+ "public_preregistration": false,
+ "design_seed": 31002,
+ "bootstrap_seed": 31091,
+ "manifest_sha256": "dc36e38dd1d5fdf14238bd7e247d840dda9a7d8be901806878d193d00d3c8543",
+ "files": {
+  "protocol.md": "559d1f8bae34a007ab740225fe58fc7b723f9b1b21d739f203a42a7ac1656a7d",
+  "manifest19.csv": "17e6060aafce35d6817e6b408dad3a915574fb3793f805bd2cc28d47a69218ae",
+  "make_manifest19.py": "e0843eb5cc95c62f542c7facccd47202f38bc782a232a168bd0392e7d3e879e3",
+  "gateway19.py": "59355cd1de807eb880750cf5031c12a0a0a4f1d7b146fe221438ccee02c37711",
+  "run19.py": "90e5080ccd83b29914e123309aa343dfe8765089c5752fcec1f261e10b0aa842",
+  "cloud/worker19.sh": "0f4660082b74a32cbe08944f8762a714e25ef225623e7de297ec29c16a5357ef",
+  "freeze19.py": "82c97fe47c51a309143ceb2595ec90b6f2d65a415ea611fb5968c45d2808e4f9",
+  "lib/rules.py": "e5d7dde0b30844bc7a71b56ad46ba5ea5b152ba37f588284b30f57d069b72aff",
+  "lib/rules13.py": "d30980e01c6cbc35e34c535c1996d5426bac5597e23c32eda16a38e8539ad652",
+  "lib/brute13.py": "c771d49564527e5d4aa3e121732e641ebd9ff1d9200e3c81c1e01f37bcca1b45",
+  "tests/test_rules13.py": "c22fe52dc7296dc7955ae7150375c7f0c58ffc9d373c3ec4dbb3dd2f924cbb40",
+  "predict.py": "31fa20c34819a97292154607863d81b31a26a7ff38add32a3ce391961b77acdc",
+  "score.py": "956b47239c68a24e96d0aaae9073bda2e6c7c81cf430b454bc4833f18c869798",
+  "analysis.py": "03df1b60fb763e0df0d77a2b6f34eb2aa169991c7651d4cf9b033997c1717966",
+  "extra.py": "aad335c03a895f43c585da1e5d0ce2190580d958f4e6b305096a4779f5447ea3",
+  "tasks19.py": "35fda6d1afdf1456cf2494f042e3a7920cd5323a130ac811fa5076b845e76a82",
+  "analysis19.py": "62375fbb45495898f2d42440954f3a65fc6fd315e481137e48f2db405cfd266a",
+  "post19.sh": "53a455b7bc507ff6560f70c57de65ac2853057bf0d52665ef098d9d2a2f728f2",
+  "ingest.py": "09436547e14bc4e2fbe11739e78df9441156f0a4b0ae37b340056969e0f9f78b",
+  "threshold_study2.json": "b8f035489b5ed04bf04e1ba9c85de1e92c8f38022ad6537af5920aa5d0ffabe3",
+  "costs.csv": "14be103f891b8fe921233043b89618f7f06dbee59c62e315a58c671541c00dcc",
+  "software_versions.csv": "08fe4feb0adb7e6db285183be7420bbaffa1535aae0db3b9286eda0c4f151522",
+  "fixtures/classifier_cases.txt": "445511c8ed436f88ee21a102b4121e1d30fdf24ad40765300c11ea58fcab9ab2",
+  "fixtures/FIXTURE_CHECKS.md": "60134f6bf626b9c47359611283c76c8b6e2a5e9e2973277b4cee110d3dfaca96"
+ },
+ "external_frozen_files_used_unchanged": {
+  "phase11/reference11.py": "7c4b68a7f29c7ff29c31a5d84c582c52a84bd8d4c8e6662241d8c935b279ce6c",
+  "phase12/run12.py": "8f6db4b9394ccabc0dc056cc80de13cd9c2165f68bb70fbd43dab5395e071b2f"
+ }
+}

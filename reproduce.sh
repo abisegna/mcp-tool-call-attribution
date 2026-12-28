@@ -14,7 +14,7 @@ done < layout.tsv
 # Later studies provide portable entry points and use the repository layout directly.
 export PYTHONDONTWRITEBYTECODE=1
 for id in study7_heterogeneous_requests study8_restarts model_checks study9_qwen7b_followup \
-          retrospective_analyses retrospective_analyses/timing_tolerance; do
+          retrospective_analyses retrospective_analyses/timing_tolerance study10_independent_lookups study11_search_then_lookups; do
   log=".build/${id##*/}.log"
   out=".build/${id##*/}/recounted"
   if python3 support/recount.py "studies/$id" "$out" > "$log" 2>&1; then

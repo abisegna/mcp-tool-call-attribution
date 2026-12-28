@@ -16,3 +16,5 @@ studies/model_checks	model_checks
 studies/retrospective_analyses	retrospective_analyses
 studies/study9_qwen7b_followup	study9_qwen7b_followup
 studies/retrospective_analyses/timing_tolerance	timing_tolerance
+studies/study10_independent_lookups	study10_independent_lookups
+studies/study11_search_then_lookups	study11_search_then_lookups
