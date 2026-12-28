@@ -1,0 +1,13 @@
+component,version_or_setting,evidence_class_before_collection,source
+Chat UI,image huggingface/chat-ui:sha-cac5329 with mongo:7,to be VERIFIED from machine files (docker images --digests),phase11 pull script; Phase 18 machine files
+Flowise,3.1.4 image flowiseai/flowise:3.1.4,to be VERIFIED from machine files,same
+Model,gpt-5.4-mini-2026-03-17 via Chat Completions; temperature 0.2; max_completion_tokens 512; parallel_tool_calls true; streaming as sent by the application,to be VERIFIED from the model field of every API response and the gateway log,gateway19.py
+Gateway,gateway19.py = phase18/C/gateway18C.py plus on-disk cap counters,VERIFIED (hash in FROZEN19.json),FROZEN19.json
+Runner,phase12/run12.py unchanged through run19.py,VERIFIED (hash),FROZEN19.json
+MCP servers,lab-catalog-mcp 1.3.0 and lab-orders-mcp 3.1.0 (ours) on the MCP Python SDK pinned 2.4.0; fixed delay 2 s; ports 9700 and 9710,CONFIGURED; identity to be VERIFIED from initialize exchanges,phase11/cloud/requirements.txt
+mitmproxy,12.3.2,CONFIGURED (exact pin),phase11/cloud/requirements.txt
+Rules,rules.py e5d7dde0... rules13.py d30980e0... brute13.py c771d495... (equal to Studies 6 and 9),VERIFIED offline,phase14/versions14.json
+Threshold,0.6436477831884986 s^2 (Study 2),VERIFIED offline (file hash),phase12/calibration/threshold.sha256
+Reference,phase11/reference11.py unchanged,VERIFIED (hash),FROZEN19.json
+Clock,one host clock per batch,to be VERIFIED from machine files,worker19.sh
+Not applicable to the hosted model,engine slots; engine seed; chat template; CPU threads,n.a.,phase18/C/ADDENDUM_C.md

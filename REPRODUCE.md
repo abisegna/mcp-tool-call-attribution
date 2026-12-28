@@ -24,7 +24,7 @@ It copies the tree into `.build/` under the working-folder ids of `layout.tsv`, 
 | studies/study9_qwen7b_followup | original and executed manifest checks, sealed predictions, rule tests, method counts and paired intervals from call scores, task totals, transitions, discordance, slot uniqueness, coverage and risk, and the three collection rows of model_app.csv |
 | studies/retrospective_analyses/timing_tolerance | sealed timing hashes, then sensitivity, overlap, per-application and mechanism tables from Study 6 call scores and sealed predictions |
 | studies/retrospective_analyses | graph and input-separation tests, agreement of decisions and candidate counts, per-run table from scored calls |
-| studies/study10_independent_lookups | Verify the seven aggregate tables against one another and rebuild the Table 4 counts from the concurrency cells. The reported bootstrap intervals require unavailable batch scores. |
+| studies/study10_independent_lookups | Re-score 241 calls for four policies, recompute paired intervals and regenerate all 11 tables from anonymised inputs. [Study 10 details](studies/study10_independent_lookups/REPRODUCIBILITY.md). |
 | studies/study11_search_then_lookups | Recount Table 4, including bootstrap intervals, from anonymous scores. Check the initial search, complete workflows and forced errors from role and request summaries. |
 | extensions | Appendix C aggregate consistency checks |
 
@@ -32,7 +32,7 @@ For the eight later entries under studies/ `support/recount.py` verifies the pub
 
 The Study 9 recount uses the original stratified bootstrap with seed 27091 and 10,000 resamples. Screening rows, private turn audits and observations that require captured messages cannot be regenerated from these scores. The timing recount joins the opaque call keys already present in both public tables. Its gap measurements and example require the original client windows. The step verifies their hashes along with the software inventory. See [Study 9](studies/study9_qwen7b_followup/README.md) and [timing tolerance](studies/retrospective_analyses/timing_tolerance/README.md).
 
-For Studies 10 and 11, `table4.csv` in the respective recount directory includes only the application-specific rows. The interval source distinguishes supplied estimates in Study 10 from independent recomputation in Study 11. Both studies exclude screening. The checks use protocol fingerprints, held-out scoring summaries and anonymised counts. They never invoke a hosted model. Reconstructing the reference from captured records is outside the public recount.
+For Studies 10 and 11, `table4.csv` in the respective recount directory includes only the application-specific rows. Both sets of intervals are recomputed. The Study 10 checks also write verification.csv and call_scores_recomputed.csv under recounted/. Both studies exclude screening. The checks use protocol fingerprints, held-out scoring summaries and anonymised counts. They never invoke a hosted model. Reconstructing the reference from captured records is outside the public recount.
 
 The release omits the private hook verdicts and model-reply ownership fields from the Study 6 turn and echo tables. Their release checksums cover these reduced tables. No score or aggregate changed. Recomputing the original private tables would require the original observations.
 

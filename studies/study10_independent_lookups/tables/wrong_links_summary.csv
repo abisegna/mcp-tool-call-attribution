@@ -1,0 +1,45 @@
+policy,application,concurrent_requests,tool,completion_class_of_true_request,structure_of_true_request,strict_decision,sequential_decision,true_request_among_strict_candidates,supported_slots
+rank_strict_forced,Chat UI,2,lookup_price,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,1
+rank_strict_forced,Chat UI,2,get_product_specs,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,1
+rank_strict_forced,Chat UI,2,lookup_price,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,1
+rank_strict_forced,Chat UI,2,get_product_specs,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,1
+rank_strict_forced,Chat UI,4,lookup_price,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,1
+rank_strict_forced,Chat UI,4,get_product_specs,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,1
+rank_strict_forced,Chat UI,4,lookup_price,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,1
+rank_strict_forced,Chat UI,4,get_product_specs,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,1
+rank_strict_forced,Chat UI,4,lookup_price,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,3
+rank_strict_forced,Chat UI,4,get_product_specs,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,3
+rank_strict_forced,Chat UI,4,lookup_price,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,3
+rank_strict_forced,Chat UI,4,get_product_specs,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,3
+rank_strict_forced,Chat UI,4,lookup_price,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,3
+rank_strict_forced,Chat UI,4,get_product_specs,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,3
+rank_strict_forced,Chat UI,4,lookup_price,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,1
+rank_strict_forced,Chat UI,4,get_product_specs,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,1
+rank_strict_forced,Chat UI,4,lookup_price,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,1
+rank_strict_forced,Chat UI,4,get_product_specs,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,1
+rank_strict_forced,Chat UI,4,lookup_price,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,2
+rank_strict_forced,Chat UI,4,lookup_price,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,2
+rank_strict_forced,Chat UI,4,lookup_price,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,3
+rank_strict_forced,Chat UI,4,get_product_specs,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,3
+rank_strict_forced,Chat UI,4,get_product_specs,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,3
+rank_strict_forced,Chat UI,4,lookup_price,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,3
+rank_strict_forced,Chat UI,4,lookup_price,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,1
+rank_strict_forced,Chat UI,4,get_product_specs,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,1
+rank_strict_forced,Chat UI,4,lookup_price,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,1
+rank_strict_forced,Chat UI,4,get_product_specs,exact_two,joint_overlapping_sends,ambiguous,inapplicable,True,1
+rank_strict_forced,Flowise,2,lookup_price,exact_two,joint_serial_sends,ambiguous,inapplicable,True,2
+rank_strict_forced,Flowise,2,lookup_price,exact_two,joint_serial_sends,ambiguous,inapplicable,True,2
+rank_strict_forced,Flowise,2,get_product_specs,exact_two,joint_serial_sends,ambiguous,inapplicable,True,2
+rank_strict_forced,Flowise,2,get_product_specs,exact_two,joint_serial_sends,ambiguous,inapplicable,True,2
+rank_strict_forced,Flowise,2,get_product_specs,exact_two,joint_serial_sends,ambiguous,inapplicable,True,2
+rank_strict_forced,Flowise,2,get_product_specs,exact_two,joint_serial_sends,ambiguous,inapplicable,True,2
+rank_strict_forced,Flowise,4,lookup_price,exact_two,joint_serial_sends,ambiguous,inapplicable,True,2
+rank_strict_forced,Flowise,4,lookup_price,exact_two,joint_serial_sends,ambiguous,inapplicable,True,4
+rank_strict_forced,Flowise,4,lookup_price,exact_two,joint_serial_sends,ambiguous,inapplicable,True,4
+rank_strict_forced,Flowise,4,lookup_price,exact_two,joint_serial_sends,ambiguous,inapplicable,True,4
+rank_strict_forced,Flowise,4,lookup_price,exact_two,joint_serial_sends,ambiguous,inapplicable,True,2
+rank_strict_forced,Flowise,4,lookup_price,exact_two,joint_serial_sends,ambiguous,inapplicable,True,2
+rank_strict_forced,Flowise,4,get_product_specs,exact_two,joint_serial_sends,ambiguous,inapplicable,True,2
+rank_strict_forced,Flowise,4,get_product_specs,exact_two,joint_serial_sends,ambiguous,inapplicable,True,2
+rank_strict_forced,Flowise,4,lookup_price,exact_two,joint_serial_sends,ambiguous,inapplicable,True,2
+rank_strict_forced,Flowise,4,lookup_price,exact_two,joint_serial_sends,ambiguous,inapplicable,True,2

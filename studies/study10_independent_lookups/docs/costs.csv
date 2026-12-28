@@ -1,0 +1,18 @@
+item,basis,value
+price input (USD per 1M tokens),provider model page read 2026-12-28 for gpt-5.4-mini-2026-03-17,0.75
+price output (USD per 1M tokens),same page,4.50
+client requests,design,120
+intended MCP tool calls (not API requests; no provider cost),2 per request,240
+API model requests per client request,Phase 18 independent screening: 18 API requests for 6 client requests in each application (includes Chat UI title generation),3
+API model requests expected,120 x 3,360
+margin for extra turns and spontaneous retries,x 1.5,540
+cap on API model requests (whole collection),4 machines x 200,800
+cost per API request Chat UI (USD; upper bound from bytes because streamed replies carry no usage),0.2112 / 18,0.0117
+cost per API request Flowise (USD; reported usage),0.0101 / 18,0.0006
+expected cost Chat UI (USD; upper bound),180 x 0.0117,2.11
+expected cost Flowise (USD),180 x 0.0006,0.10
+expected cost total (USD),sum,2.21
+expected cost with margin x 1.5 (USD),,3.32
+cap in USD (whole collection),2 Chat UI machines x 3.00 + 2 Flowise machines x 1.00,8.00
+paid test prompts before collection,none,0
+access check per machine,one GET of the model descriptor (no inference; not billed),4

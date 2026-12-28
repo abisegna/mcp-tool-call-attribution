@@ -92,5 +92,5 @@ Chat UI and Flowise used `gpt-5.4-mini-2026-03-17`, temperature 0.2, a 512-token
 
 | Study | Design seed | Bootstrap seed | Protocol | Version evidence |
 |---|---:|---:|---|---|
-| 10 | 31002 | 31091 | [Independent](studies/study10_independent_lookups/protocol.md) | [Observed settings](studies/study10_independent_lookups/software_versions_observed.csv) |
+| 10 | 31002 | 31091 | [Independent](studies/study10_independent_lookups/protocol.md) · [Manifest](studies/study10_independent_lookups/data/manifest19.csv) | [Observed settings](studies/study10_independent_lookups/software_versions_observed.csv) |
 | 11 | 32002 | 32091 | [Mixed](studies/study11_search_then_lookups/protocol.md) | [Observed settings](studies/study11_search_then_lookups/software_versions_observed.csv) |

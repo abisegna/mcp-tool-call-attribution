@@ -1,0 +1,18 @@
+id,claim,source,status
+P1,Chat UI: strict 52 correct and 0 wrong of 121; sequential 0 and 0; delta +43.0 points (30.9 to 55.0),tables/primary.csv,planned primary outcome
+P2,Flowise: strict 88 correct and 0 wrong of 120; sequential 0 and 0; delta +73.3 points (60.0 to 86.7),tables/primary.csv,planned primary outcome
+P3,Both applications: 140 against 0 of 241; +58.1 points (49.0 to 66.9),tables/primary.csv,descriptive
+P4,Sequential consensus inapplicable on 232 calls and missing evidence on 9: no decision,tables/methods_by_scope.csv,planned
+P5,Upper bound for batches with a wrong strict link: 18.1% (Chat UI; 15 batches) and 17.1% (Flowise; 16 batches),tables/methods_by_scope.csv,planned; assumes independent batches and common risk
+T1,118 of 120 requests executed exactly the two operations with valid results; 2 unverifiable; 0 client errors,tables/task_completion.csv,planned secondary
+T2,Gain on exactly-two requests: +44.8 points (Chat UI; 52 of 116) and +73.3 (Flowise; 88 of 120),tables/task_completion.csv,planned secondary
+T3,Requests with both calls correctly attributed by strict: 25 (Chat UI) and 40 (Flowise) of 60; none with a wrong link,tables/task_completion.csv,planned secondary
+M1,120 of 120 replies with two proposals; 120 of 120 groups returned completely; no reused identifier,tables/mechanism.csv,planned secondary
+M2,MCP sends overlapping in Chat UI (60 of 60 requests) and serial in Flowise (60 of 60),tables/mechanism.csv,planned secondary
+M3,All 140 gained links lie in requests holding a complete group,tables/mechanism.csv,co-occurrence only
+A1,Forced ranking on 92 strict-ambiguous calls: 48 correct and 44 wrong (Chat UI 32/28; Flowise 16/16),tables/abstention.csv,planned secondary
+A2,Threshold ranking suspends all 92 and equals strict; no strict decision changed; no link outside the model,tables/abstention.csv,planned secondary
+C1,By concurrency: Chat UI +70.0 (2) and +29.6 (4); Flowise +60.0 (2) and +80.0 (4),tables/concurrency.csv,descriptive
+Q1,40 of 40 batches completed once each; 242 calls captured of 242 received; 241 strong and 1 weak,tables/reconciliation_totals.csv; manifest_executed.csv,planned
+K1,240 API requests; at most 1.35 USD; caps 800 and 8 USD; snapshot gpt-5.4-mini-2026-03-17 in all responses,costs_actual.csv; software_versions_observed.csv,execution
+L1,Not shown: dependent sequences with this model; other families; other applications,RESULTS.md,limit

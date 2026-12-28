@@ -7,6 +7,7 @@ set -u; cd "$(dirname "$0")"; rm -rf .build; mkdir .build
 while IFS=$'\t' read -r dir id; do [ -n "$dir" ] && cp -r "$dir" ".build/$id" && [ -f ".build/$id/PACKAGE_README.md" ] && mv ".build/$id/PACKAGE_README.md" ".build/$id/README.md"; done < layout.tsv
 rc=0
 while IFS=$'\t' read -r dir id; do
+  [ "$id" != study10_independent_lookups ] || continue  # included in the portable checks below
   [ -f ".build/$id/reproduce.sh" ] || continue
   cp ".build/$id/results.sha256" ".build/$id.expected"
   if (cd ".build/$id" && bash reproduce.sh > ../$id.log 2>&1) && diff -q ".build/$id/results.sha256" ".build/$id.expected" > /dev/null; then echo "OK    $dir"; else echo "FAIL  $dir (see .build/$id.log)"; rc=1; fi

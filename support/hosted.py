@@ -3,6 +3,7 @@ import csv
 import hashlib
 import json
 import random
+import subprocess
 from collections import Counter, defaultdict
 
 APPS = {"Chat UI": "V07", "Flowise": "V08"}
@@ -85,7 +86,15 @@ def recount_hosted(folder, out):
                        ("phase11/reference11.py", folder.parent / "study3_sequential/reference11.py")]:
         assert hashlib.sha256(path.read_bytes()).hexdigest() == (freeze["files"] | freeze["external_frozen_files_used_unchanged"])[name], name
     mixed = folder.name.startswith("study11_")
-    intervals = check_mixed(read, freeze) if mixed else {}
+    if mixed:
+        intervals = check_mixed(read, freeze)
+    else:
+        subprocess.run(["bash", "reproduce.sh", str(out.resolve())], cwd=folder, check=True)
+        with (out / "primary_recomputed.csv").open(newline="") as stream:
+            intervals = {r["application"]: (float(r["ci95_low"]), float(r["ci95_high"]))
+                         for r in csv.DictReader(stream)}
+        assert bootstrap(read("calls_public"), freeze["bootstrap_seed"], 10000) == {
+            app: intervals[app] for app in APPS}
     output = []
     for app, code in APPS.items():
         cells = [r for r in read("concurrency") if r["application"] == app]
@@ -120,10 +129,9 @@ def recount_hosted(folder, out):
             else:
                 assert row["added_correct"] == row["added_wrong"] == "0"
         ci = float(primary["ci95_low"]), float(primary["ci95_high"])
-        if mixed:
-            assert intervals[app] == ci, (app, intervals[app], ci)
-        output.append([app, correct, n, rate, *intervals.get(app, ci),
-                       "recomputed" if mixed else "supplied", *added])
+        assert intervals[app] == ci, (app, intervals[app], ci)
+        output.append([app, correct, n, rate, *ci,
+                       "recomputed", *added])
     with (out / "table4.csv").open("w", newline="") as stream:
         writer = csv.writer(stream)
         writer.writerow(["application", "strict_correct", "scored", "coverage_pct", "lo", "hi",

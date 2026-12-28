@@ -8,7 +8,7 @@ captured at the client side and at the backend side of the application. A call i
 admissible reconstruction of the traffic names the same request (*consensus*); otherwise the method abstains.
 
 This repository documents Studies 1–11 and includes the attribution rules, protocols and analysis code.
-The release includes sealed predictions and call-level scores for Studies 1–7 and 9 and batch-level scores for Study 8. Study 10 provides aggregate tables. Study 11 provides anonymised call scores and request summaries. Applications: AnythingLLM 1.21.0, Chat UI (revision cac5329), Flowise 3.1.4.
+The release includes sealed predictions and call-level scores for Studies 1–7 and 9 and batch-level scores for Study 8. Study 10 provides anonymised predictions and scores by call, request and batch. Study 11 provides anonymised call scores and request summaries. Applications: AnythingLLM 1.21.0, Chat UI (revision cac5329), Flowise 3.1.4.
 All records are synthetic.
 
 The `v1.0` tag preserves the earlier release. For the additional experiments and offline analyses in Appendix C, see [extensions](extensions/README.md). Run `python3 extensions/check.py` to check the derived tables.
@@ -77,7 +77,7 @@ layout.tsv   repository folder <-> working-folder id used inside the frozen scri
 reproduce.sh one command for the recount
 ```
 
-For Study 10, the recount checks aggregate counts only. For Study 11, it recomputes paired intervals from the published scores. See [reproduction limits](REPRODUCE.md).
+For Studies 10 and 11, the recount recomputes paired bootstrap intervals. [Study 10](studies/study10_independent_lookups/REPRODUCIBILITY.md) also checks 964 outcomes from anonymised predictions and regenerates all 11 tables. See [reproduction limits](REPRODUCE.md).
 
 The original scripts for Studies 1–6 are byte-identical to the ones frozen before each collection, so the hashes in the freeze manifests
 can be checked. They refer to one another through short working-folder ids (`phase9` ... `phase15_1`);

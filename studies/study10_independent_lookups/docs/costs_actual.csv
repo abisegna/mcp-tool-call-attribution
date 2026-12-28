@@ -1,0 +1,8 @@
+machine,application,api_model_requests,refused_by_cap,http_200,streamed,requests_with_usage_reported,input_tokens_reported,output_tokens_reported,cost_usd,cost_basis,median_latency_s,cap_requests,cap_usd
+S19-V07-a,Chat UI,60,0,60,60,0,0,0,0.6402,upper bound from byte counts (streamed replies carry no usage),0.836,200,3.0
+S19-V07-b,Chat UI,60,0,60,60,0,0,0,0.6447,upper bound from byte counts (streamed replies carry no usage),0.839,200,3.0
+S19-V08-b,Flowise,60,0,60,0,60,31260,2537,0.0349,reported usage,1.035,200,1.0
+S19-V08-a,Flowise,60,0,60,0,60,31260,2522,0.0348,reported usage,1.081,200,1.0
+all,both,240,0,240,120,120,62520,5059,1.3545,sum (upper bound),,800,8.0
+all,both,4,0,4,0,0,0,0,0,"access check: one GET of the model descriptor per machine, no inference",,,
+all,both,0,0,0,0,0,0,0,0,MCP tool calls (242) are local and are not API requests,,,
